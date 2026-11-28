@@ -12417,21 +12417,25 @@ reviews, before the repair code).
   summary line KINDFORMS34, the three
   exits banked in battery34.log,
   battery2_34.log, and kindforms34.log.
-  Staging runs three times whole: run 1
+  Staging runs four times whole: run 1
   staging the slice and closure from the
   base extraction tetlock-r34 into
   stage_slice and stage_closure, run 2
   restaging both after the head gate's
   first run, its diff against run 1
   confined to this item's staging and
-  head gate sentences, and run 3
-  restaging both after the head gate's
-  second run, its diff against run 2
-  confined to this item's head gate
-  sentences and WW-203's weather
-  sentences. The head gate runs twice
-  whole under the build slot: run 1 on
-  staging run 1's closure, starting
+  head gate sentences, run 3 restaging
+  both after the head gate's second run,
+  its diff against run 2 confined to
+  this item's head gate sentences and
+  WW-203's weather sentences, and run 4
+  restaging both for the completion
+  commit, its diff against run 3
+  confined to this item's staging
+  sentences and WW-203's step 0 and
+  pushes sentences. The head gate runs
+  twice whole under the build slot: run
+  1 on staging run 1's closure, starting
   2026-11-28T16:20:33Z, its registry
   configuration line reading 76 bytes on
   the run's own log line, 31 tests
@@ -12564,35 +12568,65 @@ reviews, before the repair code).
   regression. WW-201 re-derives the gate
   at both trees. WW-202 measures the
   kind field's own forms. Step 0 for
-  this round stands as follows at this
-  hand: the pull request stands open
-  from refine/ww-round34 at the closure
-  head, its hosted checks standing on
-  that head, and the CodeRabbit shell
-  stands to be banked whole and
-  dispositioned in the completion
-  record. Item 3 of the storefront
-  stands PASSING, verified at this hand
-  in its three homes: the repository
-  description read through the API, line
-  3 of the README, and the description
-  field of Cargo.toml at 133 bytes, each
-  carrying the standing sentence byte
-  for byte, Before anything irreversible
-  runs, the agent states in writing what
-  it believes is about to happen. Then
-  reality grades the sentence. WW-62
-  stands carried by name in its standing
-  form: its ground, the field's absence,
-  closed on the base ef4c2e07 and again
-  on 424310e8, and it is carried by name
-  again on this round's base cd31e913.
-  The README rounds line moves to 34 of
-  100 in this closure commit only. The
-  round's weather stands here in full at
-  this hand: the first evidence pass's
-  fetch script, built from the Round 33
-  fetch by substitution, carried its
+  this round stands here in its full
+  form: the shell 7243234332 stands
+  banked whole in the lane record at
+  10,888 characters in its settled
+  reading at the closure head, last
+  edited 2026-11-28T17:50:14Z, under the
+  filename
+  shell61_closure_head_10888.txt; it
+  generated no actionable comments, and
+  its pre-merge checks stand at four
+  passed, the title check's commentary
+  that the title is long and dense
+  standing dismissed in one line in the
+  lane record, the title following the
+  standing fleet form and naming the
+  round's four charges; the Trunk bot's
+  note 7243232032 at 403 characters, the
+  standing merge-queue guidance, carries
+  no finding on the round's substance
+  and stands dismissed on that ground in
+  the lane record. The comment census at
+  this hand reads four issue comments
+  (the Trunk note 7243232032, the shell
+  7243234332, the trigger comment
+  7243251652 at 20 characters posted
+  2026-11-28T17:44:36Z, which requested
+  the manual review, and CodeRabbit's
+  auto-generated reply 7243350033 at 573
+  characters, created
+  2026-11-28T17:52:09Z), no review, and
+  no review comment. The hosted checks
+  on the exact head 95bd3bad read seven
+  check runs at this hand, every one
+  completed: gate twice success, CodeQL
+  success, Analyze (actions), Analyze
+  (python), and Analyze (rust) success,
+  and CodeRabbit success. Item 3 of the
+  storefront stands PASSING, verified at
+  this hand in its three homes: the
+  repository description read through
+  the API, line 3 of the README, and the
+  description field of Cargo.toml at 133
+  bytes, each carrying the standing
+  sentence byte for byte, Before
+  anything irreversible runs, the agent
+  states in writing what it believes is
+  about to happen. Then reality grades
+  the sentence. WW-62 stands carried by
+  name in its standing form: its ground,
+  the field's absence, closed on the
+  base ef4c2e07 and again on 424310e8,
+  and it is carried by name again on
+  this round's base cd31e913. The README
+  rounds line moves to 34 of 100 in this
+  closure commit only. The round's
+  weather stands here in full at this
+  hand: the first evidence pass's fetch
+  script, built from the Round 33 fetch
+  by substitution, carried its
   predecessor's output paths at its
   first run and banked PR 59's record
   into the Round 33 scratch, two of its
@@ -12634,9 +12668,20 @@ reviews, before the repair code).
   2026-11-28T16:50:20Z and banked in
   headgate34_launch3.log, queued about
   forty three minutes and ran run 2
-  whole. The pushes stand as follows at
-  this hand: the slice and closure stand
-  staged and gated as WW-201 states, and
-  their pushes, the pull request, and
-  the merge comment stand recorded in
-  the completion record.
+  whole. The pushes stand here in full:
+  two pushes land the round on
+  refine/ww-round34, the slice 301b8363
+  (tree 39a93cb3) carrying CONTRACT.md
+  alone and the closure 95bd3bad (tree
+  2cf00d3d) carrying CONTRACT.md and
+  README.md, each verified by branch-ref
+  and commit-chain read-back immediately
+  after it landed and each pushed tree
+  equal to its staged tree blob for
+  blob; the completion commit then
+  amends WW-201's staging sentences and
+  this item's step 0 and pushes
+  sentences alone in CONTRACT.md, a file
+  no gate stage reads, so the pushed
+  closure's code stands gated whole at
+  the head gate's second run.
