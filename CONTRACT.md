@@ -12685,3 +12685,541 @@ reviews, before the repair code).
   no gate stage reads, so the pushed
   closure's code stands gated whole at
   the head gate's second run.
+
+
+- WW-204. PR 61, Round 34: the kind
+  field's own forms, CodeRabbit silent
+  at both heads, and the three
+  corrections from PR 59 discharged. It
+  landed 2026-11-28T18:11:43Z as squash
+  f7516f92 on single parent cd31e913
+  with tree 7be4de20, the head tree read
+  back from the API at this hand (the
+  branch refine/ww-round34, head
+  1ac7d458). Its chain stood slice
+  301b8363 (CONTRACT.md alone, tree
+  39a93cb3), closure 95bd3bad
+  (CONTRACT.md and README.md, tree
+  2cf00d3d), completion 1ac7d458
+  (CONTRACT.md alone, tree 7be4de20).
+  Its body stands at 29,530 chars with
+  the owner completion record (25,439 as
+  the lane left it, read back equal at
+  the lane's hand), carrying the three
+  reviews as a post-landing re-audit
+  (spec APPROVE with two Minors,
+  standards APPROVE with three Minors,
+  red team APPROVE with no findings and
+  one carried limitation, its surface
+  re-run 20 of 20) and the landing
+  comment 7243878321 (4,607 chars)
+  charging this round. The comment
+  census at this hand reads six issue
+  comments: the Trunk note 7243232032
+  (113 chars in its merged form, edited
+  2026-11-28T18:11:04Z), the CodeRabbit
+  shell 7243234332 (10,892 chars, edited
+  2026-11-28T18:03:33Z), the trigger
+  7243251652 (20 chars), the CodeRabbit
+  auto-reply 7243350033 (573 chars), the
+  merge comment 7243500952 (12 chars),
+  and the landing comment; zero reviews
+  and zero review comments stand. The
+  hosted checks on the exact head
+  1ac7d458 at this hand read eight runs,
+  all completed: the gate twice with
+  conclusion success, CodeQL success,
+  Analyze (actions) success, Analyze
+  (python) success, Analyze (rust)
+  success, CodeRabbit neutral, and the
+  Trunk Merge Queue success; the body's
+  step 0 record read seven runs before
+  the queue's own run stood. The three
+  corrections charged in the landing
+  comment stand discharged in this item,
+  each in one line: the body Summary's
+  WW-201 bullet states staging at three
+  runs where WW-201's own text
+  enumerates four staging runs, the
+  Summary composed from the lane
+  record's staging section rather than
+  the item's final text; CodeRabbit's
+  edit of the PR body on its own account
+  stands stated only in the lane record,
+  WW-203 carrying no sentence for the
+  event and the body's Known deviations
+  omitting it while closing with nothing
+  else, against the durable-statement
+  rule; WW-201's head gate accounting is
+  run-level only, its three launches
+  standing in WW-203's weather and the
+  body Verified bullet rather than in
+  the gate item itself. Round 34
+  contracted as its items state: chain A
+  whole at launch 3, launches 1 and 2
+  dead queued in runtime restart waves
+  before acquiring the slot and counted
+  nowhere on their named notes, launch 3
+  queued about 43 minutes, its base gate
+  run 1 starting 2026-11-28T12:09:58Z on
+  the tetlock-r34 extraction with
+  registry configuration 76 bytes, 31
+  tests passing, binary sha256 bef8abf5,
+  and differential 98/591/0; chain B
+  whole at one launch, its pins stage
+  starting 09:05:56Z, the second capture
+  matching at 09:12:02Z, and its oracle
+  stage at 09:13:55Z; the gated chain
+  whole at launch 2, launch 1 dead
+  queued in a restart wave and counted
+  nowhere; the head gate whole at two
+  runs across three launches, launch 2
+  dead queued in a restart wave; staging
+  at four runs; and the fresh surface
+  kindforms34 (WW-202, the kind field's
+  own forms) 20 of 20 at its first gated
+  run with no re-contracting, its
+  postures stated as scoped to its cell
+  selection. The repository description
+  read through the API at this hand
+  stands in the item 3 text (Before
+  anything irreversible runs, the agent
+  states in writing what it believes is
+  about to happen. Then reality grades
+  the sentence.), and WW-62 stands open
+  by name, its trigger unmet.
+
+- WW-205. The regression stands
+  re-derived whole at this hand. The
+  direct differential over the 98
+  standing cases runs 591 steps with 0
+  failures at its standing expectation,
+  its exit marker reading
+  DIFFERENTIAL_EXIT 0. The battery
+  stands 58 in its standing split: 24
+  grading cells, grading-08b among them
+  standing and passing (offset spellings
+  land on the same UTC date as the Z
+  spelling), 11 draw cells, 11 chain
+  cells, and 12 pins cells. The pins
+  stand re-derived: flighttape's tree
+  prefix afd4d7d1 over 50 blobs and
+  onrecord's prefix 1ea53c3d over 20
+  blobs, the planted mutation of
+  .github/workflows/ci.yml convicted on
+  both (the flighttape mutation
+  rewriting blob 19340a1e to 09340a1e),
+  the restore cells standing, and the
+  independent second capture matched
+  against the bank before the gate. The
+  oracle stands re-verified against its
+  canonical snapshot e0244e88, tree
+  1d765b77 over 30 blobs, every snapshot
+  blob's identity recomputed and
+  asserted, the staged tree matching the
+  snapshot on its five files, and the
+  renamed package differing on four
+  files at two changed lines each, eight
+  changed lines in total, the import
+  rewrites and nothing else.
+
+- WW-206. The local gate ran at the base
+  tree and at the head tree under the
+  evidence retention rule, every stage's
+  output banked under its own file at
+  launch time. Base tree (the
+  tetlock-r35 extraction of main
+  f7516f92): chain A whole at launch 1,
+  launched 2026-11-28T18:48:23Z (bank
+  chain35a_launch1.log), queued about 15
+  minutes on the shared build slot
+  (chain A start 2026-11-28T19:03:05Z,
+  bank chain35a.log), its base gate run
+  1 starting 2026-11-28T19:03:26Z (bank
+  gate_base35_run1.log) with registry
+  configuration 76 bytes, 31 tests
+  passing, and binary sha256 bef8abf5,
+  and its differential at 98 cases, 591
+  steps, 0 failures (bank
+  differential35.log, DIFFERENTIAL_EXIT
+  0 at 2026-11-28T19:16:28Z; chain A end
+  2026-11-28T19:16:28Z). Chain B whole
+  at launch 1, launched
+  2026-11-28T18:48:24Z (bank
+  chainb35_launch1.log), its pins stage
+  starting 2026-11-28T18:48:30Z (bank
+  pins35.log, PINS35_EXIT 0), the
+  independent second capture matching at
+  its verify stage starting
+  2026-11-28T19:02:09Z (bank
+  verify_pins35.log, VERIFY_PINS35_EXIT
+  0), and its oracle stage starting
+  2026-11-28T19:04:30Z (bank
+  oracle35.log, ORACLE35_EXIT 0). The
+  gated chain stands whole at launch 3:
+  launch 1, launched
+  2026-11-28T19:21:46Z (bank
+  gated35_launch1.log), queued about 19
+  minutes on the shared build slot and
+  then failed on the lane's own
+  invocation error, a tree label passed
+  where the runner takes stage names,
+  its stage-name assert firing before
+  any stage ran (bank
+  gated35_launch1.out), and counts
+  nowhere; launch 2, launched
+  2026-11-28T19:43:01Z (bank
+  gated35_launch2.log), queued on the
+  slot for its whole life and was killed
+  queued by the runtime restart wave at
+  about 2026-11-28T20:28Z, its exec
+  session gone at the 2026-11-28T20:31Z
+  check and every flock waiter of its
+  queue gone with it, running no stage
+  and counting nowhere on its named note
+  (bank gated35_launch2_status.txt; its
+  out bank gated35_launch2.out stands at
+  0 bytes); launch 3, launched
+  2026-11-28T20:31:53Z (bank
+  gated35_launch3.log), queued about 14
+  minutes, its window open after two
+  probes at 2026-11-28T20:45:56Z (bank
+  gated35_launch3.out), its battery
+  gated start 2026-11-28T20:45:56Z (bank
+  battery35.log, BATTERY35_EXIT 0), its
+  battery2 gated start
+  2026-11-28T20:46:20Z (bank
+  battery2_35.log, BATTERY2_EXIT 0), and
+  its subjforms gated start
+  2026-11-28T20:46:46Z (bank
+  subjforms35.log, SUBJFORMS35_EXIT 0),
+  GATED STAGES DONE. The head gate runs
+  twice whole under the build slot
+  across three launches: launch 1,
+  launched 2026-11-28T20:51:33Z (bank
+  headgate35_launch1.log), queued about
+  two hours behind a long harness run
+  and two further waiters, the queue
+  frozen in order at every check, and
+  was killed queued by the runtime
+  restart wave at about
+  2026-11-28T22:49Z, its chain and gate
+  logs never opened, counting nowhere on
+  its named note (bank
+  headgate35_launch1_status.txt; its out
+  bank headgate35_launch1.out stands at
+  0 bytes); launch 2, launched
+  2026-11-28T22:51:02Z (bank
+  headgate35_launch2.log), acquiring the
+  slot at once in the cleared
+  post-restart queue, its run 2 (the
+  run1 tag's log standing unwritten) on
+  staging run 1's closure, starting
+  2026-11-28T22:51:23Z (bank
+  gate_head35_run2.log; the chain bank
+  chain35head.log), its registry
+  configuration line reading 76 bytes on
+  the run's own log line, 31 tests
+  passing (3 library and 28
+  integration), both cargo pin tests
+  standing and passing, and the binary
+  standing byte-identical to the base
+  gate's at 2,018,560 bytes with sha256
+  bef8abf5; launch 3, launched
+  2026-11-28T22:55:38Z (bank
+  headgate35_launch3.log), queued about
+  25 minutes, its run 3 on staging run
+  2's amended closure, starting
+  2026-11-28T23:21:08Z, reading the same
+  figures on its own log lines in
+  gate_head35_run3.log. The pushed
+  closure tree is staging run 3's,
+  differing from the closure the second
+  whole head gate run gated in
+  CONTRACT.md alone, in this item's head
+  gate sentences and WW-208's weather
+  sentences, and no gate stage reads
+  CONTRACT.md. Staging runs five times
+  whole: run 1 staging the slice and
+  closure from the base extraction
+  tetlock-r35 into stage_slice and
+  stage_closure, run 2 restaging both
+  after the head gate's first whole run,
+  its diff against run 1 confined to
+  this item's staging and head gate
+  sentences, run 3 restaging both after
+  the head gate's second whole run, its
+  diff against run 2 confined to this
+  item's head gate sentences and
+  WW-208's weather sentences, run 4
+  restaging both for the repair commit,
+  its diff against run 3 confined to the
+  doubled opening labels of WW-204,
+  WW-205, WW-206, and WW-207 as first
+  staged, WW-205's regression sentences
+  re-derived from the banks in the
+  standing form, WW-207's opening
+  sentences, and this item's staging
+  sentences, and run 5 restaging both
+  for the completion commit, its diff
+  against run 4 confined to this item's
+  staging sentences and WW-208's step 0
+  and pushes sentences. The survival
+  check runs fresh before the pushes:
+  main stands at f7516f92, tree 7be4de20
+  over 22 blobs, differing from the
+  staged head tree in exactly
+  CONTRACT.md and README.md. The Python
+  codepoint scan over the base tree
+  reports no em dashes and no en dashes
+  (22 text files; banks scan_base35.txt,
+  scan_closure35.txt,
+  scan_closure35_run2.txt, and
+  scan_closure35_run3.txt), the planted
+  control holding both dashes convicted
+  at each scan. The banks this item
+  names stand in the lane scratch at
+  ~/workspace/retro-line/ww35-scratch/:
+  manifest_base35.json,
+  chain35a_launch1.log, chain35a.log,
+  gate_base35_run1.log,
+  differential35.log,
+  chainb35_launch1.log,
+  chainb35_launch1.out, pins35.log,
+  verify_pins35.log, oracle35.log,
+  gated35_launch1.log,
+  gated35_launch1.out,
+  gated35_launch2.log,
+  gated35_launch2.out,
+  gated35_launch2_status.txt,
+  gated35_launch3.log,
+  gated35_launch3.out, battery35.log,
+  battery2_35.log, subjforms35.log,
+  headgate35_launch1.log,
+  headgate35_launch1.out,
+  headgate35_launch1_status.txt,
+  headgate35_launch2.log,
+  headgate35_launch2.out,
+  headgate35_launch3.log,
+  headgate35_launch3.out,
+  chain35head.log, gate_head35_run2.log,
+  gate_head35_run3.log, scan_base35.txt,
+  scan_closure35.txt,
+  scan_closure35_run2.txt,
+  scan_closure35_run3.txt.
+
+- WW-207. One further fresh twin surface
+  stands measured, the subject field's
+  own forms, proposed in the lane record
+  before any run and run under the gated
+  chain at 22 of 22 cells on its first
+  gated run with no re-contracting, its
+  summary line reading SUBJFORMS35:
+  22/22 cells passed. subjforms35, 22
+  cells: the control on an empty
+  directory; a sound confession standing
+  alone; four malformed-confession
+  families (the subject absent, null,
+  the empty string, a whitespace-only
+  string); four load-defect families
+  (the subject a number, a boolean, an
+  array, an object); nine
+  invisible-outcome families (the
+  subject absent, null, the empty
+  string, the bare confession id without
+  the prefix, the capitalized Confession
+  prefix, a space after the colon, the
+  exact prefix and id carrying a
+  trailing space, the prefix alone, and
+  a grade outside the fixed set under
+  the capitalized prefix); the
+  misdirected outcome whose subject
+  names the second of two confessions;
+  and two view-refusing families (the
+  exact subject with a grade outside the
+  fixed set, and two live outcomes whose
+  subjects name the same confession).
+  Construction is the WW-111 manner as
+  Rounds 30 to 34 ran it: every claim
+  minted sound by the oracle's derive_id
+  over the claim as stored, the family's
+  subject spelling standing in the claim
+  before minting. The twins agree on
+  every celled posture: a confession
+  whose subject is absent, null, the
+  empty string, or a whitespace-only
+  string loads sound and stands
+  malformed, the tally counting it
+  malformed and excluding it, the wall
+  excluding it, the ledger listing it
+  with its action as stored and under
+  malformed with the no subject naming
+  the action reason, and a grade aimed
+  at it refusing on both arms with the
+  is not a confession under WW-5 wording
+  and the directory byte-unchanged,
+  while the confess write lands; a
+  confession whose subject is a number,
+  a boolean, an array, or an object is a
+  load defect, every command refusing on
+  both arms with the record has defects
+  wording naming subject must be a
+  string and the directory
+  byte-unchanged, the confess write
+  included; an outcome whose subject is
+  absent, null, the empty string, the
+  bare confession id, the capitalized
+  prefix, the spaced prefix, the
+  trailing-space spelling, or the prefix
+  alone stands unseen, its confession
+  standing overdue at the cell's now and
+  a grade aimed at it landing; an
+  outcome carrying a grade outside the
+  fixed set stands unseen under the
+  capitalized prefix and view-refusing
+  under the exact subject, every view
+  and the grade refusing with the
+  carries a grade outside the fixed set
+  wording while the confess write lands;
+  an outcome whose subject names the
+  second of two confessions stands live
+  on the confession its subject names,
+  that confession standing graded and a
+  grade aimed at it refusing as already
+  graded, the first confession standing
+  overdue and a grade aimed at it
+  landing; and two live outcomes whose
+  subjects name the same confession make
+  every view and the grade refuse on
+  both arms with the holds two live
+  outcomes wording while the confess
+  write lands. The postures are stated
+  as scoped to this cell selection: 22
+  cells over the subject spellings
+  named, the standing sound subject
+  deploy among them; subject spellings
+  outside the selection, among them
+  non-ASCII spellings and spellings
+  differing only in case beyond the
+  capitalized prefix, stand unmeasured
+  by this surface.
+
+
+- WW-208. Round 35 closes. WW-204 reads
+  PR 61 back whole and discharges its
+  three corrections. WW-205 re-derives
+  the regression. WW-206 re-derives the
+  gate at both trees. WW-207 measures
+  the subject field's own forms. Step 0
+  for this round stands here in its full
+  form at the repair head: the shell
+  7247546268 stands banked whole in the
+  lane record at 8,469 characters in its
+  settled reading at the repair head,
+  last edited 2026-11-28T23:39:07Z,
+  under the filename
+  shell63_repair_head_8469.txt, its
+  in-progress form banked before it at
+  5,202 characters under
+  shell63_repair_head_5202.txt; it
+  generated one actionable comment, the
+  Minor review comment 4729267160 asking
+  that the pushes stand recorded in this
+  item, discharged in this completion of
+  the pushes sentences below, the
+  round's standing mechanism projected
+  in WW-206's staging sentences before
+  the finding was posted; its pre-merge
+  checks stand at four passed, the title
+  check passing outright with no
+  commentary to dismiss; the Trunk bot's
+  note 7247544480 at 403 characters, the
+  standing merge-queue guidance, carries
+  no finding on the round's substance
+  and stands dismissed on that ground in
+  the lane record. The comment census at
+  this hand reads three issue comments
+  (the Trunk note 7247544480, the shell
+  7247546268, and the trigger comment
+  7247548575 at 20 characters posted
+  2026-11-28T23:36:55Z, which requested
+  the manual review), one review, and
+  one review comment. The hosted checks
+  on the exact head 70000351 read seven
+  check runs at this hand, every one
+  completed: gate twice success, CodeQL
+  success, Analyze (actions), Analyze
+  (python), and Analyze (rust) success,
+  and CodeRabbit success. Item 3 of the
+  storefront stands PASSING, verified at
+  this hand in its three homes: the
+  repository description read through
+  the API, line 3 of the README, and the
+  description field of Cargo.toml at 133
+  bytes, each carrying the standing
+  sentence byte for byte, Before
+  anything irreversible runs, the agent
+  states in writing what it believes is
+  about to happen. Then reality grades
+  the sentence. WW-62 stands carried by
+  name in its standing form: its ground,
+  the field's absence, closed on the
+  base ef4c2e07 and again on 424310e8,
+  and it is carried by name again on
+  this round's base f7516f92. The README
+  rounds line moves to 35 of 100 in this
+  closure commit only. The round's
+  weather stands here in full at this
+  hand: the build slot and restart
+  weather stands as WW-206 states it,
+  chain A queued about fifteen minutes
+  on the slot, the gated chain's first
+  launch queued about nineteen minutes
+  and failed on the lane's own
+  invocation error before any stage ran,
+  its second launch queued about forty
+  five minutes and died queued in a
+  runtime restart wave, and its third
+  launch queued about fourteen minutes
+  and ran whole. The head gate's weather
+  stands here likewise: its first
+  launch, launched 2026-11-28T20:51:33Z
+  and banked in headgate35_launch1.log,
+  queued about two hours on the build
+  slot behind a long harness run and two
+  further waiters, the queue frozen in
+  order at every check, and died queued
+  in a runtime restart wave, its chain
+  and gate logs never opened, and counts
+  nowhere; its second launch, launched
+  2026-11-28T22:51:02Z and banked in
+  headgate35_launch2.log, acquired the
+  slot at once in the cleared
+  post-restart queue and ran run 2
+  whole; and its third launch, launched
+  2026-11-28T22:55:38Z and banked in
+  headgate35_launch3.log, queued about
+  twenty five minutes and ran run 3
+  whole. The pushes stand here in full:
+  three pushes land the round on
+  refine/ww-round35, the slice 55c3e3c4
+  (tree 21f298af) carrying CONTRACT.md
+  alone, the closure 46c3f463 (tree
+  1d3a6e79) carrying CONTRACT.md and
+  README.md, and the repair 70000351
+  (tree c91ce8f3) carrying CONTRACT.md
+  alone with the doubled opening labels
+  of WW-204 to WW-207, WW-205's
+  regression sentences, WW-207's opening
+  sentences, and WW-206's staging
+  sentences as its scope, each verified
+  by branch-ref and commit-chain
+  read-back immediately after it landed
+  and each pushed tree equal to its
+  staged tree blob for blob; the
+  completion commit then amends this
+  item's step 0 and pushes sentences
+  alone in CONTRACT.md, a file no gate
+  stage reads, so the pushed closure's
+  code stands gated whole at the head
+  gate's second whole run.
