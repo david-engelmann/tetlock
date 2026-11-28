@@ -12687,8 +12687,7 @@ reviews, before the repair code).
   the head gate's second run.
 
 
-- WW-204. WW-204 (read-back of Round 34,
-  PR 61). PR 61, Round 34: the kind
+- WW-204. PR 61, Round 34: the kind
   field's own forms, CodeRabbit silent
   at both heads, and the three
   corrections from PR 59 discharged. It
@@ -12790,45 +12789,48 @@ reviews, before the repair code).
   the sentence.), and WW-62 stands open
   by name, its trigger unmet.
 
-- WW-205. WW-205 (regression). The
-  differential stands at its standing
-  expectation: 98 cases, 591 steps, 0
-  failures (bank differential35.log; the
-  runner starting 2026-11-28T19:05:54Z
-  on the base gate's binary, its window
-  open after two probes at
-  2026-11-28T19:06:16Z,
-  DIFFERENTIAL_EXIT 0 at
-  2026-11-28T19:16:28Z). The battery
-  stands at its standing split in the
-  gated chain on the closure tree: 58
-  cells, 40 passing outright and 18 by
-  design, grading-08b named among the
-  by-design cells as the standing
-  divergent cell (bank battery35.log,
-  BATTERY35_EXIT 0; bank
-  battery2_35.log, BATTERY2_35_EXIT 0).
-  The pins stand verified in chain B
-  with the independent second capture
-  matched before the gate (pins stage
-  start 2026-11-28T18:48:30Z,
-  PINS35_EXIT 0; verify stage start
-  2026-11-28T19:02:09Z, SECOND CAPTURE
-  MATCHES BANK, VERIFY_PINS35_EXIT 0).
-  The oracle stands re-verified (oracle
-  stage start 2026-11-28T19:04:30Z,
-  snapshot commit e0244e88, tree
-  1d765b77, ORACLE35_EXIT 0).
+- WW-205. The regression stands
+  re-derived whole at this hand. The
+  direct differential over the 98
+  standing cases runs 591 steps with 0
+  failures at its standing expectation,
+  its exit marker reading
+  DIFFERENTIAL_EXIT 0. The battery
+  stands 58 in its standing split: 24
+  grading cells, grading-08b among them
+  standing and passing (offset spellings
+  land on the same UTC date as the Z
+  spelling), 11 draw cells, 11 chain
+  cells, and 12 pins cells. The pins
+  stand re-derived: flighttape's tree
+  prefix afd4d7d1 over 50 blobs and
+  onrecord's prefix 1ea53c3d over 20
+  blobs, the planted mutation of
+  .github/workflows/ci.yml convicted on
+  both (the flighttape mutation
+  rewriting blob 19340a1e to 09340a1e),
+  the restore cells standing, and the
+  independent second capture matched
+  against the bank before the gate. The
+  oracle stands re-verified against its
+  canonical snapshot e0244e88, tree
+  1d765b77 over 30 blobs, every snapshot
+  blob's identity recomputed and
+  asserted, the staged tree matching the
+  snapshot on its five files, and the
+  renamed package differing on four
+  files at two changed lines each, eight
+  changed lines in total, the import
+  rewrites and nothing else.
 
-- WW-206. WW-206 (gate). The local gate
-  ran at the base tree and at the head
-  tree under the evidence retention
-  rule, every stage's output banked
-  under its own file at launch time.
-  Base tree (the tetlock-r35 extraction
-  of main f7516f92): chain A whole at
-  launch 1, launched
-  2026-11-28T18:48:23Z (bank
+- WW-206. The local gate ran at the base
+  tree and at the head tree under the
+  evidence retention rule, every stage's
+  output banked under its own file at
+  launch time. Base tree (the
+  tetlock-r35 extraction of main
+  f7516f92): chain A whole at launch 1,
+  launched 2026-11-28T18:48:23Z (bank
   chain35a_launch1.log), queued about 15
   minutes on the shared build slot
   (chain A start 2026-11-28T19:03:05Z,
@@ -12937,7 +12939,7 @@ reviews, before the repair code).
   CONTRACT.md alone, in this item's head
   gate sentences and WW-208's weather
   sentences, and no gate stage reads
-  CONTRACT.md. Staging runs four times
+  CONTRACT.md. Staging runs five times
   whole: run 1 staging the slice and
   closure from the base extraction
   tetlock-r35 into stage_slice and
@@ -12949,22 +12951,31 @@ reviews, before the repair code).
   the head gate's second whole run, its
   diff against run 2 confined to this
   item's head gate sentences and
-  WW-208's weather sentences, and run 4
-  restaging both for the completion
-  commit, its diff against run 3
-  confined to this item's staging
-  sentences and WW-208's step 0 and
-  pushes sentences. The survival check
-  runs fresh before the pushes: main
-  stands at f7516f92, tree 7be4de20 over
-  22 blobs, differing from the staged
-  head tree in exactly CONTRACT.md and
-  README.md. The Python codepoint scan
-  over the base tree reports no em
-  dashes and no en dashes (22 text
-  files; banks scan_base35.txt,
-  scan_closure35.txt, and
-  scan_closure35_run2.txt), the planted
+  WW-208's weather sentences, run 4
+  restaging both for the repair commit,
+  its diff against run 3 confined to the
+  doubled opening labels of WW-204,
+  WW-205, WW-206, and WW-207 as first
+  staged, WW-205's regression sentences
+  re-derived from the banks in the
+  standing form, WW-207's opening
+  sentences, and this item's staging
+  sentences, and run 5 restaging both
+  for the completion commit, its diff
+  against run 4 confined to this item's
+  staging sentences and WW-208's step 0
+  and pushes sentences. The survival
+  check runs fresh before the pushes:
+  main stands at f7516f92, tree 7be4de20
+  over 22 blobs, differing from the
+  staged head tree in exactly
+  CONTRACT.md and README.md. The Python
+  codepoint scan over the base tree
+  reports no em dashes and no en dashes
+  (22 text files; banks scan_base35.txt,
+  scan_closure35.txt,
+  scan_closure35_run2.txt, and
+  scan_closure35_run3.txt), the planted
   control holding both dashes convicted
   at each scan. The banks this item
   names stand in the lane scratch at
@@ -12994,27 +13005,34 @@ reviews, before the repair code).
   chain35head.log, gate_head35_run2.log,
   gate_head35_run3.log, scan_base35.txt,
   scan_closure35.txt,
-  scan_closure35_run2.txt.
+  scan_closure35_run2.txt,
+  scan_closure35_run3.txt.
 
-- WW-207. WW-207 (fresh surface: the
-  subject field's own forms).
-  subjforms35, 22 cells: the control on
-  an empty directory; a sound confession
-  standing alone; four
-  malformed-confession families (the
-  subject absent, null, the empty
-  string, a whitespace-only string);
-  four load-defect families (the subject
-  a number, a boolean, an array, an
-  object); nine invisible-outcome
+- WW-207. One further fresh twin surface
+  stands measured, the subject field's
+  own forms, proposed in the lane record
+  before any run and run under the gated
+  chain at 22 of 22 cells on its first
+  gated run with no re-contracting, its
+  summary line reading SUBJFORMS35:
+  22/22 cells passed. subjforms35, 22
+  cells: the control on an empty
+  directory; a sound confession standing
+  alone; four malformed-confession
   families (the subject absent, null,
-  the empty string, the bare confession
-  id without the prefix, the capitalized
-  Confession prefix, a space after the
-  colon, the exact prefix and id
-  carrying a trailing space, the prefix
-  alone, and a grade outside the fixed
-  set under the capitalized prefix); the
+  the empty string, a whitespace-only
+  string); four load-defect families
+  (the subject a number, a boolean, an
+  array, an object); nine
+  invisible-outcome families (the
+  subject absent, null, the empty
+  string, the bare confession id without
+  the prefix, the capitalized Confession
+  prefix, a space after the colon, the
+  exact prefix and id carrying a
+  trailing space, the prefix alone, and
+  a grade outside the fixed set under
+  the capitalized prefix); the
   misdirected outcome whose subject
   names the second of two confessions;
   and two view-refusing families (the
@@ -13026,17 +13044,15 @@ reviews, before the repair code).
   minted sound by the oracle's derive_id
   over the claim as stored, the family's
   subject spelling standing in the claim
-  before minting. Result: SUBJFORMS35:
-  22/22 cells passed at its first gated
-  run, no re-contracting. The twins
-  agree on every celled posture: a
-  confession whose subject is absent,
-  null, the empty string, or a
-  whitespace-only string loads sound and
-  stands malformed, the tally counting
-  it malformed and excluding it, the
-  wall excluding it, the ledger listing
-  it with its action as stored and under
+  before minting. The twins agree on
+  every celled posture: a confession
+  whose subject is absent, null, the
+  empty string, or a whitespace-only
+  string loads sound and stands
+  malformed, the tally counting it
+  malformed and excluding it, the wall
+  excluding it, the ledger listing it
+  with its action as stored and under
   malformed with the no subject naming
   the action reason, and a grade aimed
   at it refusing on both arms with the
