@@ -13111,28 +13111,66 @@ reviews, before the repair code).
   the regression. WW-206 re-derives the
   gate at both trees. WW-207 measures
   the subject field's own forms. Step 0
-  for this round stands in the
-  completion of this item at the final
-  staging. Item 3 of the storefront
-  stands PASSING, verified at this hand
-  in its three homes: the repository
-  description read through the API, line
-  3 of the README, and the description
-  field of Cargo.toml at 133 bytes, each
-  carrying the standing sentence byte
-  for byte, Before anything irreversible
-  runs, the agent states in writing what
-  it believes is about to happen. Then
-  reality grades the sentence. WW-62
-  stands carried by name in its standing
-  form: its ground, the field's absence,
-  closed on the base ef4c2e07 and again
-  on 424310e8, and it is carried by name
-  again on this round's base f7516f92.
-  The README rounds line moves to 35 of
-  100 in this closure commit only. The
-  round's weather stands here in full at
-  this hand: the build slot and restart
+  for this round stands here in its full
+  form at the repair head: the shell
+  7247546268 stands banked whole in the
+  lane record at 8,469 characters in its
+  settled reading at the repair head,
+  last edited 2026-11-28T23:39:07Z,
+  under the filename
+  shell63_repair_head_8469.txt, its
+  in-progress form banked before it at
+  5,202 characters under
+  shell63_repair_head_5202.txt; it
+  generated one actionable comment, the
+  Minor review comment 4729267160 asking
+  that the pushes stand recorded in this
+  item, discharged in this completion of
+  the pushes sentences below, the
+  round's standing mechanism projected
+  in WW-206's staging sentences before
+  the finding was posted; its pre-merge
+  checks stand at four passed, the title
+  check passing outright with no
+  commentary to dismiss; the Trunk bot's
+  note 7247544480 at 403 characters, the
+  standing merge-queue guidance, carries
+  no finding on the round's substance
+  and stands dismissed on that ground in
+  the lane record. The comment census at
+  this hand reads three issue comments
+  (the Trunk note 7247544480, the shell
+  7247546268, and the trigger comment
+  7247548575 at 20 characters posted
+  2026-11-28T23:36:55Z, which requested
+  the manual review), one review, and
+  one review comment. The hosted checks
+  on the exact head 70000351 read seven
+  check runs at this hand, every one
+  completed: gate twice success, CodeQL
+  success, Analyze (actions), Analyze
+  (python), and Analyze (rust) success,
+  and CodeRabbit success. Item 3 of the
+  storefront stands PASSING, verified at
+  this hand in its three homes: the
+  repository description read through
+  the API, line 3 of the README, and the
+  description field of Cargo.toml at 133
+  bytes, each carrying the standing
+  sentence byte for byte, Before
+  anything irreversible runs, the agent
+  states in writing what it believes is
+  about to happen. Then reality grades
+  the sentence. WW-62 stands carried by
+  name in its standing form: its ground,
+  the field's absence, closed on the
+  base ef4c2e07 and again on 424310e8,
+  and it is carried by name again on
+  this round's base f7516f92. The README
+  rounds line moves to 35 of 100 in this
+  closure commit only. The round's
+  weather stands here in full at this
+  hand: the build slot and restart
   weather stands as WW-206 states it,
   chain A queued about fifteen minutes
   on the slot, the gated chain's first
@@ -13162,6 +13200,26 @@ reviews, before the repair code).
   2026-11-28T22:55:38Z and banked in
   headgate35_launch3.log, queued about
   twenty five minutes and ran run 3
-  whole. The pushes stand here in full
-  in the completion of this item at the
-  final staging.
+  whole. The pushes stand here in full:
+  three pushes land the round on
+  refine/ww-round35, the slice 55c3e3c4
+  (tree 21f298af) carrying CONTRACT.md
+  alone, the closure 46c3f463 (tree
+  1d3a6e79) carrying CONTRACT.md and
+  README.md, and the repair 70000351
+  (tree c91ce8f3) carrying CONTRACT.md
+  alone with the doubled opening labels
+  of WW-204 to WW-207, WW-205's
+  regression sentences, WW-207's opening
+  sentences, and WW-206's staging
+  sentences as its scope, each verified
+  by branch-ref and commit-chain
+  read-back immediately after it landed
+  and each pushed tree equal to its
+  staged tree blob for blob; the
+  completion commit then amends this
+  item's step 0 and pushes sentences
+  alone in CONTRACT.md, a file no gate
+  stage reads, so the pushed closure's
+  code stands gated whole at the head
+  gate's second whole run.
