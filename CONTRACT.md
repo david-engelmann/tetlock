@@ -14107,10 +14107,10 @@ reviews, before the repair code).
   integration, with fmt, clippy, test,
   and build all exit 0, and each run's
   binary stands byte-identical to the
-  base run's. Staging stands in three
-  runs at this hand: the slice staging
-  at stage_slice and the closure staging
-  at stage_closure, each built from the
+  base run's. Staging stands in four
+  runs: the slice staging at stage_slice
+  and the closure staging at
+  stage_closure, each built from the
   base extraction at
   /home/hatch/workspace/tetlock-r37 with
   this round's items appended to
@@ -14121,25 +14121,36 @@ reviews, before the repair code).
   standing at stage_slice_run1 and
   stage_closure_run1 for the first run,
   at stage_slice_run2 and
-  stage_closure_run2 for the second, and
-  at stage_slice_run3 and
-  stage_closure_run3 for the third. The
+  stage_closure_run2 for the second, at
+  stage_slice_run3 and
+  stage_closure_run3 for the third, and
+  at stage_slice_run4 and
+  stage_closure_run4 for the fourth. The
   pushed closure is the third run's,
   differing from the closure the head
   gate's second run gated in WW-216's
   head gate, staging, scan, and banks
-  sentences alone. Every scan bank this
-  round leaves on disk stands named
-  here: scan_base37.txt over the base
-  extraction at
+  sentences alone. The fourth run is the
+  completion staging, built after step 0
+  stood at the closure head, differing
+  from the pushed closure in CONTRACT.md
+  alone in WW-216's staging, scan, and
+  banks sentences and WW-218's weather,
+  step 0, and pushes sentences. Every
+  scan bank this round leaves on disk
+  stands named here: scan_base37.txt
+  over the base extraction at
   /home/hatch/workspace/tetlock-r37,
   scan_closure37.txt over the first
   run's closure staging at
   stage_closure, scan_closure37_run2.txt
   over the second run's closure staging
-  at stage_closure, and
+  at stage_closure,
   scan_closure37_run3.txt over the third
   run's closure staging at
+  stage_closure, and
+  scan_closure37_run4.txt over the
+  fourth run's closure staging at
   stage_closure.
 
 - WW-217. One further fresh surface
@@ -14229,17 +14240,109 @@ reviews, before the repair code).
   whole at its launch 3 with its
   launches 1 and 2 died queued at two
   runtime restarts and counted nowhere
-  on their status notes, and the gated
-  chain whole at its launch 1 with the
+  on their status notes, the gated chain
+  whole at its launch 1 with the
   asserter field's own forms at 23 of 23
-  at its first gated run. The head gate,
-  the survival check, and the pushes
-  stand in the completion of this item
-  at the final staging. Step 0 for this
-  round stands in the completion of this
-  item at the final staging. Where this
+  at its first gated run, and the head
+  gate whole in two runs across two
+  launches. The survival check stood
+  fresh before the pushes: main at
+  0f0a5f07, its tree at 64313c93 over 22
+  blobs, the staged head tree differing
+  from it in exactly CONTRACT.md and
+  README.md with no local file standing
+  outside it. The pushes stand as
+  follows. The slice stands at 646320e4
+  on the parent 0f0a5f07 at tree
+  35758fea carrying CONTRACT.md alone.
+  The closure stands on the slice at
+  f1997be1 at tree 80f81fb9 carrying
+  CONTRACT.md and README.md. Each push
+  stands verified by branch-ref and
+  commit-chain read-back immediately,
+  each pushed tree equal to its staged
+  tree blob for blob. The completion
+  stands on the closure carrying
+  CONTRACT.md alone, amending WW-216's
+  staging, scan, and banks sentences and
+  this item's weather, step 0, and
+  pushes sentences alone. Step 0 for
+  this round stands as follows at the
+  closure head f1997be1. Four comments
+  stand on the pull request at this
+  hand: the Trunk note 7253086708 at 403
+  characters, created
+  2026-11-29T08:24:37Z; the shell
+  7253092703, banked whole at 8,662
+  characters, created
+  2026-11-29T08:25:11Z and edited
+  2026-11-29T08:28:06Z, under
+  shell67_closure_head_8662.txt in this
+  round's scratch; the trigger comment
+  7253090881 at 20 characters posted
+  2026-11-29T08:25:01Z; and the
+  CodeRabbit auto-generated reply
+  7253133667 at 573 characters, created
+  2026-11-29T08:29:04Z and edited
+  2026-11-29T08:29:08Z. One review
+  stands on the pull request,
+  6102082196, submitted
+  2026-11-29T08:28:02Z in the COMMENTED
+  state, carrying two review comments,
+  4730644175 on CONTRACT.md and
+  4730644177 on README.md, each created
+  2026-11-29T08:28:01Z. The shell
+  carries no actionable comment: its
+  walkthrough, summary, and file list
+  match the pushed trees, and its Merge
+  Risk note, observing that the closure
+  accounts stand deferred and the README
+  count precedes recorded verdicts, is
+  dismissed in one line, since it
+  observes the round's own stated
+  two-stage form, which this completion
+  discharges and the body's Known
+  deviations state. Review comment
+  4730644175, asking that WW-218 include
+  the head gate, survival, push, and
+  step 0 accounts or name the commit
+  holding them, stands discharged by
+  this completion, which carries those
+  accounts into WW-216 and this item in
+  full and keeps only the final-head
+  account deferred, as the comment
+  leaves unchanged. Review comment
+  4730644177, asking that the README
+  count hold at 36 until the reviews and
+  verdicts are recorded, is dismissed in
+  one line: the count moves in the
+  closure commit under this bench's
+  standing practice, the three reviews
+  running as the post-landing re-audit
+  with their verdicts carried in the
+  owner's completion record on the pull
+  request, as PR 65's stands, and the
+  body's Known deviations state it. The
+  hosted checks on the closure head
+  stand completed: the gate twice with
+  conclusion success, CodeQL with
+  conclusion success, Analyze (actions),
+  Analyze (python), and Analyze (rust)
+  each with conclusion success, and
+  CodeRabbit with conclusion success,
+  the pre-merge checks four passed and
+  the title check passed with
+  commentary. CodeRabbit's one external
+  change to the pull request's own text
+  stands stated here and in the body:
+  its edit of the body at the closure
+  head, from 22,027 to 22,664
+  characters, the lane's text standing
+  intact as a prefix with its summary
+  appended, and the final re-patch
+  restoring the body whole. Where this
   item's step 0 account stands scoped to
-  an earlier head, the final head's
+  the closure head, the final head's
   shell in its banked form under its
   distinct filename, its disposition,
   the comment census at the final hand,
