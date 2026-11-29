@@ -13686,3 +13686,59 @@ reviews, before the repair code).
   whitespace alone with no final period,
   and non-ASCII sentence shapes, stand
   unmeasured by this surface.
+
+
+- WW-213. Round 36 closes. WW-209 reads
+  PR 63 back whole and discharges its
+  three corrections. WW-210 re-derives
+  the regression. WW-211 re-derives the
+  gate at both trees. WW-212 measures
+  the text field's own forms. Step 0 for
+  this round runs at each head the round
+  pushes, the shell banked whole under a
+  distinct filename per head in the lane
+  record; this item's step 0 account
+  stands completed in its full form in
+  the completion commit, which amends
+  this item's step 0 and pushes
+  sentences and WW-211's staging, scan,
+  and banks sentences alone in
+  CONTRACT.md beyond the pushed closure
+  tree, and states there the shell and
+  its disposition, the hosted checks on
+  the exact head the account names, the
+  comment census at its hand, any
+  external change to the pull request's
+  own text, and what rides into Round
+  37's read-back item and in what form.
+  Item 3 of the storefront stands
+  PASSING, verified at this hand in its
+  three homes: the repository
+  description read through the API, line
+  3 of the README, and the description
+  field of Cargo.toml at 133 bytes, each
+  carrying the standing sentence byte
+  for byte, Before anything irreversible
+  runs, the agent states in writing what
+  it believes is about to happen. Then
+  reality grades the sentence. WW-62
+  stands carried by name in its standing
+  form: its ground, the field's absence,
+  closed on the base ef4c2e07 and again
+  on 424310e8, and it is carried by name
+  again on this round's base d4b492d1.
+  The README rounds line moves to 36 of
+  100 in this closure commit only. The
+  round's weather stands completed in
+  the completion commit in the same
+  amendment, in full at its hand: the
+  build slot and restart weather as
+  WW-211 states it, and the head gate's
+  and step 0's weather beside it. The
+  pushes stand completed in the
+  completion commit in the same
+  amendment, each verified by branch-ref
+  and commit-chain read-back immediately
+  after it landed and each pushed tree
+  equal to its staged tree blob for
+  blob.
