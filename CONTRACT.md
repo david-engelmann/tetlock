@@ -13513,38 +13513,37 @@ reviews, before the repair code).
   CONTRACT.md alone, in this item's head
   gate, staging, scan, survival, and
   banks sentences, and no gate stage
-  reads CONTRACT.md. Staging runs three
-  times whole at this hand: run 1
-  staging the slice and closure from the
-  base extraction tetlock-r36 into
-  stage_slice and stage_closure, run 2
-  restaging both after the head gate's
-  first whole run, its diff against run
-  1 confined to this item's head gate
-  and staging sentences, and run 3
-  restaging both after the head gate's
-  second whole run, its diff against run
-  2 confined to this item's head gate,
-  staging, scan, survival, and banks
-  sentences; a completion staging stands
-  projected in WW-213, run 4 restaging
-  both for the completion commit, its
-  diff against run 3 confined to this
-  item's staging, scan, and banks
-  sentences and WW-213's step 0 and
-  pushes sentences. The survival check
-  runs fresh before the pushes: main
-  stands at d4b492d1, tree 951a1fb2 over
-  22 blobs, differing from the staged
-  head tree in exactly CONTRACT.md and
-  README.md, no local extras (bank
-  survival36.json). The Python codepoint
-  scan over the base tree reports no em
-  dashes and no en dashes (22 text
-  files; banks scan_base36.txt,
-  scan_closure36.txt,
-  scan_closure36_run2.txt, and
-  scan_closure36_run3.txt), the planted
+  reads CONTRACT.md. Staging runs four
+  times whole: run 1 staging the slice
+  and closure from the base extraction
+  tetlock-r36 into stage_slice and
+  stage_closure, run 2 restaging both
+  after the head gate's first whole run,
+  its diff against run 1 confined to
+  this item's head gate and staging
+  sentences, run 3 restaging both after
+  the head gate's second whole run, its
+  diff against run 2 confined to this
+  item's head gate, staging, scan,
+  survival, and banks sentences, and run
+  4 restaging both for the completion
+  commit, its diff against run 3
+  confined to this item's staging, scan,
+  and banks sentences and WW-213's step
+  0 and pushes sentences. The survival
+  check runs fresh before the pushes:
+  main stands at d4b492d1, tree 951a1fb2
+  over 22 blobs, differing from the
+  staged head tree in exactly
+  CONTRACT.md and README.md, no local
+  extras (bank survival36.json). The
+  Python codepoint scan over the base
+  tree reports no em dashes and no en
+  dashes (22 text files; banks
+  scan_base36.txt, scan_closure36.txt,
+  scan_closure36_run2.txt,
+  scan_closure36_run3.txt, and
+  scan_closure36_run4.txt), the planted
   control holding both dashes convicted
   at each scan. The banks this item
   names stand in the lane scratch at
@@ -13572,6 +13571,7 @@ reviews, before the repair code).
   scan_closure36.txt,
   scan_closure36_run2.txt,
   scan_closure36_run3.txt,
+  scan_closure36_run4.txt,
   survival36.json.
 
 - WW-212. One further fresh twin surface
@@ -13694,51 +13694,111 @@ reviews, before the repair code).
   the regression. WW-211 re-derives the
   gate at both trees. WW-212 measures
   the text field's own forms. Step 0 for
-  this round runs at each head the round
-  pushes, the shell banked whole under a
-  distinct filename per head in the lane
-  record; this item's step 0 account
-  stands completed in its full form in
-  the completion commit, which amends
-  this item's step 0 and pushes
-  sentences and WW-211's staging, scan,
-  and banks sentences alone in
-  CONTRACT.md beyond the pushed closure
-  tree, and states there the shell and
-  its disposition, the hosted checks on
-  the exact head the account names, the
-  comment census at its hand, any
-  external change to the pull request's
-  own text, and what rides into Round
-  37's read-back item and in what form.
-  Item 3 of the storefront stands
-  PASSING, verified at this hand in its
-  three homes: the repository
-  description read through the API, line
-  3 of the README, and the description
-  field of Cargo.toml at 133 bytes, each
-  carrying the standing sentence byte
-  for byte, Before anything irreversible
-  runs, the agent states in writing what
-  it believes is about to happen. Then
-  reality grades the sentence. WW-62
-  stands carried by name in its standing
-  form: its ground, the field's absence,
-  closed on the base ef4c2e07 and again
-  on 424310e8, and it is carried by name
-  again on this round's base d4b492d1.
-  The README rounds line moves to 36 of
-  100 in this closure commit only. The
-  round's weather stands completed in
-  the completion commit in the same
-  amendment, in full at its hand: the
-  build slot and restart weather as
-  WW-211 states it, and the head gate's
-  and step 0's weather beside it. The
-  pushes stand completed in the
-  completion commit in the same
-  amendment, each verified by branch-ref
+  this round stands here in its full
+  form at the closure head: the shell
+  7249145521 stands banked whole in the
+  lane record at 11,050 characters in
+  its settled reading at the closure
+  head, last edited
+  2026-11-29T02:01:45Z, under the
+  filename
+  shell65_closure_head_11050.txt; it
+  generated no actionable comment, no
+  review, and no review comment; its
+  pre-merge checks stand at four passed,
+  the title check passing with
+  commentary on the title's length and
+  round jargon that carries no finding
+  on the round's substance; the Trunk
+  bot's note 7249143440 at 403
+  characters, the standing merge-queue
+  guidance, carries no finding on the
+  round's substance and stands dismissed
+  on that ground in the lane record.
+  CodeRabbit also edited this pull
+  request's body on its own account at
+  the closure head, appending its
+  summary furniture after the lane's
+  final byte (the body as created at
+  23,964 characters reading 24,665 with
+  the append, the lane's text intact as
+  a prefix); the lane's final re-patch
+  restores the body whole, and the event
+  stands stated here and in the body's
+  Step 0 section and Known deviations.
+  The comment census at this hand reads
+  four issue comments (the Trunk note
+  7249143440, the shell 7249145521, the
+  trigger comment 7249146037 at 20
+  characters posted
+  2026-11-29T02:00:00Z, which requested
+  the manual review, and CodeRabbit's
+  auto-generated reply 7249189089 at 573
+  characters, edited
+  2026-11-29T02:04:08Z), no review, and
+  no review comment. The hosted checks
+  on the exact head bbcacfa9 read seven
+  check runs at this hand, every one
+  completed: gate twice success, CodeQL
+  success, Analyze (actions), Analyze
+  (python), and Analyze (rust) success,
+  and CodeRabbit success. This item's
+  step 0 account stands scoped to the
+  closure head: the completion head's
+  step 0 account, the shell's form at
+  the final head, the hosted checks on
+  the final head, and the census at the
+  final hand, rides into Round 37's
+  read-back item WW-214, which carries
+  it in the remedy's form. Item 3 of the
+  storefront stands PASSING, verified at
+  this hand in its three homes: the
+  repository description read through
+  the API, line 3 of the README, and the
+  description field of Cargo.toml at 133
+  bytes, each carrying the standing
+  sentence byte for byte, Before
+  anything irreversible runs, the agent
+  states in writing what it believes is
+  about to happen. Then reality grades
+  the sentence. WW-62 stands carried by
+  name in its standing form: its ground,
+  the field's absence, closed on the
+  base ef4c2e07 and again on 424310e8,
+  and it is carried by name again on
+  this round's base d4b492d1. The README
+  rounds line moves to 36 of 100 in this
+  closure commit only. The round's
+  weather stands here in full at this
+  hand: the build slot weather stands as
+  WW-211 states it, chain A's first
+  launch queued about 23 minutes on the
+  slot and killed queued, its exec
+  session ended by SIGTERM, before any
+  stage ran, its second launch queued
+  about 13 minutes and running whole,
+  chain B and the gated chain each
+  running whole at one launch, and the
+  head gate's two launches queued about
+  12 minutes and about one minute, each
+  running its run whole; no stage of any
+  chain failed, and no launch died after
+  acquiring the slot. The pushes stand
+  here in full: two pushes land the
+  round on refine/ww-round36 at this
+  hand, the slice 6d373064 (tree
+  04b5c6eb) carrying CONTRACT.md alone
+  and the closure bbcacfa9 (tree
+  4788e4dd) carrying CONTRACT.md and
+  README.md, each verified by branch-ref
   and commit-chain read-back immediately
   after it landed and each pushed tree
   equal to its staged tree blob for
-  blob.
+  blob; the completion commit then
+  amends WW-211's staging, scan, and
+  banks sentences and this item's step 0
+  and pushes sentences alone in
+  CONTRACT.md, a file no gate stage
+  reads, so the pushed closure's code
+  stands gated whole at the head gate's
+  second whole run.
