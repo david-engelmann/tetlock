@@ -13802,3 +13802,422 @@ reviews, before the repair code).
   reads, so the pushed closure's code
   stands gated whole at the head gate's
   second whole run.
+
+
+- WW-214. Round 36's pull request 65
+  read back whole at this hand, landing
+  comment, completion record, and all.
+  Its body stands at 32,701 characters
+  with the bench owner's completion
+  record appended (28,685 characters as
+  the Round 36 lane left it). Its chain
+  stands in three commits: the slice
+  6d373064 at tree 04b5c6eb carrying
+  CONTRACT.md alone, the closure
+  bbcacfa9 at tree 4788e4dd carrying
+  CONTRACT.md and README.md, and the
+  completion 03b3bd2f at tree 64313c93
+  carrying CONTRACT.md alone, confined
+  to WW-211's staging, scan, and banks
+  sentences and WW-213's step 0 and
+  pushes sentences, no repair commit
+  standing anywhere in the chain. It
+  landed as squash 0f0a5f07, the main
+  this round builds on. Six comments
+  stand on it at this hand and no review
+  and no review comment stand on it at
+  any head. The one correction this
+  round discharges stands in one line:
+  WW-211 states chain B launched
+  2026-11-29T00:25:45Z against bank
+  chainb36_launch1.log, whose own line
+  reads 2026-11-29T00:25:39Z, the stated
+  instant being the pins stage's start,
+  with no queue, duration, or gate
+  figure resting on it. PR 65's
+  completion head's step 0 account
+  stands here in full, per the
+  omitted-head remedy and WW-213's own
+  deferral sentence. The shell
+  7249145521 stands banked whole at the
+  final head at 13,752 characters,
+  edited 2026-11-29T02:08:41Z, under
+  shell65_final_head_13752.txt in the
+  Round 36 scratch, and at the closure
+  head at 11,050 characters, edited
+  2026-11-29T02:01:45Z, under
+  shell65_closure_head_11050.txt. No
+  actionable comment stands at either
+  head: the shell's single minor, a
+  missing std::process import in a
+  documentation snippet, was never an
+  actionable finding against this code,
+  its walkthrough, summary, and file
+  list matched the pushed trees, and the
+  one nitpick line it carries, under
+  WW-202, carried no finding. No review
+  and no review comment stand on the
+  pull request at the final head. The
+  hosted checks on the final head stand
+  as PR 65's body names them: the gate
+  twice with conclusion success, CodeQL
+  with conclusion success, Analyze
+  (actions), Analyze (python), and
+  Analyze (rust) each with conclusion
+  success, and the CodeRabbit status
+  neutral, the pre-merge checks four
+  passed, and the merge queue's own run
+  also stands completed with conclusion
+  success at this hand. The remaining
+  comments stand as WW-213 carried them:
+  the Trunk note 7249143440, standing at
+  this hand at 113 characters in its
+  merged form, created
+  2026-11-29T01:59:44Z and edited
+  2026-11-29T02:24:05Z, the trigger
+  comment 7249146037 at 20 characters
+  posted 2026-11-29T02:00:00Z, the
+  CodeRabbit auto-generated reply
+  7249189089 at 573 characters created
+  2026-11-29T02:04:04Z and edited
+  2026-11-29T02:04:08Z, the merge
+  comment 7249314729 at 12 characters
+  posted 2026-11-29T02:15:47Z, and the
+  landing comment 7249680879 at 4,478
+  characters posted 2026-11-29T02:50:33Z
+  carrying this round's charges.
+  CodeRabbit's one external change to
+  the pull request's own text, its edit
+  of the body at the closure head,
+  stands stated in WW-213, in the body's
+  Step 0 section, and in its Known
+  deviations. Round 36 stands contracted
+  as its items state it. The survival
+  check stood fresh before its pushes:
+  main at d4b492d1, its tree at 951a1fb2
+  over 22 blobs, differing from the
+  staged head tree in exactly
+  CONTRACT.md and README.md with no
+  local file standing outside it. Its
+  chain A stands whole at its launch 2,
+  its launch 1 launched
+  2026-11-29T00:25:53Z, queued about 23
+  minutes, killed queued by SIGTERM from
+  outside the lane, its out bank at 0
+  bytes, counted nowhere on
+  chain36a_launch1_status.txt; its
+  launch 2 launched 00:52:41Z, queued
+  about 13 minutes, chain start
+  01:05:52Z, window open after 2 probes
+  01:06:12Z, base gate run 1 start
+  01:06:13Z at registry 76 bytes and 31
+  tests, its binary at 2,018,560 bytes
+  and sha256 bef8abf5, the differential
+  start 01:08:22Z at 98 cases, 591
+  steps, 0 failures, DIFFERENTIAL_EXIT 0
+  at 01:18:06Z. Its chain B stands whole
+  at its launch 1: launch bank line
+  2026-11-29T00:25:39Z, pins start
+  00:25:45Z at PINS36_EXIT 0 with
+  flighttape at tree afd4d7d1 over 50
+  blobs and onrecord at tree 1ea53c3d
+  over 20 blobs and the planted ci.yml
+  mutation convicted on both, verify
+  start 00:33:45Z with the second
+  capture matching the bank, oracle
+  start 00:35:40Z with snapshot e0244e88
+  and tree 1d765b77 over 30 blobs and
+  the renamed package differing on four
+  files at two changed lines each. Its
+  gated chain stands whole at its launch
+  1: launched 01:19:18Z, window
+  01:19:39Z, the battery at 24 of 24
+  with grading-08b named, battery2 at 22
+  of 22 in its split of 11 draw and 11
+  chains, and textforms36 at 25 of 25 at
+  its first gated run. Its head gate
+  stands in two runs across two
+  launches, its launch 1 launched
+  01:33:26Z, queued about 12 minutes,
+  run 1 start 01:46:00Z, its launch 2
+  launched 01:49:15Z, queued about one
+  minute, run 2 start 01:50:45Z, each
+  run at registry 76 bytes and 31 tests
+  with its binary byte-identical to the
+  base run's. Its staging stands in four
+  runs and its scans stand banked as
+  scan_base36.txt, scan_closure36.txt,
+  scan_closure36_run2.txt,
+  scan_closure36_run3.txt, and
+  scan_closure36_run4.txt. WW-62's
+  ground, the field's absence, closed on
+  the base ef4c2e07 and again on
+  424310e8, and was carried by name in
+  Round 36 on d4b492d1; it is carried by
+  name again here on the base 0f0a5f07.
+
+- WW-215. The differential stands
+  re-derived whole at its standing
+  expectation: 98 cases, 591 steps, 0
+  failures. Its runner started
+  2026-11-29T07:35:15Z behind chain A
+  launch 3's base gate run, its window
+  opened after 2 probes at 07:35:36Z,
+  and its exit line reads
+  DIFFERENTIAL_EXIT 0 at 07:41:06Z,
+  banked at differential37.log. The
+  battery stands at 58 cells in its
+  standing split, every cell derived
+  from this round's banks. The grading
+  battery stands at 24 of 24, its start
+  line reading 2026-11-29T07:41:32Z,
+  with grading-08b passing by name among
+  them. The draw and chains battery
+  stands at 22 of 22 in its split of 11
+  draw cells and 11 chains cells, its
+  start line reading
+  2026-11-29T07:41:58Z. The pins stand
+  in chain B's ten cells, five on
+  flighttape and five on onrecord, and
+  in the pin check's own two tests among
+  the gate's 31, the pins' independent
+  second capture matched against the
+  bank before the gate, its verify start
+  line reading 2026-11-29T03:15:08Z
+  against the base gate run's start at
+  07:33:34Z. The oracle stands
+  re-verified: its start line reads
+  2026-11-29T03:18:11Z, its snapshot
+  commit e0244e88, its snapshot tree
+  1d765b77 over 30 blobs with every
+  blob's identity recomputed, the staged
+  ww-oracle package matching the
+  snapshot on all five files, and the
+  renamed package differing from it on
+  four files at two changed lines each.
+
+- WW-216. The local gate stands run at
+  the base tree and at the head tree
+  under the standing retention rule, and
+  its accounting stands complete in this
+  item. The base run, run 1, stands
+  whole: its start line in
+  gate_base37_run1.log reads
+  2026-11-29T07:33:34Z on the tree at
+  /home/hatch/workspace/tetlock-r37, its
+  registry configuration figure stands
+  on its own log line at 76 bytes, fmt,
+  clippy, and test all exit 0, the test
+  count stands at 31, at 3 library and
+  28 integration, the build exits 0, and
+  its binary stands at 2,018,560 bytes
+  at sha256
+  bef8abf56364ae6bda6a406ad1bbbca1f2ce0543e27a3641831ebd54128bbe77,
+  byte-identical to the binary every
+  standing round records. Chain A stands
+  whole at its launch 3, in three
+  launches. Its launch 1 launched
+  2026-11-29T03:02:33Z, its launch bank
+  standing at chain37a_launch1.log,
+  queued on the shared build slot about
+  an hour and a half, and died queued
+  when a runtime restart ended its exec
+  session; at the disk check of
+  2026-11-29T04:32:44Z its out bank
+  chain37a_launch1.out stood at 0 bytes
+  and no chain37a.log and no
+  gate_base37_run1.log stood on disk,
+  counted nowhere on
+  chain37a_launch1_status.txt. Its
+  launch 2 launched
+  2026-11-29T04:33:26Z, its launch bank
+  standing at chain37a_launch2.log,
+  queued on the slot about two hours and
+  fifteen minutes behind another lane's
+  long build, and died queued when a
+  second runtime restart ended its exec
+  session; at the disk check of
+  2026-11-29T06:49:02Z its out bank
+  chain37a_launch2.out stood at 0 bytes
+  and no chain37a.log and no
+  gate_base37_run1.log stood on disk,
+  counted nowhere on
+  chain37a_launch2_status.txt. Its
+  launch 3 launched
+  2026-11-29T06:49:30Z, its launch bank
+  standing at chain37a_launch3.log,
+  queued about 44 minutes, its chain
+  start line reading
+  2026-11-29T07:33:14Z, its window
+  opening after 2 probes at 07:33:34Z,
+  the base gate run above standing as
+  its first stage, its differential
+  following in the same launch at 98
+  cases, 591 steps, 0 failures, and its
+  chain end line reading
+  2026-11-29T07:41:07Z. Chain B stands
+  whole at its launch 1: launched
+  2026-11-29T03:02:33Z, its launch bank
+  standing at chainb37_launch1.log, its
+  window opening after 2 probes at
+  03:02:39Z, its pins stage start line
+  reading 03:02:39Z at PINS37_EXIT 0,
+  its verify stage start line reading
+  03:15:08Z with the second capture
+  matching the bank, and its oracle
+  stage start line reading 03:18:11Z at
+  ORACLE37_EXIT 0, the whole chain
+  carrying no cargo work and never
+  touching the build slot. The gated
+  chain stands whole at its launch 1:
+  launched 2026-11-29T07:41:26Z, its
+  launch bank standing at
+  gated37_launch1.log, its window
+  opening after 2 probes at 07:41:32Z,
+  the battery starting 07:41:32Z at 24
+  of 24, battery2 starting 07:41:58Z at
+  22 of 22, and asserterforms starting
+  07:42:33Z at 23 of 23 cells at its
+  first gated run, the chain carrying no
+  cargo work and running against the
+  base gate run's binary. The head gate
+  stands in two runs across two
+  launches. Its launch 1 launched
+  2026-11-29T07:47:52Z, its launch bank
+  standing at headgate37_launch1.log,
+  queued about 27 minutes, its chain
+  start line reading
+  2026-11-29T08:14:45Z, its window
+  opening after 2 probes at 08:15:06Z,
+  and its run 1 start line in
+  gate_head37_run1.log reading 08:15:06Z
+  on the closure staging at
+  stage_closure. Its launch 2 launched
+  2026-11-29T08:17:21Z, its launch bank
+  standing at headgate37_launch2.log,
+  queued under a minute, its chain start
+  line reading 2026-11-29T08:17:21Z, its
+  window opening after 2 probes at
+  08:17:41Z, and its run 2 start line in
+  gate_head37_run2.log reading
+  08:17:41Z. Each run's registry
+  configuration figure stands on its own
+  log line at 76 bytes, each run stands
+  at 31 tests, at 3 library and 28
+  integration, with fmt, clippy, test,
+  and build all exit 0, and each run's
+  binary stands byte-identical to the
+  base run's. Staging stands in three
+  runs at this hand: the slice staging
+  at stage_slice and the closure staging
+  at stage_closure, each built from the
+  base extraction at
+  /home/hatch/workspace/tetlock-r37 with
+  this round's items appended to
+  CONTRACT.md, the closure staging
+  carrying README.md at 37 of 100 and
+  the slice staging carrying it at 36 of
+  100, and banked copies of both
+  standing at stage_slice_run1 and
+  stage_closure_run1 for the first run,
+  at stage_slice_run2 and
+  stage_closure_run2 for the second, and
+  at stage_slice_run3 and
+  stage_closure_run3 for the third. The
+  pushed closure is the third run's,
+  differing from the closure the head
+  gate's second run gated in WW-216's
+  head gate, staging, scan, and banks
+  sentences alone. Every scan bank this
+  round leaves on disk stands named
+  here: scan_base37.txt over the base
+  extraction at
+  /home/hatch/workspace/tetlock-r37,
+  scan_closure37.txt over the first
+  run's closure staging at
+  stage_closure, scan_closure37_run2.txt
+  over the second run's closure staging
+  at stage_closure, and
+  scan_closure37_run3.txt over the third
+  run's closure staging at
+  stage_closure.
+
+- WW-217. One further fresh surface
+  stands measured: the asserter field's
+  own forms. Rounds 30 to 36 measured
+  the record's evidence, id,
+  asserted_at, due, kind, subject, and
+  text fields; the asserter field, which
+  names who states the claim on a
+  confession and who records the outcome
+  on a grade, stood unmeasured until
+  this round. The surface ran as the
+  gated stage asserterforms37.py against
+  the oracle and the standing binary of
+  identical code, the two
+  implementations compared byte for byte
+  at every step of every cell, exit,
+  stdout, stderr, and whole directory
+  state, and its postures were probed
+  before the gated run on both arms, 95
+  steps with every step agreeing byte
+  for byte. Its gated start line reads
+  2026-11-29T07:42:33Z and its summary
+  line reads ASSERTFORMS37: 23/23 cells
+  passed at ASSERTFORMS37_EXIT 0, at its
+  first gated run. Every posture below
+  is stated as scoped to this surface's
+  cell selection of twenty-three cells.
+  The sound forms stand sound. A
+  confession whose asserter carries an
+  internal space, leading and trailing
+  spaces, a non-ASCII character, a
+  single character, or 512 characters
+  loads sound and stands sound beside
+  the control: the views run, the grade
+  lands, and the record closes at 3
+  claims, the variant asserter standing
+  as stored on both arms. A confession's
+  defective asserter is a load defect of
+  the record. Absent, the record refuses
+  as missing field asserter; null, the
+  empty string, a number, a boolean, an
+  array, and an object each refuse as
+  asserter must be a non-empty string.
+  Every command refuses against such a
+  record with the record-has-defects
+  wording, the directory stands
+  byte-unchanged across the refusals,
+  and the record closes at 1 claim. An
+  outcome's asserter splits by where the
+  defect sits. Padded and non-ASCII
+  asserters on an outcome over a sound
+  confession stand live: the confession
+  stands graded, a further grade refuses
+  as already graded, and the record
+  closes at 3 claims. An absent, null,
+  or empty asserter on the outcome is a
+  load defect of the whole record, named
+  at the outcome's own line in the same
+  two wordings as the confession's,
+  every command refusing with the
+  record-has-defects wording and the
+  record closing at 2 claims. On the
+  write path the check is emptiness, not
+  blankness. A confess whose asserter
+  argument is the empty string refuses
+  as asserter must be a non-empty string
+  with no record standing after it, and
+  a grade whose asserter argument is the
+  empty string refuses in the same
+  wording on a sound record, the
+  directory byte-unchanged. A confess or
+  grade whose asserter argument is a
+  single space lands, the space standing
+  as the stored asserter on the record.
+  What this surface does not measure
+  stands outside its cell selection: no
+  cell varies the asserter's length past
+  512 characters, and no cell places a
+  defective asserter on a superseded or
+  held line.
