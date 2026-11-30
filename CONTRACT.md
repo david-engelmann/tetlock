@@ -17898,3 +17898,464 @@ reviews, before the repair code).
   staging's scan bank (scan43_run4.log)
   standing landed whole before the
   restart.
+
+
+- WW-249. The round opens by reading
+  pull request 79 back whole at this
+  hand, its body at 28,570 characters
+  with the owner completion record
+  appended, its chain standing at slice
+  6fddd1cf on parent a29c3568 at tree
+  d0b5ff82 carrying CONTRACT.md alone,
+  closure 893215f5 at tree 4398293a
+  carrying CONTRACT.md and README.md
+  with the README at 43 of 100 in that
+  commit only, and completion f7ca7d8a
+  at tree 3f5ecc61 carrying CONTRACT.md
+  alone and confined to WW-248's account
+  in full, the pull request landed as
+  squash 81d39543 with single parent
+  a29c3568 at tree 3f5ecc61, the
+  completion head's tree itself, and the
+  README on main at 43 of 100. The owner
+  completion record's verdicts stand as
+  spec fidelity APPROVE WITHHELD with
+  one Major and one Minor, standards
+  APPROVE with two Minors, and red team
+  APPROVE WITHHELD with one Major and
+  one carried limitation, its re-runs
+  standing on the lane's binary
+  re-hashed against the gate banks. Four
+  corrections stand charged to this
+  round, each discharged here in one
+  line. Correction (a): WW-247's ground
+  sentence states that a spelling
+  outside the acceptance refuses on both
+  arms with the named error, where the
+  week spellings of the last week of
+  9999 as the now argument split,
+  verified at this hand on both arms
+  (probe_nowbound44.py, banked at
+  probe_nowbound44.out, on the base
+  binary bef8abf5 and the oracle through
+  its CLI), 9999-W52-6, 9999-W52-7,
+  9999W526, and 9999W527 landing at exit
+  0 on the Rust arm with the ledger
+  whole and refusing cleanly on the
+  Python arm at exit 1 with the wording
+  error, now is not an ISO timestamp,
+  naming the spelling, while the
+  calendar spelling
+  9999-12-31T00:00:00Z, the week
+  spellings at weekdays 1 and 5, and the
+  day-less week form land on both arms.
+  Correction (b): pull request 79's body
+  as landed ends with an empty Review
+  readiness heading, its readiness
+  content standing only in Round 43's
+  scratch at body_readiness43.txt and
+  never entering the body, so the
+  restart and the CodeRabbit edit stand
+  in the body only through WW-248's item
+  text and the Step 0 section.
+  Correction (c): WW-246's scan account
+  names the staged-closure scans at
+  staging runs 1 and 2 alone, where scan
+  banks also stand for staging run 3
+  (scan43_run3.log, the planted control
+  at 1 and 1 with totals 0 and 0 over 22
+  text files under the base tree and
+  again 0 and 0 over 22 text files under
+  the staged closure) and for the
+  completion staging at runs 4 and 5
+  (scan43_run4.log and scan43_run5.log,
+  each the planted control at 1 and 1
+  with totals 0 and 0 over 22 text files
+  under the completion staging).
+  Correction (d): pull request 79's body
+  Commits section states the slice as
+  carrying CONTRACT.md and README.md
+  where the slice commit 6fddd1cf
+  modifies CONTRACT.md alone, its README
+  blob byte-identical to the base
+  tree's, the slice's true file list
+  standing as CONTRACT.md alone. The
+  comment census on pull request 79 at
+  this hand reads six issue comments,
+  the Trunk note 7276808670 in its
+  merged form at 113 characters edited
+  2026-11-30T11:45:12Z, the shell
+  7276813150, the trigger comment
+  7276821881 at 20 characters posted
+  2026-11-30T11:17:37Z, CodeRabbit's
+  auto-generated reply 7276902306 at 573
+  characters edited
+  2026-11-30T11:21:11Z, the merge
+  comment 7277290444 at 12 characters
+  posted 2026-11-30T11:37:33Z, and the
+  landing comment 7277740687 at 4,962
+  characters posted 2026-11-30T11:57:01Z
+  carrying this round's charges, with no
+  reviews standing. This item
+  additionally carries pull request 79's
+  final head's full step 0 account in
+  its own text, per the omitted-head
+  remedy and WW-248's own scoping
+  sentence: at the completion and final
+  head f7ca7d8a the shell 7276813150
+  stands banked whole per form under
+  distinct filenames in Round 43's
+  scratch, its in-progress form at the
+  first poll at 5,202 characters banked
+  whole at that poll under
+  shell79_poll1.txt, its closure form at
+  11,098 characters edited
+  2026-11-30T11:19:17Z under
+  shell79_closure_head.txt, Review
+  profile CHILL, Run ID
+  71ee516d-d270-4d08-9579-2472d50deec4,
+  Merge Risk Minimal up to the closure
+  head, and its final form at 13,800
+  characters edited 2026-11-30T11:31:22Z
+  under shell79_completion_head.txt, its
+  increments over the closure form being
+  the auto-generated rate-limit notice
+  block inserted for the final head's
+  delta, Run ID
+  3c5a0c2e-708a-4923-9bdc-9637aa1b29b7
+  with the next included review in 45
+  minutes and the included review
+  allowance exhausted, two blank lines
+  inserted, and the Merge Risk summary
+  line re-rendered from up to 89321 to
+  previous review 89321, Minimal in both
+  forms, the no actionable comments
+  status line standing in both forms and
+  standing after the inserted block in
+  the final form, the increments
+  verified by this lane's own diff of
+  the banked forms; no review and no
+  review comments stand at either head,
+  so no comment stood for disposition
+  and nothing stood repaired; the hosted
+  checks stand as pull request 79's body
+  names them at the closure head, seven
+  check runs all with conclusion
+  success, gate twice, CodeQL, Analyze
+  (actions), Analyze (python), Analyze
+  (rust), and CodeRabbit, and at the
+  final head the same seven with
+  CodeRabbit standing neutral in place
+  of success, with the queue's own Trunk
+  Merge Queue run standing after them as
+  an eighth run, completed with
+  conclusion success, read at this hand
+  on the final head itself; CodeRabbit
+  also edited the pull request's body on
+  its own account at the closure head,
+  appending its release notes block, the
+  body as created at 21,523 characters
+  reading 21,954 with its append, an
+  increment of 431 characters with the
+  lane's text intact as a prefix, and
+  the body stands restored whole at the
+  final re-patch, read back equal at
+  23,538 characters, the owner
+  completion record bringing it to
+  28,570 at this hand; the comment
+  census at the final hand reads four
+  issue comments at the completion hand,
+  the Trunk note at 403 characters in
+  its long form, the shell, the trigger
+  comment, and the auto-generated reply,
+  with the merge comment standing fifth
+  after it and the landing comment sixth
+  at this hand; and the shell's live
+  form at this hand stands at 11,102
+  characters edited
+  2026-11-30T11:36:47Z, banked whole at
+  shell79_live_at44.txt in this round's
+  scratch, unchanged from the owner's
+  closeout reading, stated here in
+  drift-aware form, with the Trunk
+  note's live form standing at 113
+  characters in its merged form, banked
+  at trunk_note79_live_at44.txt, against
+  403 characters at the closure hand,
+  the live-form furniture drift the
+  reviews noted on both texts.
+
+- WW-250. Regression re-run. The
+  differential's first launch runner
+  (start 2026-11-30T12:32:52Z, window
+  open after 2 probes at 12:33:13Z) ran
+  the whole suite against the base
+  tree's binary and oracle in
+  differential44.log: cases 98, steps
+  591, failures 0, its exit line reading
+  DIFFERENTIAL_EXIT 0 at
+  2026-11-30T12:38:54Z, the line
+  expanding the harness's own status
+  under the runner as repaired in Round
+  43. The gated chain ran whole at one
+  launch (window open after 2 probes at
+  12:39:46Z, gated44.py battery battery2
+  duedforms, GATED STAGES DONE):
+  battery44.log reads 24 of 24 cells
+  passing with grading-08b PASS by name
+  and BATTERY44_EXIT 0, and
+  battery2_44.log reads 22 of 22 cells
+  passing, its 22 cells standing as 11
+  draw cells and 11 chain cells, with
+  BATTERY2_EXIT 0. Chain B ran whole at
+  one launch (instant
+  2026-11-30T12:21:07Z): pins44.log
+  (start 12:21:13Z, PINS44_EXIT 0),
+  verify_pins44.log (start 12:26:51Z)
+  printing SECOND CAPTURE MATCHES BANK
+  with VERIFY_PINS44_EXIT 0, so the
+  pins' second capture stands matched
+  before the gate, and oracle44.log
+  (start 12:28:45Z) reading
+  ORACLE44_EXIT 0. The battery stands at
+  58 cells: 24 battery cells and 22
+  battery2 cells in the gated logs, 10
+  pins cells in pins44.log (five per
+  family over two families: the
+  flighttape capture over 50 blobs at
+  snapshot afd4d7d1, the onrecord
+  capture over 20 blobs at snapshot
+  1ea53c3d, the one-byte mutation of
+  .github/workflows/ci.yml convicted on
+  both families, and the two restore
+  cells passing on both), and the 2 pin
+  tests in the cargo suite
+  (the_digest_is_pinned_to_the_family_golden
+  and
+  the_onrecord_minted_fixture_loads_sound,
+  standing in every gate run's log). The
+  oracle pin stands at snapshot e0244e88
+  (tetlock at the base tree 1d765b77
+  over 30 blobs).
+
+- WW-251. Gate. The base gate ran whole
+  once. Run 1 (gate_base44_run1.log,
+  start 2026-11-30T12:31:14Z on
+  tetlock-r44, the registry
+  configuration file standing at 76
+  bytes) read FMT_EXIT 0, CLIPPY_EXIT 0,
+  TEST_EXIT 0 and BUILD_EXIT 0, the same
+  31 tests passing (3 library tests and
+  28 integration tests) and the binary
+  standing at 2,018,560 bytes under
+  sha256 bef8abf5, ending at 12:32:52Z.
+  Chain A ran one launch (instant
+  2026-11-30T12:30:53Z on
+  chain44a_launch1_instant.txt), running
+  base gate run 1 whole and its
+  differential whole (runner start
+  12:32:52Z, window open after 2 probes
+  at 12:33:13Z, 98 cases, 591 steps and
+  0 failures, chain A end 12:38:54Z).
+  Chain B ran one launch (instant
+  2026-11-30T12:21:07Z on
+  chainb44_launch1_instant.txt, window
+  open after 2 probes at 12:21:13Z),
+  running the chain whole: pins
+  (pins44.log, start 12:21:13Z,
+  PINS44_EXIT 0), the second capture
+  matching its bank (verify_pins44.log,
+  start 12:26:51Z, VERIFY_PINS44_EXIT
+  0), and the oracle capture
+  (oracle44.log, start 12:28:45Z,
+  ORACLE44_EXIT 0), the chain printing
+  CHAIN B DONE and exiting 0 at
+  12:29:40Z, banked on
+  chainb44_launch1_status.txt. The gated
+  chain ran whole at one launch (instant
+  2026-11-30T12:39:41Z on
+  gated44_launch1_instant.txt, window
+  open after 2 probes at 12:39:46Z):
+  battery (battery44.log, start
+  12:39:46Z, BATTERY44_EXIT 0), battery2
+  (battery2_44.log, start 12:40:05Z,
+  BATTERY2_EXIT 0), and the fresh
+  surface (duedforms44.log, start
+  12:40:33Z, DUEDFORMS44_EXIT 0). No
+  environmental event crossed the
+  round's chains at this hand: no write
+  fault wave, no runtime restart, and no
+  dead launch stands on any status bank.
+  The head gate ran whole once on the
+  staged closure (stage_closure, its
+  CONTRACT.md and README.md the staged
+  trees the pushes below carry). Run 1
+  (gate_head44_run1.log, start
+  2026-11-30T12:45:25Z on stage_closure,
+  the registry configuration file
+  standing at 76 bytes on its own log
+  line) read FMT_EXIT 0, CLIPPY_EXIT 0,
+  TEST_EXIT 0 and BUILD_EXIT 0, the same
+  31 tests passing (3 library tests and
+  28 integration tests) and the binary
+  standing at 2,018,560 bytes under
+  sha256 bef8abf5, identical to the base
+  binary, the round changing no code,
+  ending at 12:47:03Z. The copy scan
+  (scan44.py, a Python codepoint scan
+  whose planted control, a string
+  holding both dashes, reads U+2014 = 1
+  and U+2013 = 1 before any tree is
+  trusted) stands at totals 0 and 0 over
+  22 text files under the base tree and
+  0 and 0 over 22 text files under the
+  staged closure at staging run 1
+  (scan44_run1.log) and again at staging
+  run 2 (scan44_run2.log). The gate
+  banks this item's account covers stand
+  named here in full:
+  gate_base44_run1.log,
+  gate_head44_run1.log,
+  differential44.log, pins44.log,
+  verify_pins44.log, oracle44.log,
+  battery44.log, battery2_44.log, and
+  duedforms44.log, the chain banks
+  chain44a_launch1_instant.txt,
+  chain44a_launch1_status.txt,
+  chainb44_launch1_instant.txt,
+  chainb44_launch1_status.txt,
+  gated44_launch1_instant.txt, and
+  gated44_launch1_driver.log, and the
+  scan banks at the staging runs this
+  account covers, scan44_run1.log and
+  scan44_run2.log.
+
+- WW-252. The round measures one surface
+  no earlier round has measured, the
+  confess command's due argument's own
+  forms, taken from the standing census:
+  rounds 15 to 32 measured the adjacent
+  malformed shapes, contested and
+  time-shifted outcomes, forked
+  supersession, boundary instants, the
+  thirteenth case, the postures and
+  file-order batteries, supersession
+  chains and cross-links, the grade
+  command under supersession, the
+  confess command under repetition and
+  identity, the write commands at the
+  store layer, refusal precedence, the
+  unterminated record, the argument
+  layer, the record path's filesystem
+  postures, the malformed families under
+  the write commands and the remaining
+  views, the evidence array's own forms,
+  the stored id's own forms, and the
+  asserted_at field's own forms, rounds
+  33 to 41 measured the due, kind,
+  subject, text, asserter, supersedes,
+  grade, extra, and evidence fields' own
+  forms as stored spellings minted
+  directly into the record, and rounds
+  42 and 43 measured the wall date
+  argument's and the now argument's own
+  forms, so the spellings the confess
+  command's due argument takes at the
+  write stood unmeasured, Round 33
+  celling the spelling a stored claim
+  carries and not the argument the write
+  command accepts. The ground stands
+  read firsthand in both
+  implementations: both write paths
+  validate the due argument before
+  appending, the Rust arm through
+  is_iso_date_text in wall.rs, exactly
+  YYYY-MM-DD, ten units, ASCII digits,
+  dashes at positions 4 and 7, a real
+  calendar day with the century leap
+  rules and the year nonzero, and the
+  oracle through date.fromisoformat in
+  record.py, which admits the basic and
+  week forms alongside the canonical
+  form, and a spelling outside the arm's
+  grammar refuses at the write on that
+  arm at exit 1 with the wording error,
+  due is not an ISO date, and no record
+  stands. The surface was proposed in
+  the lane record before any run and the
+  postures were probed firsthand on both
+  arms over fresh empty directories
+  (probe_duedforms44.py and
+  probe_duedforms44b.py, banked at
+  probe_duedforms44.out and
+  probe_duedforms44b.out), and the
+  driver DUEDFORMS44 ran 30 cells in
+  twin fresh directories, one control,
+  four agreeing landings, eight dev
+  cells splitting at the write, and
+  seventeen agreeing refusals, and at
+  its first gated run DUEDFORMS44 stands
+  at 30 of 30 cells passed with
+  DUEDFORMS44_EXIT 0 (duedforms44.log,
+  gated start 2026-11-30T12:40:33Z). The
+  control cell confesses at the
+  canonical due, grades, and reads the
+  ledger, tally, and wall at the
+  canonical arguments on an empty
+  directory on both arms, the record
+  bytes identical across the arms. The
+  four agreeing landings, the leap day
+  2024-02-29, the century leap day
+  2000-02-29, the range end 9999-12-31
+  standing awaiting at the neutral now,
+  and the range start 0001-01-01
+  standing overdue, each land at exit 0
+  on both arms printing the same minted
+  id, the record bytes identical across
+  the arms, and the ledger, tally, and
+  wall at the neutral arguments
+  byte-identical on both arms. The eight
+  dev cells cell the split at the write
+  itself: the basic form 20260917, the
+  week form 2026-W38-4, the basic week
+  form 2026W384, the day-less week form
+  2026-W38, the 53rd week of a 53-week
+  year 2020-W53-4, the nonexistent 53rd
+  week 2026-W53-4, which the oracle
+  reads into the next year standing
+  awaiting at the neutral now, the last
+  week's first day of 9999 9999-W52-1,
+  and the first week's first day of year
+  1 0001-W01-1, each refusing on the
+  Rust arm at the write at exit 1 with
+  the wording error, due is not an ISO
+  date, and no record standing, and
+  landing on the Python arm with the
+  spelling verbatim in the stored due,
+  its ledger and tally at the neutral
+  now reading the record. The seventeen
+  defect spellings, the ordinal
+  2026-260, the non-padded month, the
+  slash form, the timestamp form, the
+  leading and trailing spaces, the empty
+  spelling, the last week's weekday 7
+  spelling 9999-W52-7 that both grammars
+  refuse, year 0000, the century
+  non-leap days 1900-02-29 and
+  2100-02-29, the non-leap day
+  2026-02-29, the thirty-first of
+  September, the thirteenth month,
+  weekday 8, the words next Friday, and
+  the fullwidth digits, each refuse at
+  the write on both arms at exit 1 with
+  the wording error, due is not an ISO
+  date, no record standing in either
+  directory, and the ledger then
+  refusing on both arms with error, no
+  such record, record.jsonl. The
+  postures stand scoped to this cell
+  selection, the due argument's
+  remaining forms, among them the same
+  argument's readings at spellings
+  outside the selection, standing
+  outside it.
