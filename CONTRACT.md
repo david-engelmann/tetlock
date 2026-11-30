@@ -20135,3 +20135,567 @@ reviews, before the repair code).
   pull request's body at the closure
   head, stated above; and no write fault
   wave crossing the round's chains.
+
+
+- WW-269. The round opens by reading
+  pull request 88 back whole at this
+  hand, its body at 31,879 characters
+  with the owner completion record
+  appended, its chain standing at slice
+  0c73de42 on parent 4a204ec3 at tree
+  1de7798b carrying CONTRACT.md alone,
+  closure 54a49026 at tree 5c371425
+  carrying CONTRACT.md and README.md
+  with the README at 47 of 100 in that
+  commit only, and completion 6bf9dc24
+  at tree 499205bf carrying CONTRACT.md
+  alone and confined to WW-268's
+  account, the pull request landed as
+  squash c447e6f2 with single parent
+  4a204ec3 at tree 499205bf, the
+  completion head's tree itself, and the
+  README on main at 47 of 100 at the
+  round's opening. The owner completion
+  record's verdicts stand as spec
+  fidelity APPROVE WITHHELD with one
+  Major and two Minors, standards
+  APPROVE with four Minors, and red team
+  APPROVE with no findings. Five
+  corrections stand charged to this
+  round, and this item discharges them,
+  each in one line: (a) this item
+  carries pull request 88's final head's
+  full step 0 account in its own text
+  below in the remedy's form, WW-268
+  carrying no ride of it and the body's
+  Known deviations asserting a ride that
+  does not exist; (b) the first final
+  poll attempt at pull request 88 died
+  on a transient API connection drop
+  before any bank and was re-run whole,
+  a death WW-268 and the body omit; (c)
+  the body of pull request 88's Known
+  deviations omit the aborted local
+  chain A launch 1, which WW-266 and
+  WW-268 carry; (d) the gate item's bank
+  list in this round names every gate
+  bank the round leaves on disk,
+  zero-byte banks included, enumerated
+  from the scratch at its finalization,
+  standing in WW-271; (e) this round's
+  body carries its Verified text with
+  the exact commands in the Round 46
+  bullet form, standing in the body's
+  Review readiness block. The comment
+  census on pull request 88 at this hand
+  reads four issue comments, the Trunk
+  note 7286824331 in its merged form at
+  113 characters edited
+  2026-11-30T18:19:09Z, the shell
+  7286829092, the merge comment
+  7287448722 at 12 characters posted
+  2026-11-30T18:10:08Z, and the landing
+  comment 7289095210 at 6,879 characters
+  posted 2026-11-30T19:15:28Z carrying
+  this round's charges, with no review
+  and no review comment standing beside
+  them. This item additionally carries
+  pull request 88's final head's full
+  step 0 account in its own text, per
+  the omitted-head remedy: at the
+  closure head 54a49026 the shell
+  7286829092 stands banked whole per
+  form under distinct filenames in Round
+  47's scratch, its first form observed
+  at the first poll at 5,202 characters
+  under shell88_poll1.txt standing as
+  CodeRabbit's review in progress
+  outright on Run ID
+  80b678f1-0824-4873-bd96-622a03be13ee,
+  the included allowance standing reset
+  since Round 46's exhaustion, and its
+  finished form at 10,929 characters
+  edited 2026-11-30T17:48:24Z under
+  shell88_poll2.txt, banked as the
+  closure form under
+  shell88_closure_head.txt, a
+  substantive review standing in it with
+  no actionable comments generated, its
+  pre-merge checks at 4 passed, and the
+  review using the included allowance
+  with 0 remaining after it; no review
+  and no review comments stand at either
+  head, the reviews list read at this
+  hand standing empty outright; the
+  hosted checks stand as pull request
+  88's body names them at the closure
+  head, seven check runs, gate twice,
+  CodeQL, Analyze (actions), Analyze
+  (python), and Analyze (rust) completed
+  with conclusion success and CodeRabbit
+  completed with conclusion success, and
+  at the final head 6bf9dc24 eight check
+  runs read at this hand on the final
+  head itself, the same seven in the
+  same split with CodeRabbit completed
+  at conclusion neutral and the queue's
+  own Trunk Merge Queue (main) run
+  standing after them as the eighth,
+  completed with conclusion success;
+  CodeRabbit edited the pull request's
+  body on its own account at the closure
+  head, appending its Summary by
+  CodeRabbit release-notes block at the
+  body's end, the body standing at
+  23,473 characters at the closure hand
+  against 22,852 as created, the edited
+  body banked whole at
+  pr88_body_live_at_closure.txt in Round
+  47's scratch, and the body stands
+  restored whole at the final re-patch
+  at 28,339 characters read back equal;
+  the comment census at the final hand
+  reads two issue comments, the Trunk
+  note in its long form at 403
+  characters and the shell, with the
+  merge comment standing third after it
+  and the landing comment fourth at this
+  hand; and the shell's live form at
+  this hand stands at 10,933 characters
+  edited 2026-11-30T18:09:50Z, banked
+  whole at shell88_live_at48.txt in this
+  round's scratch, the final head's
+  rate-limit block dropped at the
+  landing with the closure review's
+  content standing, stated here in
+  drift-aware form, with the Trunk
+  note's live form standing at 113
+  characters in its merged form edited
+  2026-11-30T18:19:09Z against 403
+  characters at the closure hand, the
+  live-form furniture drift the reviews
+  noted on both texts. Main moved under
+  this round after the read-back: the
+  Grokbot docs pass landed in two
+  squashes, pull request 85 as a653afcf
+  on parent c447e6f2 changing README.md,
+  docs/README.md, examples/README.md,
+  examples/deploy-week.out,
+  examples/deploy-week.sh, and rustdoc
+  comment text in src/cli.rs,
+  src/dates.rs, src/helptext.rs,
+  src/record.rs, src/util.rs, and
+  src/wall.rs, and pull request 91 as
+  a5798c86 on parent a653afcf changing
+  README.md alone and removing the
+  rounds ledger line from it,
+  CONTRACT.md standing byte-identical
+  across both landings at 746,086 bytes
+  under sha256 f217da1e, and the round
+  re-based on a5798c86 with the landed
+  files carried into the round's trees
+  and the items standing unaffected, the
+  base extraction re-run at the new main
+  (26 blobs, tree c60ffd5f) and verified
+  blob for blob.
+
+- WW-270. Regression re-run. The
+  differential's standing run (chain A
+  launch 2, runner start
+  2026-11-30T20:26:36Z; launch 1 stood
+  queued on the build slot unrun for
+  about 40 minutes behind other lanes'
+  cargo tests and was stood down by the
+  lane, the differential carrying no
+  cargo work of its own and the round's
+  builds standing in the codespace, the
+  proposal and its reason banked in the
+  lane record before the stand-down) ran
+  the whole suite against the base
+  tree's codespace-built binary, copied
+  back into this scratch and re-hashed
+  at the gate log's figure before the
+  run: cases 98, steps 591, failures 0,
+  its exit line reading
+  DIFFERENTIAL_EXIT 0 at
+  2026-11-30T20:34:45Z, the line
+  expanding the harness's own status
+  under the runner as repaired in Round
+  43. The gated chain ran whole at one
+  launch (instant 2026-11-30T20:01:57Z,
+  window open after 2 probes at
+  2026-11-30T20:02:03Z, gated48.py
+  battery battery2 sentence, GATED
+  STAGES DONE): battery48.log reads 24
+  of 24 cells passing with grading-08b
+  PASS by name and BATTERY48_EXIT 0,
+  battery2_48.log reads 22 of 22 cells
+  passing, its 22 cells standing as 11
+  draw cells and 11 chain cells, with
+  BATTERY2_EXIT 0, and sentence48.log
+  reads SENTENCE48 38/38 cells passed
+  with SENTENCE48_EXIT 0. Chain B ran at
+  two launches: launch 1 (instant
+  2026-11-30T19:28:26Z) died mid-verify
+  stage in the service restart at about
+  19:38Z, its pins stage banked whole
+  (pins48.log, start 19:28:32Z,
+  PINS48_EXIT 0) and its verify stage
+  started (verify_pins48.log, its start
+  line at 19:38:29Z) with the oracle
+  never run and no status bank standing
+  from it; launch 2 (instant
+  2026-11-30T19:42:07Z, window open
+  after 2 probes at
+  2026-11-30T19:42:13Z) ran whole,
+  pins48.log's second run (start
+  19:42:13Z, PINS48_EXIT 0),
+  verify_pins48.log (start 19:56:18Z)
+  printing SECOND CAPTURE MATCHES BANK
+  with VERIFY_PINS48_EXIT 0, and
+  oracle48.log (start 19:59:03Z) reading
+  ORACLE48_EXIT 0, the chain standing
+  exit 0 at 20:00:30Z on
+  chainb48_launch2_status.txt. The pins'
+  second capture stands matched before
+  the gated chain and the head gate; the
+  codespace base gate intervened between
+  chain B's two launches, the restart
+  having killed the first launch's
+  verify stage and the codespace's
+  running window standing used when it
+  opened. The battery stands at 58
+  cells: 24 battery cells and 22
+  battery2 cells in the gated logs, 10
+  pins cells in pins48.log (five per
+  family over two families: the
+  flighttape capture over 50 blobs at
+  snapshot afd4d7d1, the onrecord
+  capture over 20 blobs at snapshot
+  1ea53c3d, the one-byte mutation of
+  .github/workflows/ci.yml convicted on
+  both families, and the two restore
+  cells passing on both), and the 2 pin
+  tests in the cargo suite
+  (the_digest_is_pinned_to_the_family_golden
+  and
+  the_onrecord_minted_fixture_loads_sound,
+  standing in the gate run's log). The
+  oracle pin stands at snapshot e0244e88
+  (tetlock at the base tree 1d765b77
+  over 30 blobs).
+
+- WW-271. Gate. This round's full local
+  gates ran in the tetlock-build
+  codespace
+  (tetlock-build-w4j4779gxwg29x57), the
+  bench's second codespace round, under
+  David's order adopted 2026-11-30; the
+  codespace's start account stands
+  banked at cs_start48.log (the direct
+  attempt and the retry loop's first
+  three attempts refused on the fleet's
+  two-machine running cap, the loop's
+  fourth attempt returning CS_OK at
+  2026-11-30T19:38:45Z and the machine
+  started) and its preparation at
+  cs_prepare48.log (x86_64, 4 cores, 15
+  GB, cargo 1.91.1 and rustc 1.91.1
+  standing from Round 47's stored state,
+  tetlock carrying no
+  rust-toolchain.toml for a pin to
+  drive) and at cs_clone48.log
+  (cs_gate48.sh transferred at 2,125
+  bytes, the base tree cloned fresh from
+  GitHub, and cargo fetch standing exit
+  0). The base gate ran whole on the
+  codespace's own clone at
+  ~/tetlock-base48, HEAD a5798c86
+  verified with its CONTRACT.md at
+  sha256 f217da1e matching the verified
+  base extraction, at the codespace gate
+  chain's one launch: run 1
+  (gate_base48_run1.log, start
+  2026-11-30T19:49:43Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT 0
+  and BUILD_EXIT 0, the same 31 tests
+  passing (3 library tests and 28
+  integration tests), the binary at
+  2,016,192 bytes under sha256 11326b45,
+  ending 19:50:07Z, the log copied back
+  into this scratch byte-verified at
+  4,359 bytes with sha256 533b3383
+  matching the remote figure, the launch
+  (instant 2026-11-30T19:49:28Z on
+  csbase48_launch1_instant.txt, its
+  first poll reading DONE at 19:50:18Z)
+  standing exit 0 at 19:50:58Z on
+  csbase48_launch1_status.txt. The base
+  binary figure differs from Round 47's
+  codespace figure (6f45559d at the same
+  2,016,192 bytes) because the base tree
+  moved under pull request 85's rustdoc
+  comment text; the head gate's binary,
+  built in the same codespace, stands
+  compared against this codespace base
+  figure. The binary itself was copied
+  back into this scratch (base64 over
+  SSH) and re-hashed at 11326b45 before
+  the differential and the gated chain
+  used it. The head gate ran whole on
+  the staged closure at ~/tetlock-head48
+  in the same codespace, the tree
+  transferred from this scratch as a
+  tarball over the SSH session's stdin
+  and verified file for file against the
+  staging (cs_head_manifest48.txt
+  against cs_head_manifest_local48.txt,
+  26 files matching), at the codespace
+  gate chain's one launch: run 1
+  (gate_head48_run1.log, start
+  2026-11-30T20:44:52Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT 0
+  and BUILD_EXIT 0, the same 31 tests
+  passing (3 library tests and 28
+  integration tests), the binary
+  identical to the base binary at
+  2,016,192 bytes under sha256 11326b45,
+  the round carrying no code change,
+  ending 20:44:59Z, the log copied back
+  into this scratch byte-verified at
+  4,358 bytes with sha256 86b30f8f
+  matching the remote figure, the launch
+  (instant 2026-11-30T20:44:40Z on
+  cshead48_launch1_instant.txt, its
+  first poll reading DONE at 20:45:13Z)
+  standing exit 0 at 20:45:54Z on
+  cshead48_launch1_status.txt. The
+  codespace stands stopped at the head
+  gate's finish under the rotation rule
+  (gh codespace stop issued
+  2026-11-30T20:48:50Z on cs_stop48.txt,
+  the list reading ShuttingDown), its
+  storage keeping the toolchain and both
+  target caches for the next round. The
+  gated tree carried this item's
+  preliminary text; the final staging
+  differs from the gated tree in
+  CONTRACT.md alone, the code files
+  byte-identical, verified by the
+  manifest compare banked at
+  cs_head_manifest_final48.txt. The
+  lightweight regression pieces ran on
+  this box: chain B at two launches (its
+  accounting in WW-270, the first launch
+  dead in the service restart), chain A
+  at two launches (launch 1, instant
+  2026-11-30T19:53:08Z on
+  chain48a_launch1_instant.txt, stood
+  queued on the build slot unrun for
+  about 40 minutes behind other lanes'
+  cargo tests and stood down by the lane
+  with no chain log standing from it,
+  the differential carrying no cargo
+  work of its own and the round's builds
+  standing in the codespace; launch 2
+  ran the standing differential whole
+  outside the slot, runner start
+  2026-11-30T20:26:36Z, the launch
+  standing exit 0 at 20:34:45Z on
+  chain48a_launch2_status.txt), and the
+  gated chain at one launch whole
+  (instant 2026-11-30T20:01:57Z on
+  gated48_launch1_instant.txt, the
+  launch standing exit 0 at 20:05:25Z on
+  gated48_launch1_status.txt). The copy
+  scan stands at totals 0 and 0 over 26
+  text files under the base tree at
+  staging run 1 (scan48_run1.log), under
+  the staged closure the head gate ran
+  on at staging run 2 (scan48_run2.log),
+  and over the final staging at
+  scan48_run2_final.log, the planted
+  control reading U+2014 = 1 and U+2013
+  = 1 before any tree was trusted, and
+  the completion staging scan stands
+  named in WW-273's own text. The gate
+  banks the round leaves on disk stand
+  named as follows, every bank in the
+  lane scratch at this hand, zero-byte
+  banks included: battery48.log,
+  battery2_48.log, sentence48.log,
+  pins48.log, pins48_result.json,
+  verify_pins48.log, oracle48.log,
+  differential48.log,
+  chain48a_launch1_instant.txt,
+  chain48a_launch2_instant.txt,
+  chain48a_launch2_driver.log (zero
+  bytes, the launch's driver writing
+  nothing to its own stdout, the run's
+  output standing in
+  differential48.log),
+  chain48a_launch2_status.txt,
+  chainb48_launch1_instant.txt,
+  chainb48_launch1_driver.log,
+  chainb48_launch2_instant.txt,
+  chainb48_launch2_driver.log,
+  chainb48_launch2_status.txt,
+  gated48_launch1_instant.txt,
+  gated48_launch1_driver.log,
+  gated48_launch1_status.txt,
+  gate_base48_run1.log,
+  gate_head48_run1.log, cs_start48.log,
+  cs_prepare48.log, cs_clone48.log,
+  cs_stop48.txt,
+  csbase48_launch1_instant.txt,
+  csbase48_launch1_driver.log,
+  csbase48_launch1_status.txt,
+  cshead48_launch1_instant.txt,
+  cshead48_launch1_driver.log,
+  cshead48_launch1_status.txt,
+  cs_head_manifest48.txt,
+  cs_head_manifest_local48.txt,
+  cs_head_manifest_final48.txt,
+  scan48_run1.log, scan48_run2.log, and
+  scan48_run2_final.log, the completion
+  staging's scan bank standing named in
+  WW-273's own text as the standing form
+  carries it. The survival check,
+  computed against main fetched fresh at
+  a5798c86 before the pushes, stands at
+  exactly CONTRACT.md differing. The
+  round's environmental events stand
+  stated in this item and in WW-273: the
+  codespace start refused four times on
+  the fleet's two-machine cap before the
+  machine started; the service restart
+  that killed chain B's first launch
+  mid-verify stage; chain A launch 1's
+  40-minute queue on the build slot
+  behind other lanes' cargo tests and
+  its stand-down unrun, with launch 2
+  run outside the slot for the reason
+  stated; the codespace gate driver's
+  bank prefix standing at the copied
+  driver's unsubstituted 47 form for the
+  base launch's three banks, renamed to
+  their 48 names at the lane's hand
+  before any citation with the driver
+  repaired for the head launch, stated
+  in the lane record; and no write fault
+  wave crossing the chains at this hand.
+
+- WW-272. Fresh surface,
+  SENTENCEFORMS48: the confess command's
+  --sentence argument's own forms,
+  proposed in the lane record before any
+  run and probed firsthand on both arms
+  over every celled spelling
+  (probe_sentence48.py, banked at
+  probe_sentence48.out and
+  probe_sentence48_eq.out). Both arms
+  run the mechanical sentence rule first
+  at confess, before the action and
+  approval strip checks and the store's
+  timestamp work, in the rule's own
+  order: a value carrying U+000A
+  anywhere refuses at exit 1 with the
+  wording error, the sentence is not one
+  line, and no record standing; a value
+  whose last code point is not the ASCII
+  period refuses with the wording error,
+  the sentence does not end in a period;
+  a value carrying a terminator ('.',
+  '?', '!') in its head refuses with the
+  wording error, the sentence holds an
+  internal sentence break; and a value
+  whose head carries no alphanumeric
+  refuses with the wording error, the
+  sentence is empty; any other value
+  lands and stands stored verbatim as
+  the claim's text. The wordings stand
+  in CONTRACT.md before this round only
+  inside other surfaces' order cells;
+  the argument as typed at the confess
+  command stands celled here for the
+  first time. The surface stands at 38
+  of 38 cells at its first gated run
+  (sentence48.log, gated start
+  2026-11-30T20:03:25Z, SENTENCE48_EXIT
+  0): one control cell, 13 agreeing
+  landings, 20 defect spellings, 1 dev
+  cell, and 3 order cells, the arms
+  agreeing byte for byte on every probed
+  spelling outside the dev cell. The
+  agreeing landings cell the value's
+  free forms: the canonical sentence; 1.
+  with its digit head; the non-ASCII
+  letter head in Über alles.; digits
+  inside; A., the minimal letter head; a
+  comma inside; a semicolon inside;
+  parentheses inside; an apostrophe
+  inside; 499 characters of the letter o
+  and a period; a colon inside; a
+  carriage return inside, stored
+  verbatim, no U+000A standing in it;
+  and the dash-led value through the
+  equals form, stored verbatim. The
+  defect spellings cell the rule's
+  classes at every side the argument
+  admits: the period class at the
+  spelling with no period, the trailing
+  space after the period, the ending in
+  U+3002 in place of the ASCII period,
+  and the empty spelling, which reads
+  the period wording because the period
+  check precedes the empty check; the
+  one-line class at the trailing newline
+  after a sound sentence, the internal
+  newline, the lone newline, and the
+  CRLF inside; the internal-break class
+  at the internal period in Mr. Smith
+  lands., the internal exclamation mark,
+  the internal question mark, the double
+  period, and the spelling of two
+  periods whose head is itself a
+  terminator, the break check preceding
+  the empty check; and the empty class
+  at the period alone, a space and the
+  period, a zero-width space (U+200B)
+  and the period, an emoji and the
+  period, U+2026 and the period, and the
+  hyphen and the period through the
+  equals form, the hyphen head reaching
+  the rule. The option-shaped class
+  stands celled beside them: the hyphen
+  and the period in the spaced form
+  refuse at exit 2 with the usage text
+  on both arms, byte-equal, the value
+  never reaching the sentence rule; and
+  the dev cell, the dash-led value in
+  the spaced form, where the Rust arm
+  refuses at exit 2 with the same usage
+  text and the Python arm lands it
+  stored verbatim, its record bytes
+  equal to its own equals-form landing,
+  each arm checked against its own
+  posture. The order cells cell the
+  check's place among its neighbours: a
+  sentence with no period and a
+  whitespace action refuses with the
+  sentence wording, the sentence check
+  standing first; an internal-break
+  sentence with a whitespace approval
+  refuses with the sentence wording, the
+  sentence check standing before the
+  approval check; and a newline sentence
+  with a bad at spelling refuses with
+  the sentence wording, the sentence
+  check standing before the store's own
+  timestamp work. The postures in this
+  item stand scoped to the surface's
+  cell selection.
