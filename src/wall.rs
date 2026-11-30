@@ -11,7 +11,11 @@ use crate::dates;
 use crate::record::{Store, StoreError};
 use crate::util::{self, Msg};
 
+/// The three grades an outcome can carry. A grade
+/// outside this set is refused.
 pub const GRADES: [&str; 3] = ["held", "broke", "unverifiable"];
+/// The four states a confession stands in, in the
+/// order the tally counts them.
 pub const STATES: [&str; 4] = ["graded", "awaiting", "overdue", "superseded"];
 const TERMINATORS: [u32; 3] = ['.' as u32, '?' as u32, '!' as u32];
 
@@ -84,6 +88,8 @@ pub fn sentence_defect(text: &Text) -> Option<&'static str> {
     None
 }
 
+/// The claims whose kind is confession, in record
+/// order.
 pub fn confessions(claims: &[Value]) -> Vec<&Value> {
     claims
         .iter()
@@ -166,6 +172,11 @@ pub struct OutcomeIndex<'a> {
 }
 
 impl<'a> OutcomeIndex<'a> {
+    /// Indexes the live outcomes, those no other outcome
+    /// supersedes, by the confession each one grades.
+    /// Refuses when one confession holds two live
+    /// outcomes, or when a live outcome carries a grade
+    /// outside GRADES.
     pub fn new(claims: &'a [Value]) -> Result<OutcomeIndex<'a>, StoreError> {
         let outcomes: Vec<&Value> = claims
             .iter()
@@ -236,6 +247,8 @@ impl<'a> OutcomeIndex<'a> {
         Ok(OutcomeIndex { live })
     }
 
+    /// The live outcome grading a confession, if it has
+    /// one.
     pub fn get(&self, confession_id: &[u16]) -> Option<&'a Value> {
         self.live
             .iter()
@@ -244,6 +257,11 @@ impl<'a> OutcomeIndex<'a> {
     }
 }
 
+/// Appends a confession and returns its claim id.
+/// The sentence must be one line ending in a period,
+/// with no internal sentence break and at least one
+/// letter or digit. The action and the approval must
+/// each name something.
 pub fn confess(
     store: &Store,
     action: &Text,
@@ -277,6 +295,12 @@ pub fn confess(
     )
 }
 
+/// Appends an outcome grading a confession and
+/// returns its claim id. The grade must be in GRADES.
+/// A confession that already holds a live outcome is
+/// graded again only when supersedes names that
+/// outcome, and a superseded confession cannot be
+/// graded.
 #[allow(clippy::too_many_arguments)]
 pub fn grade(
     store: &Store,
@@ -456,6 +480,11 @@ fn now_view(store: &Store, now: &Text) -> Result<(Vec<Value>, i64), StoreError> 
     Ok((claims, now_day))
 }
 
+/// The ledger document. Every confession with its
+/// state at now, plus a malformed list when any
+/// confession breaks WW-5. An ungraded confession is
+/// overdue when its due day falls before the UTC day
+/// of now.
 pub fn ledger(store: &Store, now: &Text) -> Result<Value, StoreError> {
     let (claims, now_day) = now_view(store, now)?;
     let index = OutcomeIndex::new(&claims)?;
@@ -510,6 +539,9 @@ fn bump(counts: &mut [(Text, i64)], name: &Text) {
     }
 }
 
+/// The tally document. Confessions counted by state
+/// at now, graded ones by grade and by action, and the
+/// malformed count.
 pub fn tally(store: &Store, now: &Text) -> Result<Value, StoreError> {
     let (claims, now_day) = now_view(store, now)?;
     let index = OutcomeIndex::new(&claims)?;
@@ -627,6 +659,10 @@ pub fn tally(store: &Store, now: &Text) -> Result<Value, StoreError> {
     ]))
 }
 
+/// The wall document for the ISO week holding on.
+/// It lists the well-formed confessions whose live
+/// outcome is broke and was asserted that week, and
+/// the ungraded ones due that week.
 pub fn wall(store: &Store, on: &Text) -> Result<Value, StoreError> {
     if !store.exists()? {
         let mut message = Msg::str("no such record, ");

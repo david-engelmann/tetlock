@@ -37,10 +37,13 @@ pub fn weekday_from_days(z: i64) -> u32 {
     (((z + 3) % 7 + 7) % 7) as u32
 }
 
+/// Whether a proleptic Gregorian year is a leap year.
 pub fn is_leap(y: i64) -> bool {
     y % 4 == 0 && (y % 100 != 0 || y % 400 == 0)
 }
 
+/// The number of days in month m of year y, or 0
+/// when m is not 1 to 12.
 pub fn days_in_month(y: i64, m: u32) -> u32 {
     match m {
         1 | 3 | 5 | 7 | 8 | 10 | 12 => 31,

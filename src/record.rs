@@ -18,11 +18,16 @@ use crate::util::{self, Msg};
 /// dossier).
 #[derive(Debug)]
 pub enum StoreError {
+    /// A refusal with its message. The CLI prints it
+    /// after "error, " on stderr and exits 1.
     Named(Msg),
+    /// The crash class. The CLI exits 1 and prints
+    /// nothing.
     Crash,
 }
 
 impl StoreError {
+    /// A named refusal built from plain text.
     pub fn named(text: &str) -> StoreError {
         StoreError::Named(Msg::str(text))
     }
@@ -65,6 +70,8 @@ fn conv_all(messages: &[onrecord::util::Msg]) -> Vec<Msg> {
 /// raised is restored by fix_up_defects, which
 /// decides render failure with the probed model.
 pub const THRESHOLD_NOW_VIEW: usize = 987;
+/// The render threshold for every entry other than
+/// the ledger and the tally (WW-19).
 pub const THRESHOLD_READ: usize = 988;
 
 /// A budget deep enough that the crate's renderer
@@ -72,11 +79,17 @@ pub const THRESHOLD_READ: usize = 988;
 /// module's render_fails, not the crate's budget.
 const GENEROUS: (usize, usize) = (1_000_000, 1_000_000);
 
+/// The record at one path, read and appended
+/// through the onrecord crate's record functions.
 pub struct Store {
+    /// The record file's path, held in its OS form and
+    /// its display spelling.
     pub path: RecPath,
 }
 
 impl Store {
+    /// A store over the record at path. Nothing is read
+    /// until a method runs.
     pub fn new(path: RecPath) -> Store {
         Store { path }
     }
@@ -134,6 +147,9 @@ impl Store {
         self.load_with(threshold)
     }
 
+    /// The record's defects as messages, without
+    /// refusing on them. Refuses when the record does not
+    /// exist.
     pub fn check(&self) -> Result<Vec<Msg>, StoreError> {
         if !self.exists()? {
             let mut message = Msg::str("no such record, ");
@@ -149,6 +165,12 @@ impl Store {
         ))
     }
 
+    /// Appends one claim and returns its derived id.
+    /// Refuses when supersedes names no claim in the
+    /// record or a claim already superseded, when an
+    /// extra field collides with a claim field, when the
+    /// record already has defects, or when the new claim
+    /// would itself be defective.
     #[allow(clippy::too_many_arguments)]
     pub fn add(
         &self,

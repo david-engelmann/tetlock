@@ -210,32 +210,40 @@ pub struct Msg(pub Vec<u16>);
 // went in the Round 3 prune.
 #[allow(clippy::new_without_default)]
 impl Msg {
+    /// An empty message.
     pub fn new() -> Msg {
         Msg(Vec::new())
     }
 
+    /// A message holding text.
     pub fn str(text: &str) -> Msg {
         let mut msg = Msg::new();
         msg.push_str(text);
         msg
     }
 
+    /// Appends text, encoded as UTF-16 units.
     pub fn push_str(&mut self, text: &str) {
         self.0.extend(text.encode_utf16());
     }
 
+    /// Appends a text's units unchanged.
     pub fn push_text(&mut self, text: &Text) {
         self.0.extend_from_slice(text.units());
     }
 
+    /// Appends raw UTF-16 units.
     pub fn push_units(&mut self, units: &[u16]) {
         self.0.extend_from_slice(units);
     }
 
+    /// Appends another message's units.
     pub fn push_msg(&mut self, other: &Msg) {
         self.0.extend_from_slice(&other.0);
     }
 
+    /// The message as stderr shows it, with units that
+    /// are not valid text rendered by backslashreplace.
     pub fn render_stderr(&self) -> String {
         stderr_render(&self.0)
     }
