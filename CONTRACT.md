@@ -18879,3 +18879,28 @@ reviews, before the repair code).
   spelling. The postures in this item
   stand scoped to the surface's cell
   selection.
+
+
+- WW-258. Closure. This item's account
+  of step 0 stands scoped to the closure
+  head in this form; the final head's
+  step 0 account rides into Round 46's
+  read-back item in the remedy's form.
+  Storefront item 3 stands PASSING,
+  verified at this round's own hand in
+  its three homes (the repository
+  description read through the API,
+  README line 3, and the Cargo.toml
+  description field), each standing as
+  the standing sentence whole at 133
+  chars and byte-equal at the lane's own
+  compare, and it stands not repaired.
+  WW-62's standing instruction stands
+  carried by name: the storefront
+  sentence was not rewritten in this
+  round either. The round's
+  environmental events stand stated here
+  as in WW-256: no write fault wave, no
+  runtime restart, and no dead launch
+  crossed the round's chains at this
+  hand.
