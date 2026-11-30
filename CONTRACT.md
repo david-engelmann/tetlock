@@ -20701,47 +20701,108 @@ reviews, before the repair code).
   cell selection.
 
 
-- WW-273. Closure. Round 48 stands at 48
-  of 100, the count standing in this
-  item's own text, the README rounds
-  ledger line already standing removed
-  by pull request 91 before this round
-  staged, so the closure commit carries
-  no README change. This item's account
-  of step 0 stands scoped to the closure
+- WW-273. Round 48 stands at 48 of 100,
+  the count standing in this item's own
+  text, the README rounds ledger line
+  already standing removed by pull
+  request 91 before this round staged,
+  so the closure commit carries no
+  README change. This item's account of
+  step 0 stands scoped to the closure
   head in this form, its scoping
-  sentence standing here and in the
-  item's final text; the final head's
-  step 0 account rides into Round 49's
+  sentence standing here in the item's
+  final text; the final head's step 0
+  account rides into Round 49's
   read-back item in the remedy's form.
-  Storefront item 3 stands verified at
-  this round's own hand in its three
-  homes, and the three homes no longer
-  agree: the repository description read
-  through the API and the Cargo.toml
-  description field each stand as the
-  standing sentence whole at 133 chars
-  and byte-equal at the lane's own
-  compare, while README line 3 reads the
-  docs baseline's own sentence since
-  pull request 85 landed (tetlock
-  appends each confession and each
-  graded outcome to a JSON Lines record
-  as an onrecord claim, and its ledger,
-  wall and tally views are computed from
-  that record on demand.), the
-  divergence stated here for the owner's
-  disposition and not repaired by this
-  round. WW-62's standing instruction
-  stands carried by name: the storefront
-  sentence was not rewritten in this
-  round either. The round's
-  environmental events stand stated here
-  as in WW-271: the codespace start
-  refused four times on the fleet's
-  two-machine cap before the machine
-  started; the service restart that
-  killed chain B's first launch
+  Step 0 at this round's closure head
+  (242fadff) stands as follows: the
+  shell 7291685179 stands banked whole
+  per form under distinct filenames in
+  this scratch, its first form observed
+  at the first poll at 5,188 characters
+  under shell93_poll1.txt standing as
+  CodeRabbit's review in progress
+  outright on Run ID
+  882e78f8-ad72-40c8-b75d-cca70f0ef0a8,
+  and its finished form at 8,477
+  characters edited 2026-11-30T20:59:58Z
+  under shell93_poll2.txt, banked as the
+  closure form under
+  shell93_closure_head.txt; one review
+  stands at the closure head, 6120459479
+  by coderabbitai[bot] in state
+  COMMENTED at 3,745 characters, a
+  substantive review carrying one
+  actionable comment, the review using
+  the included allowance with 0
+  remaining after it, and one review
+  comment standing beside it, 4745419824
+  on CONTRACT.md at 2,151 characters
+  (Minor, Maintainability: name the
+  completion staging scan bank in WW-273
+  or list it in WW-271), its finding not
+  repaired: the completion staging scan
+  bank stands named in this item's own
+  text below at scan48_run3.log, the
+  cross-reference resolving at this head
+  as the standing two-form structure of
+  Rounds 46 and 47 carries it, the
+  closure form standing prospective by
+  design; the hosted checks at the
+  closure head read seven check runs,
+  gate twice, CodeQL, Analyze (actions),
+  Analyze (python), Analyze (rust), and
+  CodeRabbit, every one completed with
+  conclusion success; CodeRabbit edited
+  the pull request's body on its own
+  account at the closure head, appending
+  its Summary by CodeRabbit block at the
+  body's end, the body standing at
+  29,194 characters at the closure hand
+  against 28,531 as created, the edited
+  body banked whole at
+  pr93_body_live_at_closure.txt, and the
+  body stands restored whole at the
+  final re-patch; and the comment census
+  at the closure hand reads two issue
+  comments (the Trunk note 7291680995 at
+  403 characters in its long form and
+  the shell), one review, and one review
+  comment. The completion staging scan
+  (python3 scan48.py) stands at totals 0
+  and 0 over 26 text files under the
+  completion staging (stage_completion),
+  banked at scan48_run3.log, the planted
+  control reading 1 and 1 before the
+  tree was trusted, named here in this
+  item's own text. Storefront item 3
+  stands verified at this round's own
+  hand in its three homes, and the three
+  homes no longer agree: the repository
+  description read through the API and
+  the Cargo.toml description field each
+  stand as the standing sentence whole
+  at 133 chars and byte-equal at the
+  lane's own compare, while README line
+  3 reads the docs baseline's own
+  sentence since pull request 85 landed
+  (tetlock appends each confession and
+  each graded outcome to a JSON Lines
+  record as an onrecord claim, and its
+  ledger, wall and tally views are
+  computed from that record on demand.),
+  the divergence stated here for the
+  owner's disposition and not repaired
+  by this round. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-271: the
+  codespace start refused four times on
+  the fleet's two-machine cap before the
+  machine started; the service restart
+  that killed chain B's first launch
   mid-verify stage; chain A launch 1's
   40-minute queue on the build slot
   behind other lanes' cargo tests and
@@ -20758,5 +20819,8 @@ reviews, before the repair code).
   launch's three banks, renamed to their
   48 names at the lane's hand before any
   citation with the driver repaired for
-  the head launch; and no write fault
-  wave crossing the round's chains.
+  the head launch; the runtime
+  interruption that cut the lane's first
+  step 0 wait short at the closure head,
+  no bank lost; and no write fault wave
+  crossing the round's chains.
