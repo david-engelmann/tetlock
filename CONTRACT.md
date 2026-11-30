@@ -20699,3 +20699,64 @@ reviews, before the repair code).
   timestamp work. The postures in this
   item stand scoped to the surface's
   cell selection.
+
+
+- WW-273. Closure. Round 48 stands at 48
+  of 100, the count standing in this
+  item's own text, the README rounds
+  ledger line already standing removed
+  by pull request 91 before this round
+  staged, so the closure commit carries
+  no README change. This item's account
+  of step 0 stands scoped to the closure
+  head in this form, its scoping
+  sentence standing here and in the
+  item's final text; the final head's
+  step 0 account rides into Round 49's
+  read-back item in the remedy's form.
+  Storefront item 3 stands verified at
+  this round's own hand in its three
+  homes, and the three homes no longer
+  agree: the repository description read
+  through the API and the Cargo.toml
+  description field each stand as the
+  standing sentence whole at 133 chars
+  and byte-equal at the lane's own
+  compare, while README line 3 reads the
+  docs baseline's own sentence since
+  pull request 85 landed (tetlock
+  appends each confession and each
+  graded outcome to a JSON Lines record
+  as an onrecord claim, and its ledger,
+  wall and tally views are computed from
+  that record on demand.), the
+  divergence stated here for the owner's
+  disposition and not repaired by this
+  round. WW-62's standing instruction
+  stands carried by name: the storefront
+  sentence was not rewritten in this
+  round either. The round's
+  environmental events stand stated here
+  as in WW-271: the codespace start
+  refused four times on the fleet's
+  two-machine cap before the machine
+  started; the service restart that
+  killed chain B's first launch
+  mid-verify stage; chain A launch 1's
+  40-minute queue on the build slot
+  behind other lanes' cargo tests and
+  its stand-down unrun, with launch 2
+  run outside the slot for the reason
+  stated; main moving under the round,
+  pull requests 85 and 91 landing after
+  the read-back and the round re-based
+  on a5798c86 with CONTRACT.md
+  byte-identical across both landings;
+  the codespace gate driver's bank
+  prefix standing at the copied driver's
+  unsubstituted 47 form for the base
+  launch's three banks, renamed to their
+  48 names at the lane's hand before any
+  citation with the driver repaired for
+  the head launch; and no write fault
+  wave crossing the round's chains.
