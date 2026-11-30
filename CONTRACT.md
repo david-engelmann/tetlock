@@ -15809,16 +15809,16 @@ reviews, before the repair code).
   extraforms40.log, the chain carrying
   no cargo work and running against the
   base gate runs' binary. The head gate
-  stands at one run whole across two
-  launches at this hand. Its launch 1
-  launched 2026-11-30T03:32:05Z at the
-  lane's hand, queued on the shared
-  build slot, and died when the lane's
-  exec session was terminated before the
-  chain acquired the slot,
-  chain40head.log carrying no chain
-  start line for it and no gate log
-  standing, counted nowhere on
+  stands at two runs whole across three
+  launches. Its launch 1 launched
+  2026-11-30T03:32:05Z at the lane's
+  hand, queued on the shared build slot,
+  and died when the lane's exec session
+  was terminated before the chain
+  acquired the slot, chain40head.log
+  carrying no chain start line for it
+  and no gate log standing, counted
+  nowhere on
   headgate40_launch1_status.txt. Its
   launch 2 launched 2026-11-30T03:41:08Z
   at the lane's hand, queued about eight
@@ -15839,21 +15839,54 @@ reviews, before the repair code).
   byte-identical to the base runs'
   binary, and its run end line reading
   2026-11-30T03:51:36Z, banked at
-  gate_head40_run1.log. Staging stands
-  at one run at this hand: run 1, the
-  slice tree banked at stage_slice_run1
-  with its CONTRACT.md at 592,410 bytes
-  and the closure tree banked at
-  stage_closure_run1 with its
+  gate_head40_run1.log. Its launch 3
+  launched 2026-11-30T03:52:54Z at the
+  lane's hand, the slot acquired at
+  once, its chain start line reading
+  2026-11-30T03:52:54Z in
+  chain40head.log, its window opening
+  after 2 probes at 03:53:16Z, and its
+  run 2 starting 2026-11-30T03:53:16Z on
+  staging run 2's closure tree, its
+  registry configuration figure standing
+  on its own log line at 76 bytes, fmt,
+  clippy, test, and build all exit 0,
+  the test count standing at 31, at 3
+  library and 28 integration, its binary
+  standing at 2,018,560 bytes at sha256
+  bef8abf56364ae6bda6a406ad1bbbca1f2ce0543e27a3641831ebd54128bbe77,
+  byte-identical again, and its run end
+  line reading 2026-11-30T03:53:50Z,
+  banked at gate_head40_run2.log.
+  Staging stands at three runs: run 1,
+  the slice tree banked at
+  stage_slice_run1 with its CONTRACT.md
+  at 592,410 bytes and the closure tree
+  banked at stage_closure_run1 with its
   CONTRACT.md at 592,983 bytes and the
   README at 40 of 100 in the closure
-  alone. The codepoint scans stand clean
-  over the base tree and the staged
-  closure at run 1, at 22 text files
-  each, the planted control holding at 1
-  and 1, totals 0 and 0, banked at
-  scan_base40.txt and
-  scan_closure40.txt.
+  alone; run 2, staged when this item's
+  head gate passage stood completed at
+  run 1, its slice banked at
+  stage_slice_run2 with its CONTRACT.md
+  at 594,071 bytes and its closure at
+  stage_closure_run2 at 594,644 bytes,
+  the slice and closure pushes standing
+  on run 2's trees; and run 3, the
+  completion staging, its closure banked
+  at stage_closure_run3, carrying this
+  item's completed head gate, staging,
+  scan, and banks accounts and WW-233's
+  completed weather, survival, pushes,
+  and step 0 accounts. The codepoint
+  scans stand clean over the base tree
+  and the staged closures at runs 1, 2,
+  and 3, at 22 text files each, the
+  planted control holding at 1 and 1,
+  totals 0 and 0, banked at
+  scan_base40.txt, scan_closure40.txt,
+  scan_closure40_run2.txt, and
+  scan_closure40_run3.txt.
 
 - WW-232. The fresh surface this round
   is the extra field's own forms,
@@ -15975,11 +16008,122 @@ reviews, before the repair code).
   the record whole.
 
 
-- WW-233. This round closes here.
-  INTERIM: its weather, survival,
-  pushes, and step 0 accounts stand
-  completed at the completion staging
-  from the banks. Item 3 of the
+- WW-233. This round closes here. Its
+  weather stands as the chains ran:
+  chain A whole at its launch 3 in three
+  launches, its first launch's
+  differential stage died in a runtime
+  restart and its second launch died
+  queued in a second runtime restart,
+  each counted nowhere on its named
+  status bank; chain B whole at its
+  launch 1; the gated chain whole at its
+  launch 1 with the extra field's own
+  forms at 17 of 17 at its first gated
+  run; and the head gate at two runs
+  whole across three launches, its first
+  launch died when the lane's exec
+  session was terminated before the
+  chain acquired the slot, counted
+  nowhere on
+  headgate40_launch1_status.txt. The
+  survival check stands discharged fresh
+  before the pushes, banked at
+  survival40.json: main d8106c03, tree
+  42d67470 over 22 blobs, unmoved under
+  the round, the staged closure
+  differing in exactly CONTRACT.md and
+  README.md, no local extras, and
+  discharged fresh again against run 3's
+  closure before the completion push
+  with the same result. The pushes stand
+  verified by branch-ref and
+  commit-chain read-back immediately
+  after each push returned: the slice
+  4c110367 on parent d8106c03 at tree
+  ce575bde, CONTRACT.md alone, equal to
+  staging run 2's slice blob for blob
+  over 22 entries; the closure 16e37d6d
+  on the slice at tree 697025fd,
+  CONTRACT.md and README.md, equal to
+  staging run 2's closure blob for blob;
+  and this completion commit on the
+  closure, CONTRACT.md alone, confined
+  to WW-231's head gate, staging, scan,
+  and banks sentences and this item's
+  weather, survival, pushes, and step 0
+  accounts, its tree equal to staging
+  run 3's closure blob for blob,
+  verified by the same read-back at the
+  completion hand. Step 0 stands in its
+  full form at the closure head: the
+  shell 7268358737 stands banked whole
+  at 8,866 characters, edited
+  2026-11-30T04:01:05Z, under
+  shell73_closure_head_8866.txt in this
+  round's scratch, its walkthrough,
+  summary, and file list matching the
+  pushed trees, and its Merge Risk note,
+  Low, carrying no finding on the
+  round's substance beyond the one
+  review comment's ask. One review
+  stands on the pull request, 6106733359
+  in the COMMENTED state at the closure
+  head, submitted 2026-11-30T04:01:00Z,
+  carrying one review comment, a Minor:
+  4734853762 on README.md, asking that
+  the README rounds line stay at 39 of
+  100 until Round 40's review cycle
+  closes, dismissed in one line here:
+  the rounds line moves in the closure
+  commit under this bench's standing
+  practice on every round, the round
+  closing at the owner's completion
+  record after the post-landing
+  re-audit, not at the lane's hand, and
+  the readiness block states that
+  practice in the open. Its pre-merge
+  checks stand at four passed, the title
+  check passing with commentary on the
+  title's length and density that
+  carries no finding on the round's
+  substance; the Trunk bot's note
+  7268356542 at 403 characters, the
+  standing merge-queue guidance, carries
+  no finding on the round's substance.
+  CodeRabbit also edited the pull
+  request's body on its own account at
+  the closure head, appending its
+  summary furniture after the lane's
+  final byte (the body as created at
+  22,098 characters reading 22,643 with
+  the append, the lane's text intact as
+  a prefix); the body's final re-patch
+  restores the lane's body whole, and
+  the event stands stated here, in the
+  body's Step 0 section, and in its
+  Known deviations. The comment census
+  at the completion hand reads four
+  issue comments (the Trunk note
+  7268356542, the shell 7268358737, the
+  trigger comment 7268360758 at 20
+  characters posted
+  2026-11-30T03:58:38Z, which requested
+  the manual review, and CodeRabbit's
+  auto-generated reply 7268421022 at 478
+  characters, created
+  2026-11-30T04:02:55Z), one review, and
+  one review comment. The hosted checks
+  on the exact head 16e37d6d read seven
+  check runs, every one completed: gate
+  twice success, CodeQL success, Analyze
+  (actions), Analyze (python), and
+  Analyze (rust) success, and CodeRabbit
+  success. This item's step 0 account
+  stands scoped to the closure head,
+  with the final head's account riding
+  into Round 41's read-back item in the
+  remedy's form. Item 3 of the
   storefront stands PASSING, verified at
   this hand in its three homes: the
   repository description read through
