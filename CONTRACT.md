@@ -20013,54 +20013,125 @@ reviews, before the repair code).
   to the surface's cell selection.
 
 
-- WW-268. Closure. This item's account
-  of step 0 stands scoped to the closure
-  head in this form; the final head's
-  step 0 account rides into Round 48's
-  read-back item in the remedy's form.
-  Storefront item 3 stands PASSING,
-  verified at this round's own hand in
-  its three homes (the repository
-  description read through the API,
-  README line 3, and the Cargo.toml
-  description field), each standing as
-  the standing sentence whole at 133
-  chars and byte-equal at the lane's own
-  compare, and it stands not repaired.
-  WW-62's standing instruction stands
-  carried by name: the storefront
-  sentence was not rewritten in this
-  round either. The round's
-  environmental events stand stated here
-  as in WW-266: the codespace start
-  refused twice on the fleet's
-  two-machine cap before the machine
-  started; chain A launch 1 aborted by
-  the lane in its probe window on the
-  corrected codespace reading; the
-  codespace base gate chain's first
-  launch dying at its nohup redirect
-  with its local driver terminated while
-  polling, the gate whole at its second
-  launch; this lane's session error, the
-  completion lane's recovery on the
-  banked record, its interleave with
-  this lane (its own chain A launch 2
-  invocation and its copy-back of the
-  base binary), and its clean stand-down
-  on discovering this lane live, the
-  differential's first run lost to the
-  collision and its standing run whole
-  at chain A launch 3; the gated chain's
-  stage table adapted to the approval
-  stage before any gated run
-  (gated47.py, an instrument adaptation
-  by the completion lane's hand, this
-  lane's sed standing to the same
-  table); the codespace gate driver
-  repaired before its second launch
-  (cs_run_gate47.sh creating the
-  codespace's logs directory before its
-  nohup redirect, an instrument repair);
-  and no write fault wave crossing the
-  round's chains.
+- WW-268. Closure. Pull request 88
+  opened from refine/ww-round47, slice
+  0c73de42 at tree 1de7798b and closure
+  54a49026 at tree 5c371425, against
+  main 4a204ec3, its body as created at
+  22,852 characters and read back equal,
+  its five section headings standing
+  once each and its Review readiness
+  block standing complete in the body as
+  created. The Trunk note 7286824331
+  posted at 2026-11-30T17:46:27Z at 403
+  characters in its long form. The shell
+  7286829092 stands banked whole per
+  form under distinct filenames: its
+  first form observed at the first poll
+  at 5,202 characters under
+  shell88_poll1.txt, standing as
+  CodeRabbit's review in progress
+  outright on Run ID
+  80b678f1-0824-4873-bd96-622a03be13ee,
+  the included allowance standing reset
+  since Round 46's exhaustion; and its
+  finished form at 10,929 characters
+  edited 2026-11-30T17:48:24Z under
+  shell88_poll2.txt, banked as the
+  closure form under
+  shell88_closure_head.txt, a
+  substantive review standing in it with
+  no actionable comments generated, its
+  pre-merge checks at 4 passed, and the
+  review using the included allowance
+  with 0 remaining after it. No review
+  and no review comments stand at the
+  closure head, so no comment stood for
+  disposition and nothing stood
+  repaired. The hosted checks at the
+  closure head stand at seven check
+  runs: gate twice, CodeQL, Analyze
+  (actions), Analyze (python), and
+  Analyze (rust) completed with
+  conclusion success, and CodeRabbit
+  completed with conclusion success, its
+  review standing run this round against
+  Round 46's neutral on the exhausted
+  allowance. CodeRabbit edited the pull
+  request's body on its own account at
+  the closure head, appending its
+  Summary by CodeRabbit release-notes
+  block at the body's end, the body
+  standing at 23,473 characters at the
+  closure hand against 22,852 as
+  created, the edited body banked whole
+  at pr88_body_live_at_closure.txt, and
+  the body stands restored whole at the
+  final re-patch. The completion staging
+  scan stands named here in this item's
+  own text: scan47_run3.log, the planted
+  control at 1 and 1 with totals 0 and 0
+  over 22 text files under the
+  completion staging (stage_completion).
+  The comment census at the closure hand
+  reads two issue comments, the Trunk
+  note and the shell, with no review and
+  no review comment standing beside
+  them. Storefront item 3 stands
+  PASSING, verified at this round's own
+  hand in its three homes (the
+  repository description read through
+  the API, README line 3, and the
+  Cargo.toml description field), each
+  standing as the standing sentence
+  whole at 133 chars and byte-equal at
+  the lane's own compare, and it stands
+  not repaired. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-266: the
+  codespace start refused twice on the
+  fleet's two-machine cap before the
+  machine started; chain A launch 1
+  aborted by the lane in its probe
+  window on the corrected codespace
+  reading; the codespace base gate
+  chain's first launch dying at its
+  nohup redirect with its local driver
+  terminated while polling, the gate
+  whole at its second launch; this
+  lane's session error, the completion
+  lane's recovery on the banked record,
+  its interleave with this lane (its own
+  chain A launch 2 invocation and its
+  copy-back of the base binary), and its
+  clean stand-down on discovering this
+  lane live, the differential's first
+  run lost to the collision and its
+  standing run whole at chain A launch
+  3; the gated chain's stage table
+  adapted to the approval stage before
+  any gated run (gated47.py, an
+  instrument adaptation by the
+  completion lane's hand, this lane's
+  sed standing to the same table); the
+  codespace gate driver repaired before
+  its second launch (cs_run_gate47.sh
+  creating the codespace's logs
+  directory before its nohup redirect,
+  an instrument repair); the first step
+  0 poll's shell bank initially landing
+  in Round 46's scratch under a wrong
+  name through the poll instrument's
+  inherited path and argument slips, its
+  check runs at that poll read at pull
+  request 86's closure head, both
+  corrected at the second poll with
+  every bank standing whole in this
+  round's scratch; CodeRabbit's
+  substantive review and its edit to the
+  pull request's body at the closure
+  head, stated above; and no write fault
+  wave crossing the round's chains.
