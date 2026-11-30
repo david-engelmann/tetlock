@@ -18473,3 +18473,499 @@ reviews, before the repair code).
   round's spent base and head target
   trees, writes then standing restored
   and every bank whole.
+
+
+- WW-254. The round opens by reading
+  pull request 81 back whole at this
+  hand, its body at 31,067 characters
+  with the owner completion record
+  appended, its chain standing at slice
+  a6356f66 on parent 81d39543 at tree
+  ae51bac0 carrying CONTRACT.md alone,
+  closure 0ca5a8b3 at tree 5283f947
+  carrying CONTRACT.md and README.md
+  with the README at 44 of 100 in that
+  commit only, and completion ce7bee71
+  at tree 99fc9f08 carrying CONTRACT.md
+  alone and confined to WW-253's account
+  in full and WW-252's X06 description
+  phrase, the pull request landed as
+  squash 6983cd35 with single parent
+  81d39543 at tree 99fc9f08, the
+  completion head's tree itself, and the
+  README on main at 44 of 100. The owner
+  completion record's verdicts stand as
+  spec fidelity APPROVE with two Minors,
+  standards APPROVE with one Minor, and
+  red team APPROVE with no findings, its
+  re-runs standing on the lane's binary
+  re-hashed against the gate banks. Two
+  corrections stand charged to this
+  round, each discharged here in one
+  line. Correction (a): no item of Round
+  44 names scan44_run3.log, the
+  completion staging scan bank, WW-251's
+  bank list standing explicitly scoped
+  to staging runs 1 and 2 and WW-253
+  standing silent on it, and the bank
+  stands named here in this item's own
+  text with its totals as banked,
+  verified against the bank in Round
+  44's scratch at this hand: the planted
+  control at 1 and 1 with totals 0 and 0
+  over 22 text files under the base tree
+  and again 0 and 0 over 22 text files
+  under the completion staging.
+  Correction (b): the X06 repair also
+  updated the same description phrase in
+  the driver instrument duedforms44.py,
+  in its docstring and its X06 cell
+  label, after the gated run, which
+  WW-253's confined-scope sentence does
+  not state, and the instrument edit
+  stands stated here alongside the
+  completion commit's own scope, the
+  commit standing confined to WW-253's
+  account in full and WW-252's X06
+  description phrase, the banked
+  duedforms44.log retaining the phrase's
+  original wording so no bank stands
+  falsified. The comment census on pull
+  request 81 at this hand reads six
+  issue comments, the Trunk note
+  7279057735 in its merged form at 113
+  characters edited
+  2026-11-30T13:22:17Z, the shell
+  7279062236, the trigger comment
+  7279120145 at 20 characters posted
+  2026-11-30T12:55:58Z, CodeRabbit's
+  auto-generated reply 7279138760 at 573
+  characters edited
+  2026-11-30T12:56:51Z, the merge
+  comment 7279574283 at 12 characters
+  posted 2026-11-30T13:15:09Z, and the
+  landing comment 7279967849 at 4,503
+  characters posted 2026-11-30T13:31:27Z
+  carrying this round's charges, with
+  one review and one review comment
+  standing beside them. This item
+  additionally carries pull request 81's
+  final head's full step 0 account in
+  its own text, per the omitted-head
+  remedy and WW-253's own scoping
+  sentence: at the completion and final
+  head ce7bee71 the shell 7279062236
+  stands banked whole per form under
+  distinct filenames in Round 44's
+  scratch, its in-progress form at the
+  first poll at 5,202 characters banked
+  whole at that poll under
+  shell81_poll1.txt, its closure form at
+  8,200 characters edited
+  2026-11-30T12:56:30Z under
+  shell81_poll2.txt and
+  shell81_closure_head.txt, Merge Risk
+  Low up to the closure head, and its
+  final form at 10,902 characters edited
+  2026-11-30T13:08:44Z under
+  shell81_final_poll1.txt and
+  shell81_completion_head.txt, its
+  increments over the closure form being
+  the auto-generated rate-limit notice
+  block inserted for the final head's
+  delta, Run ID
+  f03e95a4-0bc9-4e5a-a988-76e5b4712160
+  with the next included review in 44
+  minutes and the included review
+  allowance exhausted, and the Merge
+  Risk summary line re-rendered from up
+  to 0ca5a8b3 to previous review, Low in
+  both forms, the increments verified by
+  this lane's own diff of the banked
+  forms; one review stands at the
+  closure head and none at the final
+  head, 6112542501 in state COMMENTED
+  carrying one actionable review
+  comment, 4739468655 on CONTRACT.md,
+  valid and standing repaired in the
+  completion commit, its confined scope
+  the X06 description phrase in WW-252
+  alone outside WW-253's own account,
+  stated in WW-253, in the body's Step 0
+  section, and in Known deviations; the
+  hosted checks stand as pull request
+  81's body names them at the closure
+  head, seven check runs all with
+  conclusion success, gate twice,
+  CodeQL, Analyze (actions), Analyze
+  (python), Analyze (rust), and
+  CodeRabbit, and at the final head
+  eight check runs read at this hand on
+  the final head itself, the same seven
+  with CodeRabbit standing neutral in
+  place of success and the queue's own
+  Trunk Merge Queue run standing after
+  them as the eighth, completed with
+  conclusion success; CodeRabbit also
+  edited the pull request's body on its
+  own account at the closure head,
+  appending its release notes block, the
+  body as created at 20,795 characters
+  reading 21,433 with its append, an
+  increment of 638 characters with the
+  lane's text intact as a prefix, and
+  the body stands restored whole at the
+  final re-patch, read back equal at
+  27,127 characters, the owner
+  completion record bringing it to
+  31,067 at this hand; the comment
+  census at the final hand reads four
+  issue comments at the completion hand,
+  the Trunk note at 403 characters in
+  its long form, the shell, the trigger
+  comment, and the auto-generated reply,
+  with the merge comment standing fifth
+  after it and the landing comment sixth
+  at this hand; and the shell's live
+  form at this hand stands at 8,204
+  characters edited
+  2026-11-30T13:13:57Z, banked whole at
+  shell81_live_at45.txt in this round's
+  scratch, unchanged from the owner's
+  closeout reading, the rate-limit
+  notice block standing dropped in the
+  live form against the final banked
+  form, stated here in drift-aware form,
+  with the Trunk note's live form
+  standing at 113 characters in its
+  merged form, banked at
+  trunk_note81_live_at45.txt, against
+  403 characters at the closure hand,
+  the live-form furniture drift the
+  reviews noted on both texts.
+
+- WW-255. Regression re-run. The
+  differential's first launch runner
+  (start 2026-11-30T13:42:23Z, window
+  open after 2 probes at 13:42:44Z) ran
+  the whole suite against the base
+  tree's binary and oracle in
+  differential45.log: cases 98, steps
+  591, failures 0, its exit line reading
+  DIFFERENTIAL_EXIT 0 at
+  2026-11-30T13:48:06Z, the line
+  expanding the harness's own status
+  under the runner as repaired in Round
+  43. The gated chain ran whole at one
+  launch (instant 2026-11-30T13:52:21Z,
+  window open after 2 probes at
+  13:52:26Z, gated45.py battery battery2
+  atforms, GATED STAGES DONE):
+  battery45.log reads 24 of 24 cells
+  passing with grading-08b PASS by name
+  and BATTERY45_EXIT 0, and
+  battery2_45.log reads 22 of 22 cells
+  passing, its 22 cells standing as 11
+  draw cells and 11 chain cells, with
+  BATTERY2_EXIT 0. Chain B ran whole at
+  one launch (instant
+  2026-11-30T13:38:31Z): pins45.log
+  (start 13:38:37Z, PINS45_EXIT 0),
+  verify_pins45.log (start 13:46:58Z)
+  printing SECOND CAPTURE MATCHES BANK
+  with VERIFY_PINS45_EXIT 0, so the
+  pins' second capture stands matched
+  before the gate, and oracle45.log
+  (start 13:48:52Z) reading
+  ORACLE45_EXIT 0. The battery stands at
+  58 cells: 24 battery cells and 22
+  battery2 cells in the gated logs, 10
+  pins cells in pins45.log (five per
+  family over two families: the
+  flighttape capture over 50 blobs at
+  snapshot afd4d7d1, the onrecord
+  capture over 20 blobs at snapshot
+  1ea53c3d, the one-byte mutation of
+  .github/workflows/ci.yml convicted on
+  both families, and the two restore
+  cells passing on both), and the 2 pin
+  tests in the cargo suite
+  (the_digest_is_pinned_to_the_family_golden
+  and
+  the_onrecord_minted_fixture_loads_sound,
+  standing in every gate run's log). The
+  oracle pin stands at snapshot e0244e88
+  (tetlock at the base tree 1d765b77
+  over 30 blobs).
+
+- WW-256. Gate. The base gate ran whole
+  once on the verified base extraction
+  at ~/workspace/tetlock-r45: run 1
+  (gate_base45_run1.log, start
+  2026-11-30T13:41:05Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT 0
+  and BUILD_EXIT 0, the same 31 tests
+  passing (3 library tests and 28
+  integration tests), the binary at
+  2,018,560 bytes under sha256 bef8abf5,
+  ending 13:42:23Z. Chain A ran one
+  launch (instant 2026-11-30T13:39:05Z
+  on chain45a_launch1_instant.txt, chain
+  start 13:40:45Z, window open after 2
+  probes at 13:41:05Z): base gate run 1
+  whole and its differential whole
+  (runner start 13:42:23Z, window open
+  after 2 probes at 13:42:44Z, 98 cases,
+  591 steps, 0 failures, chain A end
+  13:48:06Z on chain45a.log, the launch
+  standing exit 0 on
+  chain45a_launch1_status.txt). Chain B
+  ran one launch (instant
+  2026-11-30T13:38:31Z on
+  chainb45_launch1_instant.txt, window
+  open after 2 probes at 13:38:37Z):
+  pins (pins45.log, start 13:38:37Z,
+  PINS45_EXIT 0), the second capture
+  matching its bank before the gate
+  (verify_pins45.log, start 13:46:58Z,
+  SECOND CAPTURE MATCHES BANK,
+  VERIFY_PINS45_EXIT 0), and the oracle
+  capture (oracle45.log, start
+  13:48:52Z, ORACLE45_EXIT 0), CHAIN B
+  DONE with the launch standing exit 0
+  at 13:50:13Z on
+  chainb45_launch1_status.txt. The gated
+  chain ran whole at one launch (instant
+  2026-11-30T13:52:21Z on
+  gated45_launch1_instant.txt, window
+  open after 2 probes at 13:52:26Z):
+  battery (battery45.log, start
+  13:52:26Z, BATTERY45_EXIT 0), battery2
+  (battery2_45.log, start 13:52:47Z,
+  BATTERY2_EXIT 0), and atforms
+  (atforms45.log, start 13:53:15Z,
+  ATFORMS45_EXIT 0), the launch standing
+  exit 0 at 13:54:49Z on
+  gated45_launch1_status.txt. The head
+  gate ran whole once on the staged
+  closure (stage_closure): run 1
+  (gate_head45_run1.log, start
+  2026-11-30T14:01:18Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read all
+  exits 0, the same 31 tests passing,
+  the binary identical to the base
+  binary under sha256 bef8abf5, ending
+  14:03:02Z, its chain standing at one
+  launch (instant 2026-11-30T14:00:58Z
+  on chain45head_launch1_instant.txt,
+  the launch standing exit 0 at
+  14:03:02Z on
+  chain45head_launch1_status.txt). The
+  copy scan stands at totals 0 and 0
+  over 22 text files under the base tree
+  and the staged closure at staging runs
+  1 and 2 (scan45_run1.log and
+  scan45_run2.log), the planted control
+  reading U+2014 = 1 and U+2013 = 1
+  before any tree was trusted, and the
+  completion staging scan stands named
+  in WW-258's own text. The gate banks
+  this item's account covers stand as
+  follows, its list scoped to the chains
+  and stages this item states: the chain
+  logs and launch banks (chain45a.log,
+  chain45a_launch1_instant.txt,
+  chain45a_launch1_driver.log,
+  chain45a_launch1_status.txt,
+  chainb45_launch1_instant.txt,
+  chainb45_launch1_driver.log,
+  chainb45_launch1_status.txt,
+  gated45_launch1_instant.txt,
+  gated45_launch1_driver.log,
+  gated45_launch1_status.txt,
+  chain45head_launch1_instant.txt,
+  chain45head_launch1_driver.log,
+  chain45head_launch1_status.txt), the
+  gate run logs (gate_base45_run1.log
+  and gate_head45_run1.log),
+  differential45.log, pins45.log with
+  pins45_result.json, verify_pins45.log,
+  oracle45.log, manifest_base45.json,
+  battery45.log, battery2_45.log,
+  atforms45.log, probe_atforms45.out,
+  the scan banks scan45_run1.log and
+  scan45_run2.log named above, and
+  survival45.json. The survival check,
+  computed against main fetched fresh at
+  6983cd35 before the pushes, stands at
+  exactly CONTRACT.md and README.md
+  differing. No write fault wave and no
+  dead launch crossed the chains at this
+  hand.
+
+- WW-257. Fresh surface, ATFORMS45: the
+  confess command's at argument's own
+  forms, proposed in the lane record
+  before any run and probed firsthand on
+  both arms over every celled spelling
+  (probe_atforms45.py, banked at
+  probe_atforms45.out). Both write paths
+  validate the at argument before
+  appending and store the spelling
+  verbatim as the claim's asserted_at,
+  each refusing a spelling outside its
+  grammar at exit 1 with the wording
+  error, asserted_at is not an ISO
+  timestamp, and no record standing. The
+  surface stands at 33 of 33 cells at
+  its first gated run (atforms45.log,
+  gated start 2026-11-30T13:53:15Z,
+  ATFORMS45_EXIT 0): one control cell,
+  18 agreeing landings, 4 dev cells
+  splitting at the write itself, and 10
+  defect spellings refusing on both
+  arms. The agreeing landings cell the
+  argument's own forms whole: the
+  date-only form, the basic form, the
+  week form and the basic week form, the
+  day-less week form, the space
+  separator, the offset form, the
+  no-seconds form, the fractional
+  seconds, the colon-less offset, and
+  the hour-only offset, each landing on
+  both arms with the spelling verbatim
+  in the stored asserted_at, the record
+  bytes equal across the arms, and its
+  views reading the record. The boundary
+  classes stand celled at their
+  boundaries: the range start and the
+  range end land in their Z spellings
+  (L12 and L14), the fractional seconds
+  land at the range end (L16), and an
+  offset spelling whose instant falls
+  outside the range lands on both arms
+  at both range ends (L13 before the
+  range start, L15 past the range end),
+  the arms validating the local spelling
+  and not the instant it names in UTC.
+  The last week of 9999 splits at its
+  weekdays: the weekday 1 and weekday 5
+  spellings land on both arms (L17 and
+  L18), and the weekday 6 and weekday 7
+  spellings, extended and basic, stand
+  as the four dev cells (X01 to X04),
+  landing on the Rust arm with the
+  spelling verbatim in the stored
+  asserted_at and its views reading the
+  record, and refusing on the Python arm
+  at exit 1 with the
+  not-an-ISO-timestamp wording and no
+  record standing, the date those
+  weekdays name standing unrepresentable
+  in the oracle's calendar, the split
+  Round 43 convicted on the now argument
+  standing on this argument in the same
+  form and celled here at the boundary.
+  The defect spellings refuse on both
+  arms with the named wording and no
+  record standing: the ordinal form, the
+  leap second, the lowercase separators,
+  the thirteenth month, hour 24, minute
+  60, second 61, the leading space, the
+  trailing space, and the empty
+  spelling. The postures in this item
+  stand scoped to the surface's cell
+  selection.
+
+
+- WW-258. Closure. This item's account
+  of step 0 stands scoped to the closure
+  head in this form; the final head's
+  step 0 account rides into Round 46's
+  read-back item in the remedy's form.
+  Pull request 83 opened from
+  refine/ww-round45, slice d545d51a at
+  tree 9af72e8c and closure 9eecab11 at
+  tree e6531d6e, against main 6983cd35,
+  its body as created at 17,747
+  characters and read back equal, its
+  five section headings standing once
+  each and its Review readiness block
+  standing complete in the body as
+  created. The Trunk note 7280876086
+  posted at 2026-11-30T14:07:38Z at 403
+  characters in its long form. The shell
+  7280880629 stands banked whole per
+  form under distinct filenames: its
+  in-progress form observed at the first
+  poll at 5,202 characters and banked
+  whole at that poll under
+  shell83_poll1.txt, a second poll
+  reading it unchanged, and its settled
+  form banked whole under
+  shell83_poll3.txt and
+  shell83_closure_head.txt at 11,116
+  characters edited
+  2026-11-30T14:11:24Z, Run ID
+  c4816bb4-59c7-494d-b0a9-26f81c672609,
+  Merge Risk Minimal up to the closure
+  head, its status line reading no
+  actionable comments. The lane's
+  trigger comment 7280912090, 20
+  characters posted
+  2026-11-30T14:08:59Z, drew
+  CodeRabbit's auto-generated reply
+  7281020873 at 573 characters edited
+  2026-11-30T14:13:07Z, stating the last
+  commit already reviewed. No review and
+  no review comments stand at the
+  closure head, so no comment stood for
+  disposition and nothing stood
+  repaired. The hosted checks at the
+  closure head stand at seven check runs
+  all completed with conclusion success:
+  gate twice, CodeQL, Analyze (actions),
+  Analyze (python), Analyze (rust), and
+  CodeRabbit. CodeRabbit also edited the
+  pull request's body on its own account
+  at the closure head, appending its
+  release notes block, the body as
+  created at 17,747 characters reading
+  18,372 with its append, an increment
+  of 625 characters with the lane's text
+  intact as a prefix, and the body
+  stands restored whole at the final
+  re-patch. The completion staging scan
+  stands named here in this item's own
+  text: scan45_run3.log, the planted
+  control at 1 and 1 with totals 0 and 0
+  over 22 text files under the base tree
+  and again 0 and 0 over 22 text files
+  under the completion staging
+  (stage_completion). The comment census
+  at the closure hand reads four issue
+  comments, the Trunk note, the shell,
+  the trigger comment, and the
+  auto-generated reply, with no review
+  and no review comment standing beside
+  them. Storefront item 3 stands
+  PASSING, verified at this round's own
+  hand in its three homes (the
+  repository description read through
+  the API, README line 3, and the
+  Cargo.toml description field), each
+  standing as the standing sentence
+  whole at 133 chars and byte-equal at
+  the lane's own compare, and it stands
+  not repaired. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-256: no write
+  fault wave, no runtime restart, and no
+  dead launch crossed the round's
+  chains.
