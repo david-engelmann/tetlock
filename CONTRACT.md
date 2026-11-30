@@ -16438,7 +16438,7 @@ reviews, before the repair code).
   byte-identical again, and its run end
   line reading 2026-11-30T05:36:02Z,
   banked at gate_head41_run2.log.
-  Staging stands at three runs: run 1,
+  Staging stands at four runs: run 1,
   the slice tree banked at
   stage_slice_run1 with its CONTRACT.md
   at 615,741 bytes and the closure tree
@@ -16452,22 +16452,28 @@ reviews, before the repair code).
   at 617,355 bytes and its closure at
   stage_closure_run2 at 617,976 bytes,
   the slice and closure pushes standing
-  on run 2's trees; and run 3, the
+  on run 2's trees; run 3, the
   completion staging, its closure banked
   at stage_closure_run3, carrying this
   item's completed head gate, staging,
   scan, and banks accounts, WW-237's
   repaired closing sentence, and
   WW-238's completed weather, survival,
-  pushes, and step 0 accounts. The
-  codepoint scans stand clean over the
-  base tree and the staged closures at
-  runs 1, 2, and 3, at 22 text files
-  each, the planted control holding at 1
-  and 1, totals 0 and 0, banked at
-  scan_base41.txt, scan_closure41.txt,
-  scan_closure41_run2.txt, and
-  scan_closure41_run3.txt.
+  pushes, and step 0 accounts; and run
+  4, the repair staging, its closure
+  banked at stage_closure_run4, carrying
+  this item's staging and scan sentences
+  at four runs and WW-238's completed
+  census. The codepoint scans stand
+  clean over the base tree and the
+  staged closures at runs 1, 2, 3, and
+  4, at 22 text files each, the planted
+  control holding at 1 and 1, totals 0
+  and 0, banked at scan_base41.txt,
+  scan_closure41.txt,
+  scan_closure41_run2.txt,
+  scan_closure41_run3.txt, and
+  scan_closure41_run4.txt.
 
 - WW-237. The fresh surface this round
   is the evidence field's own forms,
@@ -16726,26 +16732,44 @@ reviews, before the repair code).
   trigger comment 7269862026 stands at
   20 characters, posted
   2026-11-30T05:38:33Z, which requested
-  the manual review. The comment census
-  at the closure hand reads three issue
-  comments (the Trunk note, the shell,
-  and the trigger comment), one review,
-  and three review comments. CodeRabbit
-  also edited this PR's body on its own
-  account at the closure head, appending
-  its summary furniture after the lane's
-  final byte (the body as created at
-  23,687 characters reading 24,319 with
-  the append, the lane's text intact as
-  a prefix); the body's final re-patch
-  restores the lane's body whole, and
-  the event stands stated here and in
-  the body's Step 0 section and Known
-  deviations. The hosted checks on the
-  exact head 68c7f9ea read seven check
-  runs, every one completed success:
-  gate twice, CodeQL, Analyze (actions),
-  Analyze (python), Analyze (rust), and
+  the manual review. CodeRabbit's
+  auto-generated reply 7269921274,
+  created 2026-11-30T05:42:07Z and
+  standing at 573 characters in its
+  settled form edited
+  2026-11-30T05:42:15Z, records that the
+  review command stood already satisfied
+  and carries no finding on the round's
+  substance. The comment census at the
+  closure hand reads four issue comments
+  (the Trunk note, the shell, the
+  trigger comment, and the
+  auto-generated reply), one review, and
+  three review comments. This item's
+  first staged form read the census at
+  three issue comments, omitting the
+  reply, which had settled before the
+  completion staging; a repair push
+  states it here, confined to this
+  item's step 0 passage and WW-236's
+  staging and scan sentences, as the
+  body's Commits section states it.
+  CodeRabbit also edited this PR's body
+  on its own account at the closure
+  head, appending its summary furniture
+  after the lane's final byte (the body
+  as created at 23,687 characters
+  reading 24,319 with the append, the
+  lane's text intact as a prefix); the
+  body's final re-patch restores the
+  lane's body whole, and the event
+  stands stated here and in the body's
+  Step 0 section and Known deviations.
+  The hosted checks on the exact head
+  68c7f9ea read seven check runs, every
+  one completed success: gate twice,
+  CodeQL, Analyze (actions), Analyze
+  (python), Analyze (rust), and
   CodeRabbit. This item's account of
   step 0 stands scoped to the closure
   head in this form; the final head's
