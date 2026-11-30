@@ -16600,3 +16600,22 @@ reviews, before the repair code).
   the write path parses its items, a
   colonless item or an empty side
   refusing before any write.
+
+
+- WW-238. This round closes here. Its
+  weather, survival, pushes, and step 0
+  accounts stand owed at this item's
+  first staging and stand completed in
+  this item's final form at the
+  completion staging. Item 3 of the
+  storefront stands PASSING, verified at
+  this hand in its three homes: the
+  repository description read through
+  the API, line 3 of README.md, and the
+  description field of Cargo.toml each
+  carry the sentence: Before anything
+  irreversible runs, the agent states in
+  writing what it believes is about to
+  happen. Then reality grades the
+  sentence. WW-62 is carried by name
+  again here.
