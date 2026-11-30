@@ -16399,16 +16399,12 @@ reviews, before the repair code).
   evidforms41.log, the chain carrying no
   cargo work and running against the
   base gate runs' binary. The head gate
-  stands at one run whole across one
-  launch at this item's second staging,
-  its second run standing to be
-  accounted in this item's completed
-  form at the completion staging. Its
-  launch 1 launched 2026-11-30T05:28:11Z
-  at the lane's hand, queued about one
-  minute on the shared build slot, its
-  chain start line reading
-  2026-11-30T05:28:49Z in
+  stands at two runs whole across two
+  launches. Its launch 1 launched
+  2026-11-30T05:28:11Z at the lane's
+  hand, queued about one minute on the
+  shared build slot, its chain start
+  line reading 2026-11-30T05:28:49Z in
   chain41head.log, its window opening
   after 2 probes at 05:29:09Z, and its
   run 1 starting 2026-11-30T05:29:09Z on
@@ -16423,29 +16419,55 @@ reviews, before the repair code).
   byte-identical to the base runs'
   binary, and its run end line reading
   2026-11-30T05:30:24Z, banked at
-  gate_head41_run1.log. Staging stands
-  at two runs at this staging: run 1,
+  gate_head41_run1.log. Its launch 2
+  launched 2026-11-30T05:35:10Z at the
+  lane's hand, the slot acquired at
+  once, its chain start line reading
+  2026-11-30T05:35:19Z in
+  chain41head.log, its window opening
+  after 2 probes at 05:35:40Z, and its
+  run 2 starting 2026-11-30T05:35:40Z on
+  staging run 2's closure tree, its
+  registry configuration figure standing
+  on its own log line at 76 bytes, fmt,
+  clippy, test, and build all exit 0,
+  the test count standing at 31, at 3
+  library and 28 integration, its binary
+  standing at 2,018,560 bytes at sha256
+  bef8abf56364ae6bda6a406ad1bbbca1f2ce0543e27a3641831ebd54128bbe77,
+  byte-identical again, and its run end
+  line reading 2026-11-30T05:36:02Z,
+  banked at gate_head41_run2.log.
+  Staging stands at three runs: run 1,
   the slice tree banked at
   stage_slice_run1 with its CONTRACT.md
   at 615,741 bytes and the closure tree
   banked at stage_closure_run1 with its
   CONTRACT.md at 616,362 bytes and the
   README at 41 of 100 in the closure
-  alone; and run 2, staged when this
-  item's head gate passage stood
-  completed at run 1, its slice banked
-  at stage_slice_run2 and its closure at
-  stage_closure_run2, the slice and
-  closure pushes standing on run 2's
-  trees. The codepoint scans stand clean
-  over the base tree and the staged
-  closure at run 1, at 22 text files
+  alone; run 2, staged when this item's
+  head gate passage stood completed at
+  run 1, its slice banked at
+  stage_slice_run2 with its CONTRACT.md
+  at 617,355 bytes and its closure at
+  stage_closure_run2 at 617,976 bytes,
+  the slice and closure pushes standing
+  on run 2's trees; and run 3, the
+  completion staging, its closure banked
+  at stage_closure_run3, carrying this
+  item's completed head gate, staging,
+  scan, and banks accounts, WW-237's
+  repaired closing sentence, and
+  WW-238's completed weather, survival,
+  pushes, and step 0 accounts. The
+  codepoint scans stand clean over the
+  base tree and the staged closures at
+  runs 1, 2, and 3, at 22 text files
   each, the planted control holding at 1
   and 1, totals 0 and 0, banked at
-  scan_base41.txt and
-  scan_closure41.txt, the later runs'
-  scans standing to be named in this
-  item's completed form.
+  scan_base41.txt, scan_closure41.txt,
+  scan_closure41_run2.txt, and
+  scan_closure41_run3.txt.
 
 - WW-237. The fresh surface this round
   is the evidence field's own forms,
@@ -16589,33 +16611,154 @@ reviews, before the repair code).
   selection: a stored evidence list is
   sound exactly where its entries stand
   as objects naming a non-empty source
-  and a non-empty reference, in any
-  number and with any further keys, and
-  it is convicted exactly where the load
-  reads it, an absent field, an empty
-  list, a non-list shape, or a malformed
-  entry at its own index refusing the
-  record whole, where the derivation
-  reads the entries' order, and where
-  the write path parses its items, a
-  colonless item or an empty side
-  refusing before any write.
+  and a non-empty reference, at one
+  entry or more, with any further keys
+  on its entries, and it is convicted
+  exactly where the load reads it, an
+  absent field, an empty list, a
+  non-list shape, or a malformed entry
+  at its own index refusing the record
+  whole, where the derivation reads the
+  entries' order, and where the write
+  path parses its items, a colonless
+  item or an empty side refusing before
+  any write.
 
 
-- WW-238. This round closes here. Its
-  weather, survival, pushes, and step 0
-  accounts stand owed at this item's
-  first staging and stand completed in
-  this item's final form at the
-  completion staging. Item 3 of the
-  storefront stands PASSING, verified at
-  this hand in its three homes: the
-  repository description read through
-  the API, line 3 of README.md, and the
-  description field of Cargo.toml each
-  carry the sentence: Before anything
-  irreversible runs, the agent states in
-  writing what it believes is about to
-  happen. Then reality grades the
-  sentence. WW-62 is carried by name
-  again here.
+- WW-238. This round closes here. The
+  round's weather stands as follows.
+  Chain A ran at two launches, whole at
+  the second: its first launch's base
+  gate run stands whole and its
+  differential stage died when the
+  lane's exec session was terminated
+  during the run, before any exit line,
+  counted nowhere on
+  chain41a_launch1_status.txt, and its
+  second launch ran the base gate's
+  second run and the differential whole,
+  as WW-236 states them. The survival
+  check stands discharged fresh before
+  the pushes: fetched at this hand
+  before them, it reads main 61b93167,
+  tree 7385bba4, over 22 blobs, main
+  standing unmoved under the round, the
+  staged closure differing in exactly
+  CONTRACT.md and README.md, no local
+  extras standing, banked at
+  survival41.json. The pushes stand as
+  follows. The slice stands at c6f45974,
+  tree 8b044a77, on parent 61b93167,
+  CONTRACT.md alone, its CONTRACT blob
+  standing at 7fe78cb8 over 617,355
+  bytes. The closure stands at 68c7f9ea,
+  tree 429d6dc1, CONTRACT.md and
+  README.md, its blobs standing at
+  30feed37 over 617,976 bytes and
+  52284447, the README rounds line
+  standing at 41 of 100 in this commit
+  only. Each push stands verified by
+  branch-ref and commit-chain read-back
+  at its push, the pushed trees equal to
+  staging run 2's trees blob for blob.
+  The completion push stands confined to
+  this item and WW-236, and to WW-237's
+  closing sentence, repaired at step 0's
+  instance as stated below. Step 0
+  stands as follows at the closure head
+  68c7f9ea. The shell 7269861718 stands
+  banked whole at 10,448 characters in
+  its settled reading at the closure
+  head, last edited
+  2026-11-30T05:41:01Z, under the
+  filename shell75_closure_head.txt, its
+  in-progress form standing banked at
+  5,202 characters under
+  shell75_closure_head_inprogress.txt.
+  One review stands on the pull request,
+  6107359010 in the COMMENTED state at
+  the closure head, submitted
+  2026-11-30T05:40:57Z, carrying three
+  review comments, each Minor. The
+  first, 4735363422 on CONTRACT.md, asks
+  that WW-236 complete its gate and scan
+  accounts rather than defer the second
+  head gate run and the later scans to
+  its completed form; it stands answered
+  by that completion itself, WW-236's
+  final form at the completion head
+  carrying both runs and every scan in
+  its own text. The second, 4735363429
+  on CONTRACT.md, asks that WW-237's
+  closing summary exclude the empty
+  list, its words in any number reading
+  as covering zero entries where the
+  item itself records the empty list
+  refused; it stands valid and stands
+  repaired at the completion push, the
+  repair confined to WW-237's closing
+  sentence, which now reads a sound list
+  at one entry or more. The third,
+  4735363437 on CONTRACT.md, asks that
+  this item include the round's
+  completion accounts rather than state
+  them complete in a final form it does
+  not carry; it stands answered by this
+  item's final form itself, which
+  carries the weather, survival, pushes,
+  and step 0 accounts whole. The shell's
+  walkthrough, summary, and file list
+  match the pushed trees and its Merge
+  Risk note reads Low, carrying no
+  finding on the round's substance
+  beyond the three comments' asks. Its
+  pre-merge checks stand at three passed
+  and one inconclusive at the closure
+  head, the title check inconclusive
+  with commentary on the title's length
+  and density that carries no finding on
+  the round's substance, the title
+  standing in this bench's standing
+  form. The Trunk bot's note 7269858588
+  at 403 characters, the standing
+  merge-queue guidance, carries no
+  finding on the round's substance. The
+  trigger comment 7269862026 stands at
+  20 characters, posted
+  2026-11-30T05:38:33Z, which requested
+  the manual review. The comment census
+  at the closure hand reads three issue
+  comments (the Trunk note, the shell,
+  and the trigger comment), one review,
+  and three review comments. CodeRabbit
+  also edited this PR's body on its own
+  account at the closure head, appending
+  its summary furniture after the lane's
+  final byte (the body as created at
+  23,687 characters reading 24,319 with
+  the append, the lane's text intact as
+  a prefix); the body's final re-patch
+  restores the lane's body whole, and
+  the event stands stated here and in
+  the body's Step 0 section and Known
+  deviations. The hosted checks on the
+  exact head 68c7f9ea read seven check
+  runs, every one completed success:
+  gate twice, CodeQL, Analyze (actions),
+  Analyze (python), Analyze (rust), and
+  CodeRabbit. This item's account of
+  step 0 stands scoped to the closure
+  head in this form; the final head's
+  step 0 account rides into Round 42's
+  read-back item in the remedy's form.
+  Item 3 of the storefront stands
+  PASSING, verified at this hand in its
+  three homes: the repository
+  description read through the API, line
+  3 of README.md, and the description
+  field of Cargo.toml each carry the
+  sentence: Before anything irreversible
+  runs, the agent states in writing what
+  it believes is about to happen. Then
+  reality grades the sentence. WW-62 is
+  carried by name again here.
