@@ -17327,3 +17327,574 @@ reviews, before the repair code).
   differential, with chain A launch 4
   and chain B launch 2 carrying the
   regression and the gate whole.
+
+
+- WW-244. The round opens by reading
+  pull request 77 back whole at this
+  hand, its body at 34,865 characters
+  with the owner completion record
+  appended, its chain standing at slice
+  39c405e4 on parent 631a09db at tree
+  f90813b2 carrying CONTRACT.md alone,
+  closure 711617f0 at tree 72a9e4fc
+  carrying CONTRACT.md and README.md
+  with the README at 42 of 100 in that
+  commit only, and completion 1f6bcd96
+  at tree 8e082c27 carrying CONTRACT.md
+  alone and confined to WW-243's account
+  in full, the pull request landed as
+  squash a29c3568 with single parent
+  631a09db at tree 8e082c27, the
+  completion head's tree itself, and the
+  README on main at 42 of 100. The owner
+  completion record's verdicts stand as
+  spec fidelity APPROVE with two Minors,
+  standards APPROVE with three Minors,
+  and red team APPROVE WITHHELD with one
+  Major and one Minor and one carried
+  limitation, its re-runs standing on
+  the lane's binary re-hashed against
+  the gate banks. Six corrections stand
+  charged to this round, each discharged
+  here in one line. Correction (a):
+  WW-242's crash-class sentence states
+  the oracle dies with an OverflowError
+  traceback wherever the selected week
+  runs past the last day of 9999, where
+  the split, verified at this hand on
+  both arms (probe_wallbound43.py,
+  banked at probe_wallbound43.out),
+  stands as the calendar spelling
+  9999-12-31, the week spellings at
+  weekdays 1 and 5, and the day-less
+  week form dying on the Python arm with
+  the OverflowError traceback, date
+  value out of range at the week-Sunday
+  computation, and on the Rust arm at a
+  bare exit 1, while the week spellings
+  at weekdays 6 and 7 in both families,
+  9999-W52-6, 9999-W52-7, 9999W526, and
+  9999W527, refuse cleanly on the Python
+  arm at exit 1 with the not an ISO date
+  wording naming the spelling, the Rust
+  arm dying bare on those spellings too.
+  Correction (b): WW-241's launch 1
+  phrase reads after 42 cases in
+  agreement, where the bank,
+  differential42.log recounted at this
+  hand, shows launch 1's runner segment
+  carrying 41 ok cases and one case
+  recorded FAIL, deep records at the
+  load budgets with its steps failed,
+  before the harness died on a later
+  case's record write. Correction (c):
+  pull request 77's closure-head
+  in-progress shell form was observed at
+  5,202 characters at the lane's first
+  poll and not banked, against the
+  bench's distinct-filename shell-bank
+  rule and Round 41's own practice, its
+  settled form standing banked whole at
+  10,917 characters under
+  shell77_closure_head.txt in Round 42's
+  scratch. Correction (d): WW-240,
+  WW-241, and WW-243 stand in the
+  CONTRACT and identically in the body
+  with doubled item tags as printed,
+  WW-239 and WW-242 standing single, a
+  form defect carrying no figure.
+  Correction (e): pull request 77's body
+  Summary reads the round as carried in
+  two commits where its chain stands at
+  three, and the body as landed carries
+  doubled section headings, Commits
+  twice in succession, a bare Step 0
+  heading directly before Step 0
+  (CodeRabbit, advisory), and Review
+  readiness twice around Verified,
+  content whole and composition only.
+  Correction (f): the differential
+  runner's exit line read
+  DIFFERENTIAL_EXIT 0 unconditionally in
+  its Round 42 form, its timestamp
+  substitution running ahead of the
+  status expansion, so both of that
+  round's dead launches banked exit 0
+  after their tracebacks, as the recount
+  at this hand confirms in
+  differential42.log, and this round's
+  lane repaired the runner, WW-246
+  stating the repair and its
+  planted-failure proof. The comment
+  census on pull request 77 at this hand
+  reads six issue comments, the Trunk
+  note 7274783695 in its merged form at
+  113 characters edited
+  2026-11-30T10:17:05Z, the shell
+  7274788461, the trigger comment
+  7274790025 at 20 characters posted
+  2026-11-30T09:51:52Z, CodeRabbit's
+  auto-generated reply 7274862501 at 573
+  characters in its settled form edited
+  2026-11-30T09:55:11Z, the merge
+  comment 7275212518 at 12 characters
+  posted 2026-11-30T10:09:42Z, and the
+  landing comment 7275793611 at 4,707
+  characters posted 2026-11-30T10:34:46Z
+  carrying this round's charges, with no
+  reviews standing. This item
+  additionally carries pull request 77's
+  final head's full step 0 account in
+  its own text, per the omitted-head
+  remedy and WW-243's own scoping
+  sentence: at the completion and final
+  head 1f6bcd96 the shell 7274788461
+  stands banked whole at 13,619
+  characters, edited
+  2026-11-30T10:01:40Z, under
+  shell77_completion_head.txt in Round
+  42's scratch, its increments over the
+  closure head's banked form, 10,917
+  characters edited 2026-11-30T09:54:59Z
+  under shell77_closure_head.txt with
+  its in-progress form observed at 5,202
+  characters at the first poll and not
+  banked as correction (c) states, being
+  the auto-generated rate-limit notice
+  block inserted for the completion
+  head's delta, the included review
+  allowance exhausted with the next
+  included review in 50 minutes and Run
+  ID 2cc58daa, the Merge Risk summary
+  line re-rendered from up to the
+  closure head to previous review of it,
+  Minimal in both forms, and two blank
+  lines inserted, the increments
+  verified by this lane's own reading of
+  the banked forms; no review and no
+  review comments stand at either head,
+  so no comment stood for disposition
+  and nothing stood repaired; the hosted
+  checks stand as pull request 77's body
+  names them at the closure head, seven
+  check runs all with conclusion
+  success, gate twice, CodeQL, Analyze
+  (actions), Analyze (python), Analyze
+  (rust), and CodeRabbit, and at the
+  final head the same seven with
+  CodeRabbit standing neutral in place
+  of success, with the queue's own Trunk
+  Merge Queue run standing after them as
+  an eighth run, completed with
+  conclusion success, read at this hand
+  on the final head itself; CodeRabbit
+  also edited the pull request's body on
+  its own account at the closure head,
+  appending its release notes block, the
+  body as created at 25,315 characters
+  reading 25,873 with its append and the
+  lane's text intact as a prefix, its
+  appended summary naming Round 41 in
+  its own text, and the body stands
+  restored whole at the final re-patch,
+  read back equal at 29,422 characters,
+  the owner completion record bringing
+  it to 34,865 at this hand; the comment
+  census at the final hand reads four
+  issue comments at the completion hand,
+  the Trunk note at 403 characters in
+  its long form, the shell, the trigger
+  comment, and the auto-generated reply
+  in its settled form, with the merge
+  comment standing fifth after it and
+  the landing comment sixth at this
+  hand; and the shell's live form at
+  this hand stands at 10,921 characters
+  edited 2026-11-30T10:07:35Z, banked
+  whole at shell77_live_at43.txt in this
+  round's scratch, unchanged from the
+  owner's closeout reading, stated here
+  in drift-aware form, with the Trunk
+  note's live form standing at 113
+  characters in its merged form, banked
+  at trunk_note77_live_at43.txt, against
+  403 characters at the closure hand,
+  the live-form furniture drift the
+  reviews noted on both texts.
+
+- WW-245. Regression re-run. The
+  differential's first launch runner
+  (start 2026-11-30T10:49:55Z, window
+  open after 2 probes at 10:50:16Z) ran
+  the whole suite against the base
+  tree's binary and oracle in
+  differential43.log: cases 98, steps
+  591, failures 0, its exit line reading
+  DIFFERENTIAL_EXIT 0 at
+  2026-11-30T10:56:06Z on the repaired
+  runner, the line expanding the
+  harness's own status as WW-246's
+  repair states. The gated chain ran
+  whole at one launch (window open after
+  2 probes at 11:00:10Z, gated43.py
+  battery battery2 nowforms, GATED
+  STAGES DONE): battery43.log reads 24
+  of 24 cells passing with grading-08b
+  PASS by name and BATTERY43_EXIT 0, and
+  battery2_43.log reads 22 of 22 cells
+  passing, its 22 cells standing as 11
+  draw cells and 11 chain cells, with
+  BATTERY2_EXIT 0. Chain B ran whole at
+  one launch (instant
+  2026-11-30T10:48:12Z): pins43.log
+  (start 10:48:18Z, PINS43_EXIT 0),
+  verify_pins43.log (start 10:56:54Z)
+  printing SECOND CAPTURE MATCHES BANK
+  with VERIFY_PINS43_EXIT 0, so the
+  pins' second capture stands matched
+  before the gate, and oracle43.log
+  (start 10:58:44Z) reading
+  ORACLE43_EXIT 0. The battery stands at
+  58 cells: 24 battery cells and 22
+  battery2 cells in the gated logs, 10
+  pins cells in pins43.log (five per
+  family over two families: the
+  flighttape capture over 50 blobs at
+  snapshot afd4d7d1, the onrecord
+  capture over 20 blobs at snapshot
+  1ea53c3d, the one-byte mutation of
+  .github/workflows/ci.yml convicted on
+  both families, and the two restore
+  cells passing on both), and the 2 pin
+  tests in the cargo suite
+  (the_digest_is_pinned_to_the_family_golden
+  and
+  the_onrecord_minted_fixture_loads_sound,
+  standing in every gate run's log). The
+  oracle pin stands at snapshot e0244e88
+  (tetlock at the base tree 1d765b77
+  over 30 blobs).
+
+- WW-246. Gate. The base gate ran whole
+  once. Run 1 (gate_base43_run1.log,
+  start 2026-11-30T10:48:32Z on
+  tetlock-r43, the registry
+  configuration file standing at 76
+  bytes) read FMT_EXIT 0, CLIPPY_EXIT 0,
+  TEST_EXIT 0 and BUILD_EXIT 0, the same
+  31 tests passing (3 library tests and
+  28 integration tests) and the binary
+  standing at 2,018,560 bytes under
+  sha256 bef8abf5, ending at 10:49:55Z.
+  Chain A ran one launch (instant
+  2026-11-30T10:48:12Z on
+  chain43a_launch1_instant.txt, its
+  chain starting at the same instant,
+  window open after 2 probes at
+  10:48:32Z), running base gate run 1
+  whole and its differential whole
+  (runner start 10:49:55Z, window open
+  after 2 probes at 10:50:16Z, 98 cases,
+  591 steps and 0 failures, chain A end
+  10:56:06Z). Chain B ran one launch
+  (instant 2026-11-30T10:48:12Z on
+  chainb43_launch1_instant.txt, window
+  open after 2 probes at 10:48:18Z),
+  running the chain whole: pins
+  (pins43.log, start 10:48:18Z,
+  PINS43_EXIT 0), the second capture
+  matching its bank (verify_pins43.log,
+  start 10:56:54Z, VERIFY_PINS43_EXIT
+  0), and the oracle capture
+  (oracle43.log, start 10:58:44Z,
+  ORACLE43_EXIT 0), the chain printing
+  CHAIN B DONE and exiting 0 at
+  10:59:29Z, banked on
+  chainb43_launch1_status.txt. The gated
+  chain ran whole at one launch (instant
+  2026-11-30T11:00:04Z on
+  gated43_launch1_instant.txt, window
+  open after 2 probes at 11:00:10Z):
+  battery (battery43.log, start
+  11:00:10Z, BATTERY43_EXIT 0), battery2
+  (battery2_43.log, start 11:00:33Z,
+  BATTERY2_EXIT 0), and the fresh
+  surface (nowforms43.log, start
+  11:01:01Z, NOWFORMS43_EXIT 0). The
+  differential runner stands repaired in
+  this round: in its Round 42 form the
+  exit line echoed the status through a
+  command line whose timestamp
+  substitution ran ahead of the status
+  expansion, so the line read
+  DIFFERENTIAL_EXIT 0 unconditionally
+  and both of Round 42's dead launches
+  banked exit 0 after their tracebacks;
+  run_differential43.sh now captures the
+  harness's status into DIFF_STATUS on
+  the line directly after the
+  invocation, before any substitution
+  runs, and the exit line echoes that
+  capture. The repair stands proven on a
+  planted failing run banked under its
+  own files: a stub harness
+  (proof-harness/differential.py)
+  printing a traceback and exiting 7,
+  run under both runner forms with only
+  the log path and the harness directory
+  redirected, banks DIFFERENTIAL_EXIT 0
+  under the Round 42 form
+  (differential43_proof_old.log, its
+  exit line at 2026-11-30T10:44:39Z) and
+  DIFFERENTIAL_EXIT 7 under the repaired
+  form (differential43_proof.log, its
+  exit line at 2026-11-30T10:45:00Z),
+  and this round's own differential bank
+  carries the repaired line reading the
+  harness's true status. No
+  environmental event crossed the
+  round's chains at this hand: no write
+  fault wave, no runtime restart, and no
+  dead launch stands on any status bank.
+  The head gate ran whole once on the
+  staged closure (stage_closure, its
+  CONTRACT.md and README.md the staged
+  trees the pushes below carry). Run 1
+  (gate_head43_run1.log, start
+  2026-11-30T11:08:22Z on stage_closure,
+  the registry configuration file
+  standing at 76 bytes on its own log
+  line) read FMT_EXIT 0, CLIPPY_EXIT 0,
+  TEST_EXIT 0 and BUILD_EXIT 0, the same
+  31 tests passing (3 library tests and
+  28 integration tests) and the binary
+  standing at 2,018,560 bytes under
+  sha256 bef8abf5, identical to the base
+  binary, the round changing no code,
+  ending at 11:10:10Z. The copy scan
+  (scan43.py, a Python codepoint scan
+  whose planted control, a string
+  holding both dashes, reads U+2014 = 1
+  and U+2013 = 1 before any tree is
+  trusted) stands at totals 0 and 0 over
+  22 text files under the base tree and
+  0 and 0 over 22 text files under the
+  staged closure at staging run 1
+  (scan43_run1.log) and again at staging
+  run 2 (scan43_run2.log).
+
+- WW-247. The round measures one surface
+  no earlier round has measured, the now
+  argument's own forms, taken from the
+  standing census: every stored claim
+  field already carries an own-forms
+  surface, the due field in Round 33,
+  kind in Round 34, subject in Round 35,
+  text in Round 36, the asserter in
+  Round 37, supersedes in Round 38, the
+  grade in Round 39, the extra field in
+  Round 40, and the evidence field in
+  Round 41, with the stored id measured
+  in Round 31 and asserted_at in Round
+  32 and the wall date argument's own
+  forms in Round 42, the record's bytes
+  celled, and the standing battery
+  celling two offset spellings of the
+  now argument at grading-08b with the
+  boundary rounds celling its instants
+  in the canonical spelling alone, so
+  the argument's own spellings as a
+  surface stood unmeasured. The ground
+  stands read firsthand: the Rust views
+  read the argument through utc_date in
+  wall.rs, parsing with flighttape's
+  parse_timestamp and reducing to the
+  UTC day, while the oracle reads it
+  through _utc_date in wall.py,
+  datetime.fromisoformat over the
+  spelling with Z replaced by +00:00 and
+  a zone conversion to UTC, and a
+  spelling outside the acceptance
+  refuses on both arms with the named
+  error, now is not an ISO timestamp,
+  followed by the spelling itself. The
+  surface was proposed in the lane
+  record before any run and the postures
+  were probed firsthand on both arms
+  over a standing record
+  (probe_nowforms43.py, banked at
+  probe_nowforms43.out), and the driver
+  NOWFORMS43 ran 37 cells in the
+  evidence-forms construction manner,
+  one control, twenty-three landing
+  spellings, one tally spelling, ten
+  defect spellings, and two dev cells,
+  and at its first gated run NOWFORMS43
+  stands at 37 of 37 cells passed with
+  NOWFORMS43_EXIT 0 (nowforms43.log,
+  gated start 2026-11-30T11:01:01Z). The
+  control cell confesses, grades, and
+  reads the ledger, tally, and wall at
+  the canonical spelling on an empty
+  directory on both arms. The standing
+  record's first confession, due
+  2026-09-17 and ungraded, flips between
+  awaiting and overdue on the argument's
+  UTC day, and the landing spellings
+  stand in two groups by that day: at
+  the canonical spelling's day,
+  2026-09-18, the date alone, the +02:00
+  and -05:00 offsets, the fractional
+  zeros, the space separator, the basic
+  form, the minute precision, the
+  explicit +00:00, the week date with
+  and without its time, the lowercase t
+  separator, the colon-less and
+  hour-only offsets, a fractional
+  spelling inside the day, the -01:00
+  spelling crossing forward over
+  midnight, and the range's last second
+  and last fractional instant in their Z
+  forms, each landing at exit 0 on both
+  arms with the ledger byte-identical to
+  the canonical spelling's and the first
+  confession overdue, the working
+  directory byte-unchanged; at the
+  previous day, the day's first instant,
+  its last fractional instant, the
+  +01:00 spelling crossing back over
+  midnight, the +02:60 offset spelling,
+  which both arms read as +03:00, and
+  the first day's Z form and its -01:00
+  form, each landing at exit 0 on both
+  arms with the ledger byte-identical
+  across the group and the first
+  confession awaiting, the working
+  directory byte-unchanged. The tally at
+  the date-alone spelling stands
+  byte-identical on both arms to the
+  tally at the canonical spelling. The
+  ten defect spellings, among them the
+  leap second, hour 24, minute 60, the
+  thirteenth month, the offset +24:00,
+  the slash spelling, the trailing
+  space, the empty spelling, the word
+  now, and the lowercase z, each refuse
+  on both arms at exit 1 with the
+  refusal wording naming the spelling
+  whole, error, now is not an ISO
+  timestamp, followed by the spelling
+  itself, and the working directory
+  byte-unchanged. The two dev cells cell
+  the range ends under an offset, the
+  boundary class stated in their own
+  cells: the last instant of 9999 at
+  -01:00 and the first instant of year 1
+  at +01:00 each land on the Rust arm at
+  exit 0 with their group's ledger
+  whole, its day arithmetic carrying
+  past the civil range, and die on the
+  Python arm at exit 1 with no stdout
+  and an OverflowError Traceback in its
+  stderr, the zone conversion carrying
+  the instant out of the representable
+  range, the working directory
+  byte-unchanged on both arms. The
+  postures stand scoped to this cell
+  selection, the now argument's
+  remaining forms, among them the same
+  argument's readings at spellings
+  outside the selection, standing
+  outside it.
+
+
+- WW-248. Closure. This item's account
+  of step 0 stands scoped to the closure
+  head in this form; the final head's
+  step 0 account rides into Round 44's
+  read-back item in the remedy's form.
+  Pull request 79 opened from
+  refine/ww-round43, slice 6fddd1cf at
+  tree d0b5ff82 and closure 893215f5 at
+  tree 4398293a, against main a29c3568,
+  its body as created at 21,523
+  characters and read back equal, its
+  five section headings standing once
+  each. The Trunk note 7276808670 posted
+  at 2026-11-30T11:17:02Z at 403
+  characters in its long form. The shell
+  7276813150 stands banked whole per
+  form under distinct filenames: its
+  in-progress form observed at the first
+  poll at 5,202 characters and banked
+  whole at that poll under
+  shell79_poll1.txt, this round banking
+  the form Round 42's closure head left
+  unbanked, and its settled form banked
+  whole under shell79_closure_head.txt
+  at 11,098 characters edited
+  2026-11-30T11:19:17Z, Review profile
+  CHILL, Run ID
+  71ee516d-d270-4d08-9579-2472d50deec4,
+  Merge Risk Minimal up to the closure
+  head. The lane's trigger comment
+  7276821881, 20 characters posted
+  2026-11-30T11:17:37Z, drew
+  CodeRabbit's auto-generated reply
+  7276902306 at 573 characters edited
+  2026-11-30T11:21:11Z, stating the last
+  commit already reviewed and the
+  included review allowance exhausted
+  with none remaining. No review and no
+  review comments stand at the closure
+  head, and the shell states no
+  actionable comments were generated in
+  the recent review, so no comment stood
+  for disposition and nothing stood
+  repaired. The hosted checks at the
+  closure head stand at seven check runs
+  all completed with conclusion success:
+  gate twice, CodeQL, Analyze (actions),
+  Analyze (python), Analyze (rust), and
+  CodeRabbit. CodeRabbit also edited the
+  pull request's body on its own account
+  at the closure head, appending its
+  release notes block, the body as
+  created at 21,523 characters reading
+  21,954 with its append and the lane's
+  text intact as a prefix, its appended
+  summary naming Round 42's corrections
+  and the completed-round count's move
+  from 42 to 43, and the body stands
+  restored whole at the final re-patch.
+  The comment census at the closure hand
+  reads four issue comments: the Trunk
+  note, the shell, the trigger comment,
+  and the auto-generated reply.
+  Storefront item 3 stands PASSING,
+  verified at this round's own hand in
+  its three homes (the repository
+  description read through the API,
+  README line 3, and the Cargo.toml
+  description field), each standing as
+  the standing sentence whole at 133
+  chars and byte-equal at the lane's own
+  compare, and it stands not repaired.
+  WW-62's standing instruction stands
+  carried by name: the storefront
+  sentence was not rewritten in this
+  round either. The round's
+  environmental events stand stated here
+  as in WW-246: no write fault wave and
+  no dead launch crossed the round's
+  chains, and one runtime restart stands
+  on the round's record, the service
+  restarting during this item's
+  completion push call at about
+  2026-11-30T11:31Z, the push verified
+  absent by branch-ref read-back, the
+  branch standing at the closure head,
+  before its retry, and the completion
+  staging's scan bank (scan43_run4.log)
+  standing landed whole before the
+  restart.
