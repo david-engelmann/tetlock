@@ -1,10 +1,22 @@
 # tetlock
 
+tetlock appends each confession and each graded outcome to a JSON Lines record as an onrecord claim, and its ledger, wall and tally views are computed from that record on demand.
+
 Before anything irreversible runs, the agent states in writing what it believes is about to happen. Then reality grades the sentence.
 
 Approvals in agent tools ask the wrong question. They show a command and ask whether it may run, and nobody can hold a command's consequences in their head at a glance. Tetlock asks for a confession instead. Before a destructive call runs, the agent states in one plain sentence what it believes is about to happen, and the operator approves the sentence. Later the outcome is graded against what actually happened. Tetlock grades predictions, onrecord keeps memories. A confession is an onrecord claim with a due date, and the ledger, the wall, and the tally are views computed from that record on every run, never a second store.
 
 ![ci](https://github.com/david-engelmann/tetlock/actions/workflows/ci.yml/badge.svg)
+
+## Run it
+
+From a clone, run one view over the sample record in the test fixtures. The first `cargo run` compiles the crate and its two pinned git dependencies. A view only reads the record, so the fixture is left as it was.
+
+```sh
+git clone https://github.com/david-engelmann/tetlock.git
+cd tetlock
+cargo run --quiet -- tally --now 2026-01-09T00:00:00Z tests/fixtures/record_synthetic.jsonl
+```
 
 ```text
 {
@@ -33,6 +45,26 @@ Approvals in agent tools ask the wrong question. They show a command and ask whe
   "malformed": 0
 }
 ```
+
+## Scope and boundaries
+
+| tetlock does | tetlock does not |
+|---|---|
+| Append confessions and outcomes to one JSON Lines record | Run, block or wrap the action a confession describes |
+| Refuse a sentence that is not one line ending in a period | Judge whether a sentence is true |
+| Refuse a second grade unless it supersedes the live outcome | Edit or remove a claim already in the record |
+| Compute the ledger, wall and tally from the record on each run | Keep a second store or cache |
+| Record the grade the grader supplies | Decide a grade, or classify what kind of wrong a broken confession was |
+
+## Related repos
+
+- [onrecord](https://github.com/david-engelmann/onrecord) is the record layer tetlock reads and appends through, consumed at a pinned revision.
+- [flighttape](https://github.com/david-engelmann/flighttape) provides the parsed values the record and the views work over, consumed at a pinned revision.
+
+## Docs
+
+- [How tetlock works](docs/README.md) covers the record, the confession rule, grading and corrections, the states, the views and the exit codes.
+- [examples/](examples/README.md) has a script that runs every command against a fresh record, with the output of a real run.
 
 ## Install
 
@@ -84,6 +116,13 @@ tetlock tally --now 2026-01-09T00:00:00Z record.jsonl
 ```
 
 ## Usage
+
+The Usage commands start from a fresh record, so they run in a new directory where no record.jsonl exists yet.
+
+```sh
+mkdir usage-demo
+cd usage-demo
+```
 
 Two confessions go into a fresh record. The first command creates the record file, and each confession prints the id of the claim it wrote.
 
