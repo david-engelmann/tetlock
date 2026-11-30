@@ -17242,9 +17242,58 @@ reviews, before the repair code).
   closure head in this form; the final
   head's step 0 account rides into Round
   43's read-back item in the remedy's
-  form. The step 0 passage of this item
-  completes at the completion staging
-  from the closure head's banks.
+  form. Step 0 for this round, at the
+  closure head: the pull request stands
+  opened at the closure head and
+  CodeRabbit's review ran on its
+  opening, the shell (comment
+  7274788461) standing first at 5,202
+  chars at the lane's first poll (posted
+  2026-11-30T09:51:48Z) and banked whole
+  in its settled form at
+  shell77_closure_head.txt (10,917
+  chars, edited 09:54:59Z), its
+  walkthrough covering CONTRACT.md and
+  README.md, its Merge Risk summary
+  reading Minimal up to the closure
+  head, its pre-merge checks section
+  standing at 4 passed with the title
+  check passing with commentary, its
+  recent review info carrying Run ID
+  b56713a3 and the included allowance
+  standing exhausted after this review,
+  and its recent review status reading
+  that no actionable comments were
+  generated in the recent review. The
+  lane's trigger comment (7274790025, 20
+  chars, posted 09:51:52Z) drew
+  CodeRabbit's auto-generated reply
+  (7274862501, 573 chars in its settled
+  form, edited 09:55:11Z) stating the
+  action was not completed because the
+  last commit already stood reviewed. No
+  review and no review comments stand on
+  the pull request at this hand, so no
+  comment stands for disposition and
+  nothing stands repaired. CodeRabbit
+  edited this pull request's body on its
+  own account at the closure head,
+  appending its release notes block (the
+  body standing at 25,873 chars against
+  the composed 25,315, the lane's text
+  intact as a prefix, its appended
+  summary naming Round 41 in its own
+  text), and the body stands restored at
+  the final re-patch. The hosted checks
+  at the closure head stand at seven
+  runs, all success (the gate twice,
+  CodeQL, Analyze for actions, python
+  and rust, and CodeRabbit). The census
+  at the closure hand stands at four
+  issue comments (the Trunk note
+  7274783695 at 403 chars in its long
+  form, the shell, the trigger comment,
+  and the auto-generated reply).
   Storefront item 3 stands PASSING,
   verified at this round's own hand in
   its three homes (the repository
