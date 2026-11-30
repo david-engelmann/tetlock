@@ -1,8 +1,8 @@
 # tetlock
 
-tetlock appends each confession and each graded outcome to a JSON Lines record as an onrecord claim, and its ledger, wall and tally views are computed from that record on demand.
-
 Before anything irreversible runs, the agent states in writing what it believes is about to happen. Then reality grades the sentence.
+
+tetlock appends each confession and each graded outcome to a JSON Lines record as an onrecord claim, and its ledger, wall and tally views are computed from that record on demand.
 
 Approvals in agent tools ask the wrong question. They show a command and ask whether it may run, and nobody can hold a command's consequences in their head at a glance. Tetlock asks for a confession instead. Before a destructive call runs, the agent states in one plain sentence what it believes is about to happen, and the operator approves the sentence. Later the outcome is graded against what actually happened. Tetlock grades predictions, onrecord keeps memories. A confession is an onrecord claim with a due date, and the ledger, the wall, and the tally are views computed from that record on every run, never a second store.
 
