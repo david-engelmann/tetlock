@@ -17235,3 +17235,46 @@ reviews, before the repair code).
   remaining forms, among them the other
   commands' narrower date readings,
   standing outside it.
+
+
+- WW-243. WW-243. Closure. This item's
+  account of step 0 stands scoped to the
+  closure head in this form; the final
+  head's step 0 account rides into Round
+  43's read-back item in the remedy's
+  form. The step 0 passage of this item
+  completes at the completion staging
+  from the closure head's banks.
+  Storefront item 3 stands PASSING,
+  verified at this round's own hand in
+  its three homes (the repository
+  description read through the API,
+  README line 3, and the Cargo.toml
+  description field), each standing as
+  the standing sentence whole at 133
+  chars and byte-equal at the lane's own
+  compare, and it stands not repaired.
+  WW-62's standing instruction stands
+  carried by name: the storefront
+  sentence was not rewritten in this
+  round either. The round's
+  environmental events stand stated here
+  as in WW-241: a write fault wave
+  refused content writes across the
+  workspace and /tmp from about
+  2026-11-30T06:55Z until a probe write
+  landed at 07:57:27Z, clearing the
+  download caches changed nothing, and a
+  runtime restart intervened during the
+  wave; a second runtime restart
+  intervened at about 09:36Z while the
+  staging run 1 scan banks were being
+  written, both banks landing whole
+  before it and no chain running; chain
+  A launches 1, 2 and 3 and chain B
+  launch 1 each count nowhere, for the
+  wave, the restart, and the harness's
+  own snapshot death in launch 3's
+  differential, with chain A launch 4
+  and chain B launch 2 carrying the
+  regression and the gate whole.
