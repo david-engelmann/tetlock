@@ -18320,28 +18320,28 @@ reviews, before the repair code).
   week form 2026-W38-4, the basic week
   form 2026W384, the day-less week form
   2026-W38, the 53rd week of a 53-week
-  year 2020-W53-4, the nonexistent 53rd
-  week 2026-W53-4, which the oracle
-  reads into the next year standing
-  awaiting at the neutral now, the last
-  week's first day of 9999 9999-W52-1,
-  and the first week's first day of year
-  1 0001-W01-1, each refusing on the
-  Rust arm at the write at exit 1 with
-  the wording error, due is not an ISO
-  date, and no record standing, and
-  landing on the Python arm with the
-  spelling verbatim in the stored due,
-  its ledger and tally at the neutral
-  now reading the record. The seventeen
-  defect spellings, the ordinal
-  2026-260, the non-padded month, the
-  slash form, the timestamp form, the
-  leading and trailing spaces, the empty
-  spelling, the last week's weekday 7
-  spelling 9999-W52-7 that both grammars
-  refuse, year 0000, the century
-  non-leap days 1900-02-29 and
+  year 2020-W53-4, the 53rd week of
+  2026, a year that also has one,
+  2026-W53-4, denoting 2026-12-31 and
+  standing awaiting at the neutral now,
+  the last week's first day of 9999
+  9999-W52-1, and the first week's first
+  day of year 1 0001-W01-1, each
+  refusing on the Rust arm at the write
+  at exit 1 with the wording error, due
+  is not an ISO date, and no record
+  standing, and landing on the Python
+  arm with the spelling verbatim in the
+  stored due, its ledger and tally at
+  the neutral now reading the record.
+  The seventeen defect spellings, the
+  ordinal 2026-260, the non-padded
+  month, the slash form, the timestamp
+  form, the leading and trailing spaces,
+  the empty spelling, the last week's
+  weekday 7 spelling 9999-W52-7 that
+  both grammars refuse, year 0000, the
+  century non-leap days 1900-02-29 and
   2100-02-29, the non-leap day
   2026-02-29, the thirty-first of
   September, the thirteenth month,
@@ -18366,7 +18366,87 @@ reviews, before the repair code).
   head in this form; the final head's
   step 0 account rides into Round 45's
   read-back item in the remedy's form.
-  STEP0PASSAGE Storefront item 3 stands
+  Pull request 81 opened from
+  refine/ww-round44, slice a6356f66 at
+  tree ae51bac0 and closure 0ca5a8b3 at
+  tree 5283f947, against main 81d39543,
+  its body as created at 20,795
+  characters and read back equal, its
+  five section headings standing once
+  each and its Review readiness block
+  standing complete in the body as
+  created. The Trunk note 7279057735
+  posted at 2026-11-30T12:53:13Z at 403
+  characters in its long form. The shell
+  7279062236 stands banked whole per
+  form under distinct filenames: its
+  in-progress form observed at the first
+  poll at 5,202 characters and banked
+  whole at that poll under
+  shell81_poll1.txt, and its settled
+  form banked whole under
+  shell81_poll2.txt and
+  shell81_closure_head.txt at 8,200
+  characters edited
+  2026-11-30T12:56:30Z, a walkthrough
+  form stating Merge Risk Low up to the
+  closure head and naming a week-date
+  description error in its summary, a
+  third poll reading it unchanged. The
+  lane's trigger comment 7279120145, 20
+  characters posted
+  2026-11-30T12:55:58Z, drew
+  CodeRabbit's auto-generated reply
+  7279138760 at 573 characters edited
+  2026-11-30T12:56:51Z, stating the last
+  commit already reviewed and the
+  included review allowance exhausted.
+  One review stands at the closure head,
+  6112542501 in state COMMENTED at
+  2026-11-30T12:56:26Z, carrying one
+  actionable review comment, 4739468655
+  on CONTRACT.md, and the comment stands
+  dispositioned here: it is valid,
+  verified at this hand, the ISO year
+  2026 standing with 53 weeks, its first
+  day on a Thursday, and the spelling
+  2026-W53-4 denoting 2026-12-31, where
+  WW-252's first wording called the week
+  nonexistent and read the spelling into
+  the next year, and it stands repaired
+  in the completion commit, its confined
+  scope standing as the X06 description
+  phrase in WW-252 alone outside this
+  item's own account, the cell's
+  measured postures unchanged under
+  either description, the spelling
+  refusing on the Rust arm at the write
+  and landing on the Python arm standing
+  awaiting at the neutral now. The
+  hosted checks at the closure head
+  stand at seven check runs all
+  completed with conclusion success:
+  gate twice, CodeQL, Analyze (actions),
+  Analyze (python), Analyze (rust), and
+  CodeRabbit. CodeRabbit also edited the
+  pull request's body on its own account
+  at the closure head, appending its
+  release notes block, the body as
+  created at 20,795 characters reading
+  21,433 with its append, an increment
+  of 638 characters with the lane's text
+  intact as a prefix, its appended
+  summary naming the differing
+  due-format handling between the arms
+  and the year-9999 week-date inputs,
+  and the body stands restored whole at
+  the final re-patch. The comment census
+  at the closure hand reads four issue
+  comments, the Trunk note, the shell,
+  the trigger comment, and the
+  auto-generated reply, with one review
+  and one review comment standing beside
+  them. Storefront item 3 stands
   PASSING, verified at this round's own
   hand in its three homes (the
   repository description read through
@@ -18382,5 +18462,14 @@ reviews, before the repair code).
   round's environmental events stand
   stated here as in WW-251: no write
   fault wave, no runtime restart, and no
-  dead launch crossed the round's chains
-  at this hand.
+  dead launch crossed the round's
+  chains, and one write fault wave
+  crossed the round after the closure
+  push, the file-count quota refusing
+  writes at the body section files and
+  again at the trigger file with disk
+  quota exceeded, cleared by clearing
+  the download caches and deleting the
+  round's spent base and head target
+  trees, writes then standing restored
+  and every bank whole.
