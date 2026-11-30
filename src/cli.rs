@@ -1415,6 +1415,10 @@ fn os_error_text(err: &std::io::Error) -> String {
     }
 }
 
+/// Reads the process arguments, parses them against
+/// the five subcommands, runs the chosen one, and
+/// returns the exit code. The crate root's run_cli
+/// calls this on a thread with a larger stack.
 pub fn run_cli() -> i32 {
     let tokens: Vec<Token> = std::env::args_os()
         .skip(1)
