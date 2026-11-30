@@ -18886,21 +18886,86 @@ reviews, before the repair code).
   head in this form; the final head's
   step 0 account rides into Round 46's
   read-back item in the remedy's form.
-  Storefront item 3 stands PASSING,
-  verified at this round's own hand in
-  its three homes (the repository
-  description read through the API,
-  README line 3, and the Cargo.toml
-  description field), each standing as
-  the standing sentence whole at 133
-  chars and byte-equal at the lane's own
-  compare, and it stands not repaired.
-  WW-62's standing instruction stands
-  carried by name: the storefront
-  sentence was not rewritten in this
-  round either. The round's
-  environmental events stand stated here
-  as in WW-256: no write fault wave, no
-  runtime restart, and no dead launch
-  crossed the round's chains at this
-  hand.
+  Pull request 83 opened from
+  refine/ww-round45, slice d545d51a at
+  tree 9af72e8c and closure 9eecab11 at
+  tree e6531d6e, against main 6983cd35,
+  its body as created at 17,747
+  characters and read back equal, its
+  five section headings standing once
+  each and its Review readiness block
+  standing complete in the body as
+  created. The Trunk note 7280876086
+  posted at 2026-11-30T14:07:38Z at 403
+  characters in its long form. The shell
+  7280880629 stands banked whole per
+  form under distinct filenames: its
+  in-progress form observed at the first
+  poll at 5,202 characters and banked
+  whole at that poll under
+  shell83_poll1.txt, a second poll
+  reading it unchanged, and its settled
+  form banked whole under
+  shell83_poll3.txt and
+  shell83_closure_head.txt at 11,116
+  characters edited
+  2026-11-30T14:11:24Z, Run ID
+  c4816bb4-59c7-494d-b0a9-26f81c672609,
+  Merge Risk Minimal up to the closure
+  head, its status line reading no
+  actionable comments. The lane's
+  trigger comment 7280912090, 20
+  characters posted
+  2026-11-30T14:08:59Z, drew
+  CodeRabbit's auto-generated reply
+  7281020873 at 573 characters edited
+  2026-11-30T14:13:07Z, stating the last
+  commit already reviewed. No review and
+  no review comments stand at the
+  closure head, so no comment stood for
+  disposition and nothing stood
+  repaired. The hosted checks at the
+  closure head stand at seven check runs
+  all completed with conclusion success:
+  gate twice, CodeQL, Analyze (actions),
+  Analyze (python), Analyze (rust), and
+  CodeRabbit. CodeRabbit also edited the
+  pull request's body on its own account
+  at the closure head, appending its
+  release notes block, the body as
+  created at 17,747 characters reading
+  18,372 with its append, an increment
+  of 625 characters with the lane's text
+  intact as a prefix, and the body
+  stands restored whole at the final
+  re-patch. The completion staging scan
+  stands named here in this item's own
+  text: scan45_run3.log, the planted
+  control at 1 and 1 with totals 0 and 0
+  over 22 text files under the base tree
+  and again 0 and 0 over 22 text files
+  under the completion staging
+  (stage_completion). The comment census
+  at the closure hand reads four issue
+  comments, the Trunk note, the shell,
+  the trigger comment, and the
+  auto-generated reply, with no review
+  and no review comment standing beside
+  them. Storefront item 3 stands
+  PASSING, verified at this round's own
+  hand in its three homes (the
+  repository description read through
+  the API, README line 3, and the
+  Cargo.toml description field), each
+  standing as the standing sentence
+  whole at 133 chars and byte-equal at
+  the lane's own compare, and it stands
+  not repaired. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-256: no write
+  fault wave, no runtime restart, and no
+  dead launch crossed the round's
+  chains.
