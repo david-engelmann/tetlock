@@ -20011,3 +20011,56 @@ reviews, before the repair code).
   before the store's own timestamp work.
   The postures in this item stand scoped
   to the surface's cell selection.
+
+
+- WW-268. Closure. This item's account
+  of step 0 stands scoped to the closure
+  head in this form; the final head's
+  step 0 account rides into Round 48's
+  read-back item in the remedy's form.
+  Storefront item 3 stands PASSING,
+  verified at this round's own hand in
+  its three homes (the repository
+  description read through the API,
+  README line 3, and the Cargo.toml
+  description field), each standing as
+  the standing sentence whole at 133
+  chars and byte-equal at the lane's own
+  compare, and it stands not repaired.
+  WW-62's standing instruction stands
+  carried by name: the storefront
+  sentence was not rewritten in this
+  round either. The round's
+  environmental events stand stated here
+  as in WW-266: the codespace start
+  refused twice on the fleet's
+  two-machine cap before the machine
+  started; chain A launch 1 aborted by
+  the lane in its probe window on the
+  corrected codespace reading; the
+  codespace base gate chain's first
+  launch dying at its nohup redirect
+  with its local driver terminated while
+  polling, the gate whole at its second
+  launch; this lane's session error, the
+  completion lane's recovery on the
+  banked record, its interleave with
+  this lane (its own chain A launch 2
+  invocation and its copy-back of the
+  base binary), and its clean stand-down
+  on discovering this lane live, the
+  differential's first run lost to the
+  collision and its standing run whole
+  at chain A launch 3; the gated chain's
+  stage table adapted to the approval
+  stage before any gated run
+  (gated47.py, an instrument adaptation
+  by the completion lane's hand, this
+  lane's sed standing to the same
+  table); the codespace gate driver
+  repaired before its second launch
+  (cs_run_gate47.sh creating the
+  codespace's logs directory before its
+  nohup redirect, an instrument repair);
+  and no write fault wave crossing the
+  round's chains.
