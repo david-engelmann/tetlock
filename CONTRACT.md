@@ -19396,24 +19396,98 @@ reviews, before the repair code).
   head in this form; the final head's
   step 0 account rides into Round 47's
   read-back item in the remedy's form.
-  Storefront item 3 stands PASSING,
-  verified at this round's own hand in
-  its three homes (the repository
-  description read through the API,
-  README line 3, and the Cargo.toml
-  description field), each standing as
-  the standing sentence whole at 133
-  chars and byte-equal at the lane's own
-  compare, and it stands not repaired.
-  WW-62's standing instruction stands
-  carried by name: the storefront
-  sentence was not rewritten in this
-  round either. The round's
-  environmental events stand stated here
-  as in WW-261: no write fault wave
-  crossed the round's chains, and one
-  runtime restart killed the head gate
-  chain's first launch after its chain
-  start line and before the gate script
-  started, the chain running whole at
-  its second launch.
+  Pull request 86 opened from
+  refine/ww-round46, slice 72de4c03 at
+  tree 7e1c8235 and closure 7fb9e852 at
+  tree f4c7a04e, against main 9e1914e2,
+  its body as created at 21,182
+  characters and read back equal, its
+  five section headings standing once
+  each and its Review readiness block
+  standing complete in the body as
+  created. The Trunk note 7283860938
+  posted at 2026-11-30T15:56:37Z at 403
+  characters in its long form. The shell
+  7283863550 stands banked whole per
+  form under distinct filenames: its
+  first form observed at the first poll
+  at 4,752 characters and banked whole
+  at that poll under shell86_poll1.txt,
+  a second poll reading it unchanged
+  under shell86_poll2.txt, the form
+  standing as CodeRabbit's rate-limit
+  notice outright, the included review
+  allowance exhausted with the next
+  included review available in 56
+  minutes, Run ID
+  1a7c3bed-f810-423e-abc3-77d95305b1f5,
+  and its closure form banked whole
+  under shell86_closure_head.txt at
+  4,752 characters edited
+  2026-11-30T16:00:23Z, Run ID
+  6176bbbb-fbb1-428c-b6f7-a03dc5ea41eb
+  with the next included review
+  available in 52 minutes, its
+  increments over the first form
+  standing at the countdown line and the
+  Run ID line only, the character count
+  unchanged, no substantive review
+  standing at this head on the exhausted
+  allowance. The lane's trigger comment
+  7283956561, 20 characters posted
+  2026-11-30T16:00:08Z, drew
+  CodeRabbit's auto-generated reply
+  7283960143 at 485 characters edited
+  2026-11-30T16:00:25Z and banked whole
+  at autoreply86.txt, stating the action
+  not completed on the review rate
+  limit. No review and no review
+  comments stand at the closure head, so
+  no comment stood for disposition and
+  nothing stood repaired. The hosted
+  checks at the closure head stand at
+  seven check runs: gate twice, CodeQL,
+  Analyze (actions), Analyze (python),
+  and Analyze (rust) completed with
+  conclusion success, and CodeRabbit
+  completed with conclusion neutral.
+  CodeRabbit made no edit to the pull
+  request's body on its own account at
+  the closure head, the body as created
+  at 21,182 characters standing
+  identical at the closure hand, its
+  rate limit leaving it nothing to
+  append, and the body stands restored
+  whole at the final re-patch in any
+  case. The completion staging scan
+  stands named here in this item's own
+  text: scan46_run3.log, the planted
+  control at 1 and 1 with totals 0 and 0
+  over 22 text files under the
+  completion staging (stage_completion).
+  The comment census at the closure hand
+  reads four issue comments, the Trunk
+  note, the shell, the trigger comment,
+  and the auto-generated reply, with no
+  review and no review comment standing
+  beside them. Storefront item 3 stands
+  PASSING, verified at this round's own
+  hand in its three homes (the
+  repository description read through
+  the API, README line 3, and the
+  Cargo.toml description field), each
+  standing as the standing sentence
+  whole at 133 chars and byte-equal at
+  the lane's own compare, and it stands
+  not repaired. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-261: no write
+  fault wave crossed the round's chains,
+  and one runtime restart killed the
+  head gate chain's first launch after
+  its chain start line and before the
+  gate script started, the chain running
+  whole at its second launch.
