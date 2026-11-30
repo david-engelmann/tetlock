@@ -117,6 +117,13 @@ tetlock tally --now 2026-01-09T00:00:00Z record.jsonl
 
 ## Usage
 
+The Usage commands start from a fresh record, so they run in a new directory where no record.jsonl exists yet.
+
+```sh
+mkdir usage-demo
+cd usage-demo
+```
+
 Two confessions go into a fresh record. The first command creates the record file, and each confession prints the id of the claim it wrote.
 
 ```sh
