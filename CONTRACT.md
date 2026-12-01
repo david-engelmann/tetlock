@@ -24121,34 +24121,42 @@ reviews, before the repair code).
   csbase53_launch2_driver.log,
   csbase53_launch2_status.txt,
   csbase53_launch2_nohup_local.log,
-  gate_base53_run1.log), and the
-  survival bank (survival53.json); the
-  head gate's banks stand named in this
-  item's full form at the completion. No
-  gate bank stands at zero bytes this
-  round. The start went through at the
-  loop's twenty-first attempt
-  (cs_start53.log: attempt 1 banked
-  2026-12-01T07:57:51Z, the started line
-  at attempt 21, 2026-12-01T09:06:55Z),
-  the twenty failed attempts standing
-  banked in the same log in three
-  shapes: eleven refusals on the fleet
-  cap (HTTP 400, too many codespaces
-  running), two tunnel-client failures
-  on a TLS handshake timeout, and seven
-  SSH failures on the server-preface
-  read; no other seat's codespace was
-  touched. The loop's prepare step
-  stands at cs_prepare53.log (the
-  machine at 4 cores and 15 GB, cargo
-  1.91.1 and rustc 1.91.1, the
-  codespace's stored state standing from
-  Round 52: the tetlock-base52 clone,
-  gate52-logs, and cs_gate52.sh; tetlock
-  carrying no rust-toolchain.toml for a
-  pin to drive). The preparation stands
-  at cs_clone53.log (cs_gate53.sh
+  gate_base53_run1.log), the head tree's
+  transfer banks (head53.tar.gz,
+  cs_head_manifest53.txt,
+  cs_head_manifest_local53.txt), the
+  head gate's banks
+  (cshead53_launch1_instant.txt,
+  cshead53_launch1_driver.log,
+  cshead53_launch1_status.txt,
+  cshead53_launch1_nohup_local.log,
+  gate_head53_run1.log), the stop bank
+  (cs_stop53.txt), and the survival bank
+  (survival53.json); no gate bank stands
+  at zero bytes this round. The start
+  went through at the loop's
+  twenty-first attempt (cs_start53.log:
+  attempt 1 banked 2026-12-01T07:57:51Z,
+  the started line at attempt 21,
+  2026-12-01T09:06:55Z), the twenty
+  failed attempts standing banked in the
+  same log in three shapes: eleven
+  refusals on the fleet cap (HTTP 400,
+  too many codespaces running), two
+  tunnel-client failures on a TLS
+  handshake timeout, and seven SSH
+  failures on the server-preface read;
+  no other seat's codespace was touched.
+  The loop's prepare step stands at
+  cs_prepare53.log (the machine at 4
+  cores and 15 GB, cargo 1.91.1 and
+  rustc 1.91.1, the codespace's stored
+  state standing from Round 52: the
+  tetlock-base52 clone, gate52-logs, and
+  cs_gate52.sh; tetlock carrying no
+  rust-toolchain.toml for a pin to
+  drive). The preparation stands at
+  cs_clone53.log (cs_gate53.sh
   transferred at 2,125 bytes, the base
   tree cloned fresh from GitHub at
   ~/tetlock-base53 with HEAD 96257c6a
@@ -24202,11 +24210,52 @@ reviews, before the repair code).
   copied back into this scratch over SSH
   and re-hashed at 11326b45 before chain
   A and the gated chain used it. The
-  head gate stands owed on the staged
-  closure in the same codespace at this
-  item's preliminary form; its account
-  stands in this item's full form at the
-  completion.
+  head gate ran whole on the staged
+  closure at ~/tetlock-head53 in the
+  same codespace, the tree transferred
+  from this scratch as a tarball over
+  the SSH session (head53.tar.gz at
+  257,914 bytes) and verified file for
+  file against the staging
+  (cs_head_manifest53.txt against
+  cs_head_manifest_local53.txt, 26 files
+  matching), at the codespace gate
+  chain's one launch: run 1
+  (gate_head53_run1.log, start
+  2026-12-01T10:19:37Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT 0
+  and BUILD_EXIT 0, the same 31 tests
+  passing (3 library tests and 28
+  integration tests), the binary
+  identical to the base binary at
+  2,016,192 bytes under sha256 11326b45,
+  the round carrying no code change,
+  ending 2026-12-01T10:19:44Z, the log
+  copied back into this scratch
+  byte-verified at 4,358 bytes with
+  sha256 a04d88b9 matching the remote
+  figure, the launch (instant
+  2026-12-01T10:19:28Z on
+  cshead53_launch1_instant.txt) standing
+  exit 0 at 2026-12-01T10:20:25Z on
+  cshead53_launch1_status.txt. The
+  codespace stands stopped at the head
+  gate's finish under the rotation rule
+  (gh codespace stop issued
+  2026-12-01T10:22:54Z on cs_stop53.txt,
+  the list reading ShuttingDown), its
+  storage keeping the toolchain and both
+  target caches for the next round. The
+  gated tree carried this item's
+  preliminary text; the final staging
+  differs from the gated tree in
+  CONTRACT.md alone, the code files
+  byte-identical, verified by the
+  manifest compare against the
+  completion staging in the completion's
+  own verification.
 
 - WW-297. EVIDENCEFORMS53, this round's
   fresh surface: the --evidence
@@ -24289,27 +24338,130 @@ reviews, before the repair code).
   already standing removed by pull
   request 91 before Round 48 staged, so
   the closure commit carries no README
-  change. This item stands in its
-  closure form here: its account of step
-  0 stands owed at this form, the pull
-  request not yet created at this
-  staging; the item's full account at
-  the completion carries the closure
-  head's step 0 account with its scoping
-  sentence standing in the item's final
-  text, and the final head's step 0
-  account rides into Round 54's
-  read-back item in the remedy's form.
-  The round's environmental events stand
-  stated here in their own clauses, and
-  stand stated in full in this item's
-  final text and in the body: the
-  codespace start went through at the
-  start loop's twenty-first attempt
-  after twenty failed attempts in three
-  shapes (eleven refusals on the fleet
-  cap, two tunnel-client failures on a
-  TLS handshake timeout, and seven SSH
+  change. This item's account of step 0
+  stands scoped to the closure head in
+  this form, its scoping sentence
+  standing here in the item's final
+  text; the final head's step 0 account
+  rides into Round 54's read-back item
+  in the remedy's form. At the closure
+  head (30c4571f), step 0 stands as
+  follows. The Trunk note (comment
+  7307964870, created
+  2026-12-01T10:17:39Z) stands in queue
+  form at 403 chars, banked whole at
+  trunk53_poll1.txt. CodeRabbit's shell
+  (comment 7307975117, created
+  2026-12-01T10:18:02Z) stands first in
+  its in-progress form at 5,190 chars at
+  the first poll (banked whole at
+  shell53_poll1.txt, last edited
+  2026-12-01T10:20:17Z) and settled at
+  8,467 chars at the second and third
+  polls, banked whole per poll under
+  distinct filenames (shell53_poll2.txt
+  at the second poll and
+  shell53_poll3.txt at the third, the
+  two banks byte-identical, last edited
+  2026-12-01T10:23:43Z), in walkthrough
+  form: its walkthrough carries the
+  round's changes as three Contract
+  records rows (the review, regression,
+  and gate records; the evidence
+  argument contract; and the Round 53
+  closure record), no Run ID line
+  standing in this shell's own form, its
+  Merge Risk standing at Low up to
+  30c45, and its pre-merge checks
+  standing at 4 passed (the Description
+  check, the Title check, the Linked
+  Issues check, and the Out of Scope
+  Changes check; the Title check
+  passing, reading the title as naming
+  the round and the work-item range).
+  One review stands at this head
+  (6129335323, COMMENTED, 3,720 chars,
+  submitted 2026-12-01T10:23:39Z on the
+  closure head, its Run ID standing at
+  ab71818c-0efc-46eb-b885-2477dc4f32c8,
+  banked whole at
+  pr104_review_6129335323_at53.txt) and
+  one review comment (4752594877, on
+  CONTRACT.md at line 24106, 1,832
+  chars, banked whole at
+  pr104_reviewcomment_4752594877_at53.txt):
+  the comment's one finding, graded
+  Minor by its author, reads WW-296's
+  preliminary opening as stating the
+  full gates ran while the item's
+  closing lines hold the head gate owed
+  at that form; the finding stands valid
+  against the preliminary form, verified
+  at this hand against the staged text,
+  and stands repaired by this
+  completion, WW-296's full account
+  standing in the preliminary text's
+  place with both gates run and its bank
+  list completed, no sentence beyond
+  that substitution changed for it, and
+  the final head's review state standing
+  in Round 54's read-back. Seven check
+  runs stand at the closure head, all
+  reading success (CodeRabbit, CodeQL,
+  gate twice, and Analyze for actions,
+  python, and rust). CodeRabbit appended
+  its release-notes block to the body
+  (the live body at 24,070 chars against
+  23,589 as created, the append at 481
+  chars banked at append53.txt and the
+  live body banked whole at
+  pr104_body_live_at_closure.txt), and
+  the append stands absent from the
+  restored-whole body at the final
+  re-patch, stated there and not
+  carried. The completion staging scan
+  (python3 scan53.py) stands at totals 0
+  and 0 over 26 text files under the
+  completion staging (stage_completion),
+  banked at scan53_completion.log, the
+  planted control reading 1 and 1 before
+  the tree was trusted, named here in
+  this item's own text; the completion
+  stands in the commit after the
+  closure, carrying this item's full
+  account and WW-296's full account,
+  CONTRACT.md alone in its tree.
+  Storefront item 3 stands verified at
+  this round's own hand in its three
+  homes, and the three homes no longer
+  agree: the repository description (133
+  chars) and the Cargo.toml description
+  field (133 chars) stand byte-equal at
+  the standing sentence (Before anything
+  irreversible runs, the agent states in
+  writing what it believes is about to
+  happen. Then reality grades the
+  sentence.), and README line 3 stands
+  at the docs baseline's sentence (178
+  chars), the divergence standing since
+  pull request 85 landed and standing
+  recorded in pull request 93's
+  completion record for the storefront
+  owner's disposition, not repaired here
+  and not claimed passing; the bench
+  carries it by name as DIVERGED.
+  WW-62's standing instruction stands
+  carried by name: the storefront
+  sentence was not rewritten in this
+  round either. The round's
+  environmental events stand stated here
+  as in WW-296: the codespace start went
+  through at the start loop's
+  twenty-first attempt after twenty
+  failed attempts in three shapes
+  (eleven refusals on the fleet cap, two
+  tunnel-client failures on a TLS
+  handshake timeout, and seven SSH
   failures on the server-preface read,
   all banked in cs_start53.log, no other
   seat's codespace touched); the base
@@ -24317,35 +24469,59 @@ reviews, before the repair code).
   gate script, its tree argument
   standing expanded on this box to a
   local path the codespace does not
-  carry and the gate script refusing it
-  at its cd line, and that launch's poll
-  runner died by SIGTERM before any
-  status bank stood; the copied-script
-  label corrections at this lane's hand
-  before any launch, caught by the
-  residual sweep over setup53.py's
-  copies (cs_run_gate53.sh's three
-  header comment lines carrying the
-  templated cs<which>52_launch and
+  carry (the launch line in
+  csbase53_launch1_driver.log naming the
+  tree /home/hatch/tetlock-base53) and
+  the gate script refusing it at its cd
+  line, the remote nohup output banked
+  at csbase53_launch1_nohup_remote.log
+  at 97 bytes, and that launch's poll
+  runner dying by SIGTERM before any
+  status bank stood, its polls standing
+  in csbase53_launch1_driver.log; the
+  copied-script label corrections at
+  this lane's hand before any launch,
+  caught by the residual sweep over
+  setup53.py's copies
+  (cs_run_gate53.sh's three header
+  comment lines carrying the templated
+  cs<which>52_launch and
   gate_<which>52_<RUN> forms, its
   operative lines standing at 53;
   outputforms53.py's docstring citing
   its probe banks under this round's
   names, which stand nowhere, corrected
   to Round 52's scratch where those
-  banks stand verified); and
+  banks stand verified);
   stage_completion53.py's copied
   docstring carrying the prior rounds'
   completion-constants account at setup
   time, its code standing in the generic
-  block-replacement form. The round's
+  block-replacement form, the docstring
+  rewritten against this round's
+  completion before the script's first
+  run at this completion; and the step 0
+  poll's two invocation slips at this
+  lane's hand (the first attempt
+  standing on a path the shell chain did
+  not carry, its 93-byte error log
+  standing at the home directory outside
+  the scratch and removed after reading,
+  no poll taken; the second attempt
+  dying on an IndexError over the poll
+  script's missing head argument, no
+  poll taken, the poll then run in its
+  documented form). The round's
   negatives stand stated here in this
   item's own text in full: no EDQUOT
-  refusal stands at any stage so far; no
-  lane death stands; no poll has
-  delivered a false completion; no
-  restart has interrupted a stage's own
-  run. Storefront item 3 and WW-62 stand
-  carried in WW-294 by name, and stand
-  verified again in this item's final
-  text.
+  refusal stands at any stage; no lane
+  death stands; no restart interrupted a
+  stage's own run (the one SIGTERM
+  killed a gate poll runner, no stage);
+  no poll delivered a false completion
+  (the shell's first-poll form stood in
+  progress and stands stated as such,
+  never as settled); no README change
+  stands in the round; and no codespace
+  but tetlock-build was started,
+  stopped, or touched.
