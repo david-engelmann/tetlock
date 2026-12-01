@@ -23262,3 +23262,398 @@ reviews, before the repair code).
   run, and the completion restaged
   whole, standing in the commit after
   the duplicate.
+
+
+- WW-289. Round 52's read-back of pull
+  request 100, discharging Round 51's
+  corrections and carrying its open
+  names. Pull request 100 stands read
+  back whole at this round's opening
+  (fetch100.py, banked at
+  pr100_body_at52.txt): its body at
+  40,495 chars carrying the owner
+  completion record, four commits
+  (324e88cb, tree 2c4e8846; ae3e47ae,
+  tree 3c4b25dd; de3f6ca0, the empty
+  duplicate at the same tree; 868fca2e,
+  tree 073ab1e3), eight check runs all
+  reading success but CodeRabbit at
+  neutral, one review (6125082959,
+  COMMENTED, 3,816 chars, banked whole
+  at pr100_review_6125082959_at52.txt),
+  and four issue comments banked whole
+  per form at this hand (the Trunk note
+  7300687640 at 114 chars,
+  pr100_comment_7300687640_at52.txt;
+  CodeRabbit's shell 7300690841 at 8,553
+  chars,
+  pr100_comment_7300690841_at52.txt; the
+  merge comment 7301123351 at 12 chars,
+  pr100_comment_7301123351_at52.txt; the
+  landing comment 7301589868 at 3,541
+  chars,
+  pr100_comment_7301589868_at52.txt).
+  (a) The storefront standing sentence
+  stands quoted here in its banked form,
+  banked at this hand from the live
+  surfaces (repo100_at52.json,
+  cargo_main_at52.toml) and standing
+  byte-equal in Round 51's banks
+  (repo98_at51.json,
+  cargo_main_at51.toml): Before anything
+  irreversible runs, the agent states in
+  writing what it believes is about to
+  happen. Then reality grades the
+  sentence. The sentence measures 133
+  chars and stands byte-equal in the
+  repository description and the
+  Cargo.toml description field; WW-288's
+  text quoted in its place a 112-char
+  paraphrase (Records confessions,
+  grades them against what happened, and
+  corrects the record when reality
+  disagrees, locally.) standing in
+  neither home; the counts (133, 133,
+  178) and the DIVERGED disposition
+  stand unaffected. (b) The bank gap for
+  review comment 4749235670's
+  closure-head form stands stated:
+  WW-288 cited the form at 2,094 chars
+  as banked whole at
+  reviewcomment51_4749235670.txt, and no
+  file stands at that name in Round 51's
+  scratch; the final form alone stands
+  banked at
+  reviewcomment51_4749235670_final.txt,
+  2,125 chars with the Addressed marker
+  standing in it, and this hand's live
+  read of the comment stands at the same
+  2,125 chars
+  (pr100_reviewcomment_4749235670_at52.txt).
+  (c) Round 51's pre-run catch stands
+  stated with its bank, or the record
+  made that no event stands behind it:
+  no event stands behind the gate
+  report's note as written. The word
+  catch stands in Round 51's scratch
+  only in the copied-script label
+  corrections' account (progress.md, the
+  items draft, the staged CONTRACTs, the
+  body banks, and the landed CONTRACT),
+  every instance naming the label catch,
+  which stands banked and stated in
+  WW-288 and the body; no pre-run text
+  stands anywhere in the scratch and no
+  bank shows an event answering to the
+  note beyond that label catch. (d) Pull
+  request 100's final head (868fca2e)
+  step 0 account stands in the remedy's
+  form: the final shell stands at 11,251
+  chars settled at both polls
+  (shell51_final_poll1.txt and
+  shell51_final_poll2.txt in Round 51's
+  scratch, byte-identical); the
+  post-landing live forms stand
+  drift-aware against the lane's banks,
+  CodeRabbit's shell (7300690841) at
+  8,553 chars in its post-landing
+  re-rendered form (created
+  2026-12-01T04:23:45Z, last edited
+  2026-12-01T04:47:35Z) against the
+  lane's 11,251, and the Trunk note
+  (7300687640) at its 114-char merged
+  form (created 2026-12-01T04:23:34Z,
+  last edited 2026-12-01T04:55:46Z)
+  against the 403-char queue form at the
+  lane's (trunk51_poll1.txt); the
+  Addressed marker stands on review
+  comment 4749235670; CodeRabbit's
+  515-char append stands banked at
+  append51.txt and absent from the
+  restored-whole body. Storefront item 3
+  stands carried by name as DIVERGED in
+  the banked form above, not repaired;
+  WW-62's standing instruction stands
+  carried by name: the storefront
+  sentence was not rewritten in this
+  round either.
+
+- WW-290. Regression re-run. The
+  differential's standing run (chain A
+  launch 1, launched
+  2026-12-01T05:55:38Z on
+  chain52a_launch1_instant.txt, the
+  build slot held from the launch,
+  window open after 2 probes at
+  05:56:20Z, the differential launched
+  on differential52.log) ran the whole
+  suite against the base tree's
+  codespace-built binary, copied back
+  into this scratch and re-hashed at the
+  gate log's figure (sha256 11326b45)
+  before the run: cases 98, steps 591,
+  failures 0, its exit line reading
+  DIFFERENTIAL_EXIT 0 at
+  2026-12-01T06:01:10Z, the launch
+  standing exit 0 at 06:01:10Z on
+  chain52a_launch1_status.txt. The gated
+  chain ran at one launch (instant
+  2026-12-01T06:05:40Z on
+  gated52_launch1_instant.txt,
+  gated52.py battery battery2 sentence
+  class whitespace fresh, the launch
+  standing exit 0 at 06:11:18Z on
+  gated52_launch1_status.txt):
+  battery52.log reads 24 of 24 cells
+  passing with grading-08b PASS by name
+  and BATTERY52_EXIT 0, battery2_52.log
+  reads 22 of 22 cells passing with
+  BATTERY2_EXIT 0, sentence52.log reads
+  SENTENCE52 38/38 cells passed with
+  SENTENCE52_EXIT 0 (the standing
+  SENTENCEFORMS48 driver re-run whole
+  under the advanced name), class52.log
+  reads DASHCLASS52 18/18 cells passed
+  with CLASS52_EXIT 0 (the standing
+  DASHCLASS49 driver re-run whole under
+  the advanced name), whitespace52.log
+  reads WHITESPACE52 28/28 cells passed
+  with WHITESPACE52_EXIT 0, and
+  outputforms52.log reads OUTPUTFORMS52
+  DONE 33 of 33 with OUTPUTFORMS52_EXIT
+  0. Chain B ran at one launch (instant
+  2026-12-01T05:38:13Z on
+  chainb52_launch1_instant.txt, window
+  open after 2 probes at
+  2026-12-01T05:38:18Z, the launch
+  standing exit 0 at 06:02:26Z on
+  chainb52_launch1_status.txt):
+  pins52.log's run (start 05:38:18Z,
+  PINS52_EXIT 0) reads the flighttape
+  capture over 50 blobs at snapshot
+  afd4d7d1 and the onrecord capture over
+  20 blobs at snapshot 1ea53c3d, the
+  one-byte mutation of
+  .github/workflows/ci.yml convicted on
+  both families, and the two restore
+  cells passing on both;
+  verify_pins52.log (start 05:51:14Z)
+  printing SECOND CAPTURE MATCHES BANK
+  with VERIFY_PINS52_EXIT 0; and
+  oracle52.log (start 05:59:05Z) reading
+  ORACLE52_EXIT 0. The pins' second
+  capture stands matched before the
+  gated chain and the head gate. The
+  battery stands at 175 cells: 163 cells
+  in the gated logs (24 battery cells,
+  22 battery2 cells, 38 sentence cells,
+  18 class cells, 28 whitespace cells,
+  and 33 fresh surface cells), 10 pins
+  cells in pins52.log (five per family
+  over two families: the flighttape
+  capture over 50 blobs at snapshot
+  afd4d7d1, the onrecord capture over 20
+  blobs at snapshot 1ea53c3d, the
+  one-byte mutation of
+  .github/workflows/ci.yml convicted on
+  both families, and the two restore
+  cells passing on both), and the 2 pin
+  tests in the cargo suite
+  (the_digest_is_pinned_to_the_family_golden
+  and
+  the_onrecord_minted_fixture_loads_sound,
+  standing in the gate run's log). The
+  oracle pin stands at snapshot e0244e88
+  (tetlock at the base tree 1d765b77
+  over 30 blobs). The dash-led class
+  stands in WHITESPACE50's measured
+  form: membership in the class turns on
+  the U+0020 space alone, wherever it
+  stands in the value; no other
+  whitespace character (tab, newline,
+  vertical tab, form feed, carriage
+  return, non-breaking space, em-space)
+  makes a member of the class, and Round
+  49's five whitespace members are
+  members by their later U+0020 spaces.
+  The cross-record boundary stands in
+  CROSSRECORD51's measured form: the
+  supersedes boundary is
+  confession-scoped and value-based, the
+  value resolved against the record
+  being graded alone, a genuinely
+  foreign id never landing, and the
+  landing turning on the named outcome
+  id, not whole-file content.
+
+- WW-291. Gate. This round's full gates
+  run in the tetlock-build codespace
+  (tetlock-build-w4j4779gxwg29x57), the
+  bench's sixth codespace round, under
+  David's order adopted 2026-11-30; the
+  codespace's start account stands
+  banked at cs_start52.log and the start
+  loop's bank
+  (cs_start_loop52_nohup.log, 9 bytes,
+  reading CS READY): the start went
+  through at the loop's first attempt
+  (the attempt banked
+  2026-12-01T05:38:18Z, the started line
+  at 05:38:45Z), no cap refusal standing
+  this round; the loop's prepare step
+  stands at cs_prepare52.log (the
+  machine at 4 cores and 15 GB, cargo
+  1.91.1 and rustc 1.91.1, the
+  codespace's stored state standing from
+  Round 51: the tetlock-base51 clone,
+  gate51-logs, and cs_gate51.sh; tetlock
+  carrying no rust-toolchain.toml for a
+  pin to drive). The preparation stands
+  at cs_clone52.log (cs_gate52.sh
+  transferred at 2,125 bytes, the base
+  tree cloned fresh from GitHub at
+  ~/tetlock-base52 with HEAD b143aa08
+  and its CONTRACT.md at sha256 0b0ce292
+  matching the verified base extraction,
+  and cargo fetch standing exit 0). The
+  base gate ran whole on the codespace's
+  own clone at the codespace gate
+  chain's one launch: run 1
+  (gate_base52_run1.log, start
+  2026-12-01T05:40:59Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT 0
+  and BUILD_EXIT 0, the same 31 tests
+  passing (3 library tests and 28
+  integration tests), the binary at
+  2,016,192 bytes under sha256 11326b45,
+  ending 05:41:27Z, the launch (instant
+  2026-12-01T05:40:45Z on
+  csbase52_launch1_instant.txt) standing
+  exit 0 at 05:42:19Z on
+  csbase52_launch1_status.txt, the log
+  copied back into this scratch
+  byte-verified at 4,343 bytes with
+  sha256 ca92ec0a matching the remote
+  figure. The base binary stands
+  identical to Round 51's codespace
+  figure (this round's base tree differs
+  from Round 51's head tree in
+  CONTRACT.md alone, the code
+  byte-identical), and the binary was
+  copied back into this scratch over SSH
+  and re-hashed at 11326b45 before chain
+  A and the gated chain used it. The
+  head gate stands to run whole on the
+  staged closure at ~/tetlock-head52 in
+  the same codespace under the rotation
+  rule, the codespace standing stopped
+  at its finish; this item's full
+  account, naming every gate bank on
+  disk, stands substituted at the
+  completion in the standing shape. The
+  gated tree carries this item's
+  preliminary text; the final staging
+  differs from the gated tree in
+  CONTRACT.md alone, the code files
+  byte-identical.
+
+- WW-292. OUTPUTFORMS52, this round's
+  fresh surface: the --output argument's
+  own forms at the three view commands,
+  a surface Rounds 1 to 51 did not
+  measure (the standing batteries drive
+  the argument in one spelling, short
+  and separate after the record, plus
+  battery2's symlink-chain guard
+  constructions; its own spellings and
+  value shapes stood uncelled). The
+  surface stands proposed in the lane
+  record (progress.md) before any probe
+  ran. Its probe (probe_output52.py,
+  banked at probe_output52_rust.out and
+  probe_output52_py.out, the two arms
+  identical shape for shape over 33
+  probes) established every reading
+  before the driver was written; the
+  probe's first run stood on a wrong
+  invocation form (a --record flag the
+  CLI does not carry, a fabricated
+  record schema, and a Python path that
+  does not stand) and read nothing on
+  either arm, both bad-form outputs
+  banked at
+  probe_output52_rust_badform.out and
+  probe_output52_py_badform.out, and the
+  probe rewritten in the standing
+  batteries' own form (the subcommand
+  first, the record as the trailing
+  positional, the oracle as the module
+  tetlock.cli). The driver
+  (outputforms52.py) cells the surface
+  at 33 cells on both arms, every cell
+  asserting the exit, the stdout, the
+  stderr, and the exact resulting file
+  state: ten spelling cells, ten target
+  cells, ten guard cells, and three
+  order cells. The measured boundary
+  stands as follows. Every accepted
+  spelling lands the view document in
+  the file byte for byte against the
+  no-argument stdout document with
+  stdout empty: the short separate form,
+  the short glued form (-oout.json), the
+  long separate form, the long glued
+  form (--output=out.json), the
+  abbreviated long form (--out), and the
+  argument standing before the record. A
+  repeated argument lands at its last
+  value alone, the earlier value's file
+  never created. The short form with no
+  value, and the short form followed by
+  an option-shaped token, refuse at exit
+  2 with the expected-one-argument
+  error; confess refuses the argument at
+  exit 2 as unrecognized. An existing
+  file is replaced whole. The value "-"
+  names a file called "-" holding the
+  document; no stdout convention stands.
+  The ./ spelling and the sub/../
+  spelling land at the plain name. An
+  existing directory, a missing parent,
+  two missing parents, a sub/../
+  spelling whose detour component is
+  missing, and the empty value at either
+  form refuse at exit 1 with "error,
+  cannot write the view, " and the raw
+  spelling. The record named by its own
+  spelling, by the ./ spelling, by a
+  sub/../ detour, by absolute path, or
+  by a symlink refuses at exit 1 with
+  "error, a view never overwrites the
+  record" and stands untouched, at
+  ledger and, for the plain spelling, at
+  wall and at tally; a fresh target at
+  wall and at tally lands each view's
+  own document. The record named by a
+  hard link lands at exit 0: the guard
+  compares resolved paths, the link's
+  path resolves to itself, and the
+  atomic write replaces the link's
+  directory entry, severing the link, so
+  the record's own name keeps the
+  record's bytes while the link's name
+  holds the view document. The guard
+  speaks before the record is read: a
+  record holding a defect (a line that
+  is not JSON) with the output naming
+  the record hears the guard refusal,
+  while the same record without the
+  argument lists "error, the record has
+  defects: line 2: not JSON", and a
+  missing record with the output naming
+  its own path hears the guard refusal
+  with no file created. No divergence
+  stands on the surface: the two arms
+  agree on all 33 cells.
