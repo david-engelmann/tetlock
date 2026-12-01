@@ -26859,11 +26859,11 @@ reviews, before the repair code).
   environment-blocked at this item's
   drafting, and the block stands stated
   here in full. The codespace start
-  stands refused at 26 attempts
-  (cs_start57.log at 8,051 bytes,
-  attempts 1 to 26 standing between
-  2026-12-01T18:26:30Z and
-  2026-12-01T19:48:20Z), every attempt
+  stands refused at 29 attempts in the
+  lane's start loop (cs_start57.log at
+  8,981 bytes, attempts 1 to 29 standing
+  between 2026-12-01T18:26:30Z and
+  2026-12-01T19:57:36Z), every attempt
   refused with the same words: error
   starting codespace: HTTP 402: Usage of
   this codespace is currently
@@ -26875,11 +26875,22 @@ reviews, before the repair code).
   (HTTP 400, too many codespaces already
   running), and no start has succeeded
   at any attempt. The start loop
-  (cs_start_loop57.sh, banked at 1,538
-  bytes) keeps retrying under its bound
-  of 60 attempts, and the gate's
-  remaining instruments stand written
-  and unrun: the clone and fetch script
+  (cs_start_loop57.sh at 1,538 bytes,
+  its driver logs
+  cs_start_loop57_driver.log and
+  cs_start_loop57_driver2.log at zero
+  bytes each) stood still running at the
+  completion lane's seating and stands
+  terminated at the completion lane's
+  hand at 2026-12-01T20:00:25Z, so no
+  unattended start can land; the
+  completion lane's one probe of its own
+  (2026-12-01T20:12:17Z, banked at
+  cs_start_probe_completion57.log at 357
+  bytes) stands refused with the same
+  words. The gate's remaining
+  instruments stand written and unrun:
+  the clone and fetch script
   (cs_clone57.sh at 1,129 bytes), the
   in-codespace gate script (cs_gate57.sh
   at 2,125 bytes), the gate runner
@@ -26888,43 +26899,48 @@ reviews, before the repair code).
   (cs_head_prep57.sh at 1,372 bytes),
   and the local gate script the runner
   carries (gate57.sh at 2,000 bytes). No
-  gate log, no transfer tarball, no
-  codespace manifest bank, and no
-  survival bank stands on disk at this
-  drafting, the gate never having run;
-  the naming in this item scopes itself
-  to the banks it names and claims no
-  more. The regression chains of WW-315
-  ran against the base binary of Rounds
-  55 and 56 (sha256
+  gate log, no transfer tarball, and no
+  codespace manifest bank stands on
+  disk, the gate never having run; the
+  naming in this item scopes itself to
+  the banks it names and claims no more.
+  The regression chains of WW-315 ran
+  against the base binary of Rounds 55
+  and 56 (sha256
   11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
   2,016,192 bytes, copied from Round
   56's scratch into this round's
-  target-base57), the source at main
+  target-base57 and re-hashed at the
+  completion lane's hand at the same
+  figure), the code files at main
   2c5c52fe standing byte-identical to
-  the source that binary was built from,
-  Rounds 56 and 57 touching CONTRACT.md
-  alone; a local build of this round's
-  own base extraction
-  (build_base_local57.sh, its log at 586
-  bytes) waited some 55 minutes behind
-  another lane's long hold on the build
-  slot, started at 2026-12-01T19:44:17Z
-  when the slot freed, and died
-  mid-compile in a service restart,
-  never producing a binary; the build
-  slot's holder stands unnamed here and
-  recorded in the gate report. The gate
-  item's full account, with the base and
-  head gates' banks named with their
-  sizes, stands owed to the completion
-  record if the codespace starts before
-  the round closes; if it never starts,
-  this item's account is the round's
-  gate account, and the codespace stop
-  the rotation rule charges stands moot,
-  no codespace of this round's ever
-  having run.
+  the code files that binary was built
+  from, every tree in the chain from
+  Round 56's base to this round's head
+  differing only in CONTRACT.md; a local
+  build of this round's own base
+  extraction (build_base_local57.sh at
+  736 bytes, its log at
+  build_base_local57.log at 586 bytes)
+  waited some 55 minutes behind another
+  lane's long hold on the build slot,
+  started at 2026-12-01T19:44:17Z when
+  the slot freed, and died mid-compile
+  in a service restart, never producing
+  a binary, the binary standing in
+  target-base57 being the copyback at
+  its verified hash. The gate stands
+  owed to the owner's direction: it runs
+  when the billing disallowance clears
+  or the owner directs a local-gate
+  fallback, and the codespace stop the
+  rotation rule charges stands moot, no
+  codespace of this round's ever having
+  run. The survival banks on disk
+  (survival57.json and its stage copies)
+  record the pushes' tree diffs against
+  main and stand in the pushes' account,
+  not the gate's.
 
 - WW-317. WW-317. DUEBOUNDARY57, a fresh
   surface: the temporal classification
@@ -27065,38 +27081,175 @@ reviews, before the repair code).
   lane's long run; and the gated chain
   at one launch with all eleven stages
   green. WW-316 stands the base gate
-  environment-blocked, the tetlock-build
-  codespace start refused at every
-  attempt under an HTTP 402 billing
-  disallowance and the gate never having
-  run, the chains standing against the
-  Round 56 codespace-built base binary
-  at sha256 11326b45 on byte-identical
-  source, and a local build of this
-  round's own base extraction dying
-  mid-compile in a service restart after
-  its wait for the build slot. WW-317
-  cells DUEBOUNDARY57, the dated view
+  environment-blocked and never run, the
+  tetlock-build codespace start refused
+  at every attempt under an HTTP 402
+  billing disallowance, the chains
+  standing against the Round 56
+  codespace-built base binary at sha256
+  11326b45 on byte-identical code files,
+  and a local build of this round's own
+  base extraction dying mid-compile in a
+  service restart after its wait for the
+  build slot. WW-317 cells
+  DUEBOUNDARY57, the dated view
   commands' temporal classification law
   at its exact boundaries, at 16 cells
   on both arms, and cells the Round 56
   red team's uncelled shapes in the
   standing vieworder and orderforms
-  surfaces. Step 0 at the final head
-  stands owed in this closure form, the
-  polls standing after this item ships,
-  its accounts and the round's step 0
-  accounts at the earlier heads standing
-  in the completion record under the
-  standing convention. Item 3 stands
-  DIVERGED, not repaired. WW-62 stands
-  carried. The CONTRACT records 57 of
-  100 with this round. No README change
-  stands in this round. The lane does
-  not merge. The accounts in this item
-  are scoped to this item's own text:
-  the step 0 accounts, the gate's banks
-  beyond the instruments WW-316 names,
-  and the completion's figures stand in
-  the completion record and the gate
-  report, not here.
+  surfaces. The round's events stand as
+  follows, each in its own clause. The
+  codespace start stood refused under
+  the billing disallowance from the
+  lane's first attempt, as WW-316
+  records. Chain B's launch 2 died at
+  its verify stage on a
+  credential-helper timeout, as WW-315
+  records. Chain A ran without its flock
+  launcher while the build slot stood
+  held, as WW-315 records. The
+  regression account stands corrected
+  from the lane's first form, which read
+  the shared stage logs mid-flight and
+  attributed chain B's launches
+  backwards, the settled banks giving
+  the sequence WW-315 states. The setup
+  pass's residual sweep corrected two
+  copied instruments before any launch
+  (cs_run_gate57.sh's four templated
+  header comment lines carrying the
+  prior round's bank-name forms inside
+  its <which>56 bank names, corrected to
+  the 57 forms; vieworder57.py's copied
+  docstring probe citation naming a
+  probe and banks in this scratch where
+  none stand, corrected to the probe's
+  own banks in Round 56's scratch and
+  extended for the celled extension),
+  each verified standing corrected after
+  the edit, and verified two more as
+  copied (orderforms57.py's and
+  repeatforms57.py's copied docstring
+  probe citations, their banks standing
+  in Rounds 55's and 54's scratches).
+  One expected-document reading stands
+  corrected from the arm's actual
+  document during dueboundary57.py's
+  writing, the ledger document omitting
+  its malformed key when no malformed
+  entry stands, as WW-317 records. The
+  local base build died mid-compile in a
+  service restart, as WW-316 records.
+  The original build lane's delivery
+  ended without a final report with the
+  slice pushed and the closure staged,
+  and the completion lane carries the
+  round from the banked record at the
+  owner's seating. The completion lane
+  terminated the codespace start loop at
+  2026-12-01T20:00:25Z, its last banked
+  attempt 29 standing at
+  2026-12-01T19:57:36Z, and its one
+  probe of its own stands refused with
+  the same words, as WW-316 records. The
+  completion lane opened this pull
+  request at the slice head (a6ae2938)
+  and pushed the closure (92c78c40) and
+  this completion over it. This script's
+  copied docstring for the completion
+  staging (stage_completion57.py)
+  carried a prior round's
+  completion-repair account at the
+  completion lane's seating, naming PR
+  110's review and review comment as if
+  they stood against this round, and
+  stands rewritten against this round's
+  completion before the script's first
+  run. CodeRabbit posted no review at
+  the slice head or at the closure head,
+  so no finding stands to disposition
+  this round and none stands dismissed.
+  Step 0 at the slice head (a6ae2938)
+  stands as follows: the Trunk note
+  (7323949743, created
+  2026-12-01T20:03:08Z) stands unedited
+  at 403 chars at both polls;
+  CodeRabbit's shell (7323955966,
+  created 2026-12-01T20:03:19Z) stands
+  at 5,190 chars in progress at the
+  first poll (banked whole at
+  shell57_slice_poll1.txt) and settled
+  at 12,686 chars at the second poll
+  (banked whole at
+  shell57_slice_poll2.txt, last edited
+  2026-12-01T20:05:58Z), in walkthrough
+  form at Merge Risk Minimal, its Run ID
+  2c8577ae-f231-4fa4-b7e5-31bf9b7f56f9
+  standing in its own run configuration,
+  no rate-limit block standing in it at
+  this head; no review and no review
+  comments stand at this head; the body
+  stands read at both polls under the
+  append discipline (banked at
+  prbody57_slice_poll1.txt at 26,857
+  chars, equal to the composed body with
+  no append standing, and at
+  prbody57_slice_poll2.txt at 27,383
+  chars), CodeRabbit's summary append
+  standing at the body's end at 526
+  chars in the second read (banked whole
+  at summary_append57.txt), landed
+  between the two polls with the shell's
+  settled form; seven check runs stand
+  completed at this head, every one
+  success. Step 0 at the closure head
+  (92c78c40) stands as follows: the
+  Trunk note stands unedited at 403
+  chars at both polls; the shell stands
+  settled at 15,388 chars at both polls
+  (banked whole at
+  shell57_closure_poll1.txt and
+  shell57_closure_poll2.txt, the two
+  banks byte-identical, last edited
+  2026-12-01T20:08:31Z), in walkthrough
+  form at Merge Risk Minimal, carrying a
+  rate-limit notice block at 2,688 chars
+  banked verbatim at
+  ratelimit57_block.txt under Run ID
+  929fb470-9e03-4e27-983b-b4e75a9eee7f
+  in the notice's run configuration; no
+  new review and no review comments
+  stand at this head; the body stands
+  read at both polls (banked at
+  prbody57_closure_poll1.txt and
+  prbody57_closure_poll2.txt,
+  byte-identical at 27,383 chars and
+  byte-identical to the slice head's
+  second read), the same 526-char append
+  standing in it and no other append
+  standing, the append standing absent
+  from the restored final body; seven
+  check runs stand completed at this
+  head, every one success but CodeRabbit
+  neutral. The round's negatives stand
+  in full: the gate never ran and no
+  codespace started this round; no merge
+  comment stands posted, the round
+  standing gate-held at the completion
+  lane's hand for the owner's direction;
+  no finding stands open against the
+  port at any measured cell; no README
+  change and no source change stands in
+  this round. Item 3 stands DIVERGED,
+  not repaired. WW-62 stands carried.
+  The CONTRACT records 57 of 100 with
+  this round. The lane does not merge.
+  The accounts in this item are scoped
+  to this item's own text: step 0 at the
+  slice and closure heads stands in this
+  item and in the body; step 0 at the
+  final head stands in the body and the
+  gate report, not here; the gate's
+  banks stand named in WW-316 and
+  claimed no wider.
