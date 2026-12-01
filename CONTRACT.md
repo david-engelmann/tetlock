@@ -21334,10 +21334,12 @@ reviews, before the repair code).
   sentence rule that runs at confess
   runs at grade on the outcome's text,
   stands answered no: a --happened value
-  lands and stands stored verbatim as
-  the outcome's text for every non-empty
-  spelling celled, the sentence rule's
-  four classes all landing. The surface
+  the parser accepts lands and stands
+  stored verbatim as the outcome's text
+  for every non-empty spelling celled
+  outside the option-shaped forms celled
+  below, the sentence rule's four
+  classes all landing. The surface
   stands at 27 of 27 cells at its first
   gated run (surface49.log,
   SURFACE49_EXIT 0): one control cell,
@@ -21484,13 +21486,119 @@ reviews, before the repair code).
   standing here in the item's final
   text; the final head's step 0 account
   rides into Round 50's read-back item
-  in the remedy's form. The closure form
-  of this item stands in the closure
-  commit; its full account, carrying
-  step 0 at the closure head in the
-  standing form, storefront item 3
-  carried by name as DIVERGED, WW-62
-  carried by name, and the round's
-  environmental events, stands in the
-  completion commit that replaces this
-  block whole.
+  in the remedy's form. Step 0 at this
+  round's closure head (21b1ee72) stands
+  as follows: the shell 7296012087
+  stands banked whole per form under
+  distinct filenames in this scratch,
+  its first form observed at the first
+  poll at 5,188 characters under
+  shell96_poll1.txt standing as
+  CodeRabbit's review in progress
+  outright on Run ID
+  4addba8c-5dde-49be-9aaf-9604249f9781,
+  and its finished form at 8,357
+  characters edited 2026-12-01T00:12:33Z
+  under shell96_poll2.txt, banked as the
+  closure form under
+  shell96_closure_head.txt; one review
+  stands at the closure head, 6122860965
+  by coderabbitai[bot] in state
+  COMMENTED at 3,716 characters, a
+  substantive review carrying one
+  actionable comment, and one review
+  comment standing beside it, 4747380177
+  on CONTRACT.md at 1,802 characters
+  (Minor, Functional Correctness:
+  qualify the nonempty-value claim in
+  WW-277, a nonempty dash-led value
+  without a space standing refused by
+  both parsers as the item itself
+  records below), its finding repaired
+  in the completion commit, confined to
+  that item's one sentence, the claim
+  standing qualified in WW-277's final
+  text to the non-empty spellings the
+  parser accepts outside the
+  option-shaped forms; the hosted checks
+  at the closure head read seven check
+  runs, gate twice, CodeQL, Analyze
+  (actions), Analyze (python), Analyze
+  (rust), and CodeRabbit, every one
+  completed with conclusion success;
+  CodeRabbit edited the pull request's
+  body on its own account at the closure
+  head, appending its Summary by
+  CodeRabbit block at the body's end,
+  the body standing at 30,841 characters
+  at the closure hand against 30,323 as
+  created, the edited body banked whole
+  at pr96_body_live_at_closure.txt, and
+  the body stands restored whole at the
+  final re-patch; and the comment census
+  at the closure hand reads two issue
+  comments (the Trunk note 7296007950 at
+  403 characters in its long form and
+  the shell), one review, and one review
+  comment. The completion staging scan
+  (python3 scan49.py) stands at totals 0
+  and 0 over 26 text files under the
+  completion staging (stage_completion),
+  banked at scan49_run3.log, the planted
+  control reading 1 and 1 before the
+  tree was trusted, named here in this
+  item's own text; the completion commit
+  carries this item's full account and
+  the WW-277 repair alone, CONTRACT.md
+  alone in the tree. Storefront item 3
+  stands verified at this round's own
+  hand in its three homes, and the three
+  homes no longer agree: the repository
+  description read through the API and
+  the Cargo.toml description field each
+  stand as the standing sentence whole
+  at 133 chars and byte-equal at the
+  lane's own compare, while README line
+  3 reads the docs baseline's own
+  sentence since pull request 85 landed
+  (tetlock appends each confession and
+  each graded outcome to a JSON Lines
+  record as an onrecord claim, and its
+  ledger, wall and tally views are
+  computed from that record on demand.),
+  the divergence stated here for the
+  owner's disposition and not repaired
+  by this round. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-276: the
+  codespace start refused twenty-nine
+  times on the fleet's two-machine cap
+  before the machine started, with the
+  start's own tunnel handshake timeout
+  at the thirtieth attempt and the loop
+  stopped at the lane's hand with the
+  machine up; the service restart that
+  killed the base gate's local polling
+  driver after its nohup launch, the
+  gate completing inside the codespace
+  and its log recovered byte-verified at
+  the lane's hand; chain B launch 2
+  standing as a duplicate launched on
+  launch 1's false death report, run
+  concurrently with it and dead at its
+  pins stage on a surrogate credential
+  timeout; the codespace gate driver's
+  bank prefix repaired before any
+  launch, the copied driver standing at
+  the unsubstituted 48 form; the
+  happened probe's first run voided by a
+  splice defect in the probe's own grade
+  argv and re-run whole after repair;
+  and a disk quota refusal at the
+  closure step's banking (the shell's
+  closure-form copy refused with EDQUOT,
+  the local download caches cleared, the
+  copy landing whole, no bank lost).
