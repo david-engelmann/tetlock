@@ -23657,3 +23657,25 @@ reviews, before the repair code).
   with no file created. No divergence
   stands on the surface: the two arms
   agree on all 33 cells.
+
+
+- WW-293. Round 52 stands at 52 of 100,
+  the count standing in this item's own
+  text, the README rounds ledger line
+  already standing removed by pull
+  request 91 before Round 48 staged, so
+  the closure commit carries no README
+  change. This item's account of step 0
+  stands scoped to the slice head in
+  this preliminary form; the item's full
+  account, scoped to the closure head
+  with its scoping sentence standing in
+  the item itself, stands substituted at
+  the completion in the standing shape,
+  and the final head's step 0 account
+  rides into Round 53's read-back item
+  in the remedy's form. The round's
+  environmental events stand stated in
+  the completion's full account of this
+  item and in the body, in full in both
+  texts.
