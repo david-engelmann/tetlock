@@ -22988,12 +22988,24 @@ reviews, before the repair code).
   the local confession's id and the
   foreign value on an ungraded one; and
   cross-record naming lands at exactly
-  one boundary, where the two files'
-  contents are identical and the foreign
-  file's outcome id is the local live
-  outcome id under content-derived
-  naming. The surface stands at 8 of 8
-  cells at its first gated run
+  one boundary, where the value named
+  equals the local record's own live
+  outcome id for the confession being
+  graded, ids being content-derived; the
+  surface cells that boundary at the
+  identical-content pair, and the
+  boundary stands wider than the celled
+  member, records differing in unrelated
+  claims while sharing that outcome id
+  landing the same way, verified
+  firsthand on both arms at step 0 by
+  probe_cross51b.py (banked at
+  probe_cross51b.out: the records
+  differing, the shared confession and
+  outcome ids equal, the naming landing
+  at exit 0 with the appended correction
+  on both arms). The surface stands at 8
+  of 8 cells at its first gated run
   (surface51.log, SURFACE51_EXIT 0): 7
   refusal cells and 1 landing cell, the
   landing cell standing as the boundary
@@ -23048,15 +23060,18 @@ reviews, before the repair code).
   in measured form by this surface: a
   cross-record supersedes cell is
   meaningful only when the foreign
-  content differs, and where the content
-  differs the naming never lands, while
-  where the content is identical the
-  naming lands because the id named is
-  the local record's own live outcome
-  id. No side deviates from its own
+  content differs, and where the value
+  named is a genuinely foreign id the
+  naming never lands, while where the
+  naming lands the value named is the
+  local record's own live outcome id, at
+  the celled member because the two
+  files' contents stand identical and
+  beyond it wherever unrelated claims
+  differ while that outcome id stands
+  shared. No side deviates from its own
   contracted form at any celled member,
   and no repair stands charged.
-
 
 - WW-288. Round 51 stands at 51 of 100,
   the count standing in this item's own
@@ -23070,4 +23085,180 @@ reviews, before the repair code).
   standing here in the item's final
   text; the final head's step 0 account
   rides into Round 52's read-back item
-  in the remedy's form. STEP0PASSAGE
+  in the remedy's form. At the closure
+  head (ae3e47ae), step 0 stands as
+  follows. The Trunk note (comment
+  7300687640, created
+  2026-12-01T04:23:34Z) stands in queue
+  form at 403 chars, banked whole at
+  trunk51_poll1.txt. CodeRabbit's shell
+  (comment 7300690841, created
+  2026-12-01T04:23:45Z, last edited
+  2026-12-01T04:25:35Z) stands settled
+  at 8,527 chars at both polls, banked
+  whole per poll under distinct
+  filenames (shell51_poll1.txt at the
+  first poll and shell51_poll2.txt at
+  the second, the two banks
+  byte-identical), in walkthrough form:
+  its walkthrough carries the round's
+  changes as two Contract records rows
+  (the Round 50 read-back and the Round
+  51 regression and closure), its Merge
+  Risk standing at Low up to ae3e4, and
+  its pre-merge checks standing at 4
+  passed; no Run ID line stands in this
+  shell's form. CodeRabbit REVIEWED the
+  pull request (review 6125082959, state
+  COMMENTED, 3,816 chars, banked whole
+  at review51_6125082959.txt) with its
+  body's head reading Actionable
+  comments posted (1), and posted one
+  actionable review comment (4749235670,
+  2,094 chars on CONTRACT.md, banked
+  whole at
+  reviewcomment51_4749235670.txt): that
+  WW-287's boundary description states
+  the landing by whole-file content
+  where it turns on the named outcome id
+  matching a live outcome in the local
+  record, two records differing in
+  unrelated claims while sharing that
+  outcome id landing the same way. The
+  finding stands valid, verified
+  firsthand on both arms before any
+  repair (probe_cross51b.py, banked at
+  probe_cross51b.out: the records
+  differing, the shared confession's and
+  outcome's ids equal, the naming
+  landing at exit 0 with the appended
+  correction on both arms), and the
+  completion repairs it confined to
+  WW-287's boundary sentences, restating
+  the boundary by outcome id with the
+  identical-content pair standing as its
+  celled member; no other finding stands
+  at this head. Seven check runs stand
+  at the closure head, all reading
+  success (CodeQL, CodeRabbit, gate
+  twice, and Analyze for actions,
+  python, and rust). CodeRabbit appended
+  its release-notes block to the body
+  (the live body at 27,209 chars against
+  26,694 as created, the append at 515
+  chars banked at append51.txt and the
+  live body banked whole at
+  pr100_body_live_at_closure.txt), and
+  the append stands absent from the
+  restored-whole body at the final
+  re-patch, stated there and not
+  carried. The completion staging scan
+  (python3 scan51.py) stands at totals 0
+  and 0 over 26 text files under the
+  completion staging (stage_completion),
+  banked at scan51_run3.log, the planted
+  control reading 1 and 1 before the
+  tree was trusted, named here in this
+  item's own text; the completion stands
+  in the commit after the empty
+  duplicate the staging fault produced
+  (stated with the round's events
+  below), carrying this item's full
+  account and WW-287's repaired boundary
+  sentences, CONTRACT.md alone in its
+  tree. Storefront item 3 stands
+  verified at this round's own hand in
+  its three homes, and the three homes
+  no longer agree: the repository
+  description (133 chars) and the
+  Cargo.toml description field (133
+  chars) stand byte-equal at the
+  standing sentence (Records
+  confessions, grades them against what
+  happened, and corrects the record when
+  reality disagrees, locally.), and
+  README line 3 stands at the docs
+  baseline's sentence (178 chars), the
+  divergence standing since pull request
+  85 landed and standing recorded in
+  pull request 93's completion record
+  for the storefront owner's
+  disposition, not repaired here and not
+  claimed passing; the bench carries it
+  by name as DIVERGED. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-286: the original
+  build lane's death on a transport
+  error (a database pool timeout) at
+  2026-12-01T03:43:54Z after banking the
+  round's opening evidence pass, its
+  scratch standing frozen from 03:43Z,
+  and the completion lane's reseat from
+  that banked record at about 03:47Z,
+  the round carried from the record from
+  that point; the start loop's first run
+  standing up no process and creating no
+  bank at the paired launch at 03:52Z
+  (its nohup bank
+  cs_start_loop51_nohup.log never
+  created), the loop relaunched on its
+  own at 03:53:46Z with its bank at
+  cs_start_loop51_nohup2.log and the
+  codespace started at its first
+  attempt; the copied-script label
+  corrections at the completion lane's
+  hand before any gate launch: setup51's
+  mechanical advance missed the
+  templated bank-name form in
+  cs_run_gate51.sh (cs${WHICH}50_launch
+  in four operative lines and its header
+  comments) and the space-form echo
+  labels in cs_start_loop51.sh,
+  cs_clone51.sh, and cs_gate51.sh's
+  header comment, the start loop having
+  run before the catch, so
+  cs_prepare51.log's header carries the
+  copied cs prepare50 label, every label
+  standing corrected in the scripts
+  before the clone preparation and the
+  gates, verified by a residual grep
+  over the codespace scripts; and this
+  round's own composition fault,
+  WW-287's boundary sentences as first
+  staged overstating the celled member
+  as the whole boundary (the landing
+  stated by whole-file content identity
+  where it turns on the named outcome
+  id), named by CodeRabbit's review
+  comment 4749235670 at the closure
+  head, verified firsthand on both arms
+  (probe_cross51b.out), and repaired in
+  the completion confined to those
+  sentences. The completion staging then
+  faulted on its first run:
+  stage_completion51.py's confinement
+  check compared the WW-287 blocks'
+  sentence residuals against constants
+  covering only the repaired sentences'
+  heads and failed its assertion after
+  copying the closure tree unmodified,
+  the push chained after it running on
+  that unmodified staging and landing an
+  empty commit (de3f6ca0, its tree
+  3c4b25dd identical to the closure
+  tree, CONTRACT.md unchanged), the
+  first correction attempt's
+  substitution matching nothing (its
+  pattern requiring a period where the
+  constant ended in a semicolon), so the
+  second run failed the same assertion
+  on the unreplaced constants, the
+  constants then replaced by direct
+  edit, printed and verified against the
+  draft's sentences before the third
+  run, and the completion restaged
+  whole, standing in the commit after
+  the duplicate.
