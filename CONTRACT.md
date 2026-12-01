@@ -22391,10 +22391,59 @@ reviews, before the repair code).
   standing here in the item's final
   text; the final head's step 0 account
   rides into Round 51's read-back item
-  in the remedy's form. STEP 0
-  PRELIMINARY: the closure head's step 0
-  account stands in this item's final
-  text in the completion commit.
+  in the remedy's form. Step 0 at this
+  round's closure head (69e7c8f2) stands
+  as follows: the shell 7299031434
+  stands banked whole per form under
+  distinct filenames in this scratch,
+  its first form observed at the first
+  poll at 5,188 characters under
+  shell98_poll1.txt standing as
+  CodeRabbit's review in progress
+  outright on Run ID
+  040fed5f-e5a0-4607-a63d-cf97b922b810,
+  and its finished form at 11,366
+  characters edited 2026-12-01T02:51:37Z
+  under shell98_poll2.txt, banked as the
+  closure form under
+  shell98_closure_head.txt, a third poll
+  banked at shell98_poll3.txt reading
+  the same form standing settled; no
+  review and no review comments stand at
+  the closure head, the shell standing
+  as a walkthrough carrying no
+  actionable comments, so no finding
+  stands for disposition at this head;
+  the hosted checks at the closure head
+  read seven check runs, gate twice,
+  CodeQL, Analyze (actions), Analyze
+  (python), Analyze (rust), and
+  CodeRabbit, every one completed with
+  conclusion success; CodeRabbit edited
+  the pull request's body on its own
+  account at the closure head, appending
+  its release-notes block at the body's
+  end, the body standing at 37,087
+  characters at the closure hand against
+  36,437 as created, the edited body
+  banked whole at
+  pr98_body_live_at_closure.txt, and the
+  body stands restored whole at the
+  final re-patch; and the comment census
+  at the closure hand reads two issue
+  comments (the Trunk note 7299028508 at
+  403 characters in its long form and
+  the shell), no review, and no review
+  comments. The completion staging scan
+  (python3 scan50.py) stands at totals 0
+  and 0 over 26 text files under the
+  completion staging (stage_completion),
+  banked at scan50_run3.log, the planted
+  control reading 1 and 1 before the
+  tree was trusted, named here in this
+  item's own text; the completion commit
+  carries this item's full account
+  alone, CONTRACT.md alone in the tree.
   Storefront item 3 stands verified at
   this round's own hand in its three
   homes, and the three homes no longer
@@ -22424,25 +22473,38 @@ reviews, before the repair code).
   started at the seventeenth attempt;
   the SIGTERM wave that killed the start
   loop after attempt 14 and the lane's
-  poll process together, the loop
-  patched and relaunched with its
-  numbering continued from the bank; the
-  poll delivery that reported chain B
-  launch 1 complete while its pins
-  process stood alive and no status file
-  stood on disk, disproven at the lane's
-  own hand with no duplicate launched;
-  the setup copy that placed Round 49's
-  fresh-surface driver at sentence50.py,
-  caught at the lane's log read and
-  repaired with the stage re-run at
+  poll process together, the loop's
+  death found at the lane's own disk
+  check, the loop patched to continue
+  its numbering from the bank and
+  relaunched; the poll delivery that
+  reported chain B's first launch
+  complete while its pins process stood
+  alive and no status file stood on
+  disk, disproven at the lane's own
+  hand, no duplicate launched; the setup
+  copy that placed Round 49's
+  fresh-surface driver at sentence50.py
+  in place of the sentence driver,
+  caught at the lane's log read against
+  the standing form, the mis-copied
+  driver preserved at happened50.py, the
+  sentence driver rebuilt from Round
+  49's, and the stage re-run whole at
   gated launch 2; the codespace gate
   driver's bank prefix repaired at the
-  lane's hand before any launch; the
-  disk quota refusal at the round's
-  opening extraction, the caches cleared
-  and the extraction re-run whole; and
-  the disk quota refusal at the items
-  draft's repair, the caches cleared and
+  lane's hand before any launch (the
+  copied driver standing at the
+  unsubstituted 49 form); the disk quota
+  refusal at the round's opening
+  extraction (the first base extraction
+  dying at the docs directory with seven
+  files landed, the local download
+  caches cleared, and the extraction
+  re-run whole to 26 files); and the
+  disk quota refusal at the items
+  draft's repair (the reassembly write
+  refused with EDQUOT at the plain open,
+  the local download caches cleared, and
   the write landing whole through the
-  verified writer.
+  verified writer).
