@@ -23056,3 +23056,18 @@ reviews, before the repair code).
   id. No side deviates from its own
   contracted form at any celled member,
   and no repair stands charged.
+
+
+- WW-288. Round 51 stands at 51 of 100,
+  the count standing in this item's own
+  text, the README rounds ledger line
+  already standing removed by pull
+  request 91 before Round 48 staged, so
+  the closure commit carries no README
+  change. This item's account of step 0
+  stands scoped to the closure head in
+  this form, its scoping sentence
+  standing here in the item's final
+  text; the final head's step 0 account
+  rides into Round 52's read-back item
+  in the remedy's form. STEP0PASSAGE
