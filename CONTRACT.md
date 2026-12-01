@@ -25898,3 +25898,463 @@ reviews, before the repair code).
   standing in the gate report; the
   CONTRACT records 55 of 100 at the
   closure commit.
+
+
+- WW-309. WW-309. Round 56's read-back
+  of pull request 108, discharging Round
+  55 and carrying its open names. Pull
+  request 108 stands read back whole at
+  this round's opening (fetch108.py, its
+  banks standing in this round's
+  scratch): merged 2026-12-01T15:07:08Z
+  as squash 66c22253 at tree 17bd336d,
+  its body at 46,722 chars carrying the
+  owner completion record, three commits
+  (fb9dfa7f, tree 729c05c4; 185f69f0,
+  tree a785cb00; 99fd7b9b, tree
+  17bd336d), eight check runs at the
+  final head (Trunk Merge Queue (main),
+  CodeQL, CodeRabbit at neutral, gate
+  twice, and Analyze for actions,
+  python, and rust, every one completed
+  success but CodeRabbit neutral), one
+  review (6133213116, COMMENTED, 3,839
+  chars) and one review comment
+  (4755581635, 2,362 chars), and four
+  issue comments banked whole per form
+  at this hand (the Trunk note
+  7314087537 at 114 chars in its merged
+  form; CodeRabbit's shell 7314094418 at
+  8,905 chars in its post-poll form; the
+  merge comment 7315155467 at 12 chars;
+  the landing comment 7315680320 at
+  3,073 chars). (a) Pull request 108's
+  final head (99fd7b9b) step 0 account
+  stands in the remedy's form: the final
+  shell stands at 13,180 chars settled
+  at both polls in walkthrough form
+  carrying the re-rendered rate-limit
+  block at 2,688 chars contained
+  verbatim (banked at
+  ratelimit55_final_block.txt in Round
+  55's scratch) under Run ID
+  db67ca8a-e5a4-49ef-b34b-f70e331124f1
+  in its notice's run configuration; at
+  the closure head the shell stands at
+  13,178 chars settled at both polls
+  with its rate-limit block at 2,688
+  chars contained verbatim (banked at
+  ratelimit55_block.txt in Round 55's
+  scratch) under Run ID
+  b363febd-db1f-42d2-9cbe-ff999e5775c7;
+  the Trunk note stands unedited at 403
+  chars at both heads' polls; the one
+  review (6133213116, COMMENTED, 3,839
+  chars, under Run ID
+  a6cfb5f7-b5c2-4f7b-a073-3e166d5c2c27)
+  carries one finding, its review
+  comment 4755581635 at Minor and 2,362
+  chars, valid against the slice head's
+  forms and discharged by the closure
+  and the completion, none dismissed;
+  CodeRabbit's summary append stands at
+  528 chars banked whole at
+  summary_append55.txt in Round 55's
+  scratch and absent from the restored
+  body; the post-poll and post-landing
+  forms stand drift-aware, the shell at
+  8,905 chars with the rate-limit block
+  no longer standing (banked at
+  shell55_at_census.txt in Round 55's
+  scratch and at the red team's
+  rt_shell108_at_review.txt, byte-equal
+  at this hand) and the Trunk note at
+  its 114-char merged form (banked at
+  the red team's
+  rt_trunk108_at_review.txt, byte-equal
+  to the live note at this hand); the
+  final head census stands at eight
+  check runs with the Trunk Merge Queue
+  (main) run named as the eighth; the
+  merge comment 7315155467 stands posted
+  by the lane; the landing squash
+  66c22253 stands at tree 17bd336d with
+  the owner completion record appended,
+  the body at 46,722 chars, and the
+  landing comment 7315680320 posted.
+  Round 55's three reviews stand as spec
+  fidelity APPROVE with no findings,
+  standards APPROVE with no findings,
+  and red team APPROVE with no findings.
+  (b) The gate item's 25-bank naming,
+  discharged in Round 55, stands carried
+  as a standing form, verified bank by
+  bank at this hand against Round 55's
+  gate banks on disk. (c) The closure
+  and body co-carriage, discharged in
+  Round 55, stands carried as a standing
+  form, verified clause by clause at
+  this hand. (d) Item 3 of the
+  storefront census stands DIVERGED,
+  verified at this hand and not
+  repaired: the repository description
+  and the Cargo.toml description field
+  stand byte-equal at the standing
+  133-char sentence (Before anything
+  irreversible runs, the agent states in
+  writing what it believes is about to
+  happen. Then reality grades the
+  sentence.) while README line 3 stands
+  at the docs baseline's 178-char
+  sentence; WW-62 stands carried by
+  name.
+
+- WW-310. WW-310. THE STANDING
+  REGRESSION, in the form WW-116 fixed.
+  Chain A (the repaired differential,
+  cases 98, steps 591, failures 0,
+  DIFFERENTIAL_EXIT 0) ran on
+  chain56a.sh against the
+  codespace-built base binary (built by
+  the codespace base gate and copied
+  back over SSH, its transfer banked at
+  binary_base56.b64 and its sha256
+  re-verified at 11326b45 in this
+  scratch before the chain launched),
+  the differential reading runner start
+  2026-12-01T16:08:50Z on
+  differential56.log (4,728 bytes), its
+  window open after two probes
+  (2026-12-01T16:08:50Z and
+  2026-12-01T16:09:10Z) with the
+  differential launched
+  2026-12-01T16:09:12Z and
+  DIFFERENTIAL_EXIT 0 standing at
+  2026-12-01T16:16:58Z; chain A ran at
+  one launch
+  (chain56a_launch1_instant.txt at
+  2026-12-01T16:08:29Z, its launch
+  standing exit 0 at
+  2026-12-01T16:17:02Z on
+  chain56a_launch1_status.txt), its
+  chain driver log
+  (chain56a_launch1_driver.log) standing
+  at zero bytes, the chain script's own
+  silence, its figures standing on
+  differential56.log. Chain B (the
+  dependency pins) ran green whole at
+  its first launch
+  (chainb56_launch1_instant.txt at
+  2026-12-01T16:03:15Z, its launch
+  standing exit 0 at
+  2026-12-01T16:17:03Z on
+  chainb56_launch1_status.txt, its chain
+  driver log chainb56_launch1_driver.log
+  standing at 139 bytes): pins56.log
+  reads PINS56_EXIT 0 over 10 pins cells
+  and 2 pin tests, the flighttape pin at
+  commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e
+  over tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  and the onrecord pin at commit
+  9e41a7bea5a9a710dedd9ffa6a0505dbd81a074a
+  over tree
+  1ea53c3de8bad60652eebdee50fafff9ae26dd2d,
+  both captured twice with every check
+  true and the second capture matching
+  the bank (verify_pins56.log: SECOND
+  CAPTURE MATCHES BANK,
+  VERIFY_PINS56_EXIT 0), and
+  oracle56.log reads ORACLE56_EXIT 0 at
+  snapshot commit
+  e0244e88373a946d63950c3c7a1f64ed96b9d9e0
+  over tree
+  1d765b77d17936428df546e7bfce5bb167f282ef
+  (30 snapshot blobs, none truncated,
+  every blob's identity recomputed and
+  asserted), the four renamed-package
+  files differing by 2 changed lines
+  each, a renamed total of 8 changed
+  lines. The gated chain ran green whole
+  at one launch
+  (gated56_launch1_instant.txt at
+  2026-12-01T16:08:29Z, its window open
+  after two probes at
+  2026-12-01T16:08:35Z, its launch
+  standing exit 0 at
+  2026-12-01T16:20:16Z on
+  gated56_launch1_status.txt, its chain
+  driver log gated56_launch1_driver.log
+  standing at 284 bytes), reading
+  GRADING DONE 24 of 24 (battery56.log),
+  BATTERY2 DONE 22 of 22
+  (battery2_56.log), SENTENCE56 38/38
+  cells passed (sentence56.log),
+  DASHCLASS56 18/18 cells passed
+  (class56.log), WHITESPACE56 28/28
+  cells passed (whitespace56.log),
+  OUTPUTFORMS56 DONE 33 of 33
+  (outputforms56.log), EVIDENCEFORMS56
+  DONE 36 of 36 (evidenceforms56.log),
+  REPEATFORMS56 DONE 26 of 26
+  (repeatforms56.log), ORDERFORMS56 DONE
+  23 of 23 (orderforms56.log), and
+  VIEWORDER56 12 cells, all green on
+  both arms (vieworder56.log), every
+  stage's exit line standing at 0 on its
+  stage log under the launch. The
+  measured boundary forms stand as
+  Rounds 50 to 55 left them: the
+  separator-led class stands split at
+  the parser's exact-match value options
+  (tally --mode, wall --week) against
+  its pattern-taking value options
+  (confess --claim and --scope, grade
+  --grade and --because), the pattern
+  options splitting further at their
+  first character (a dash-led value
+  taken whole when its second character
+  stands in the character class's
+  continuation set and refused when its
+  second character is a dash or a
+  digit), the bare dash taken as a value
+  by every option kind, the view
+  commands' bare-dash positional
+  refusing at the ledger read as a
+  missing record, the sentence boundary
+  standing at exactly one trailing low
+  line feed (the empty sentence, the
+  bare low line feed, a whitespace-only
+  sentence of one space, a tab, or a
+  line feed and a space, and the same
+  sentence closed by a carriage return
+  and a line feed all landing whole; a
+  trailing space, a trailing carriage
+  return and line feed after a closing
+  period, and a doubled terminal period
+  all refusing), the whitespace boundary
+  standing at ASCII space (the space
+  inside a sentence and inside a value
+  landing whole, the line feed, the tab,
+  the carriage return, and the vertical
+  tab standing refused or displaced at
+  every measured position), the
+  refusal-wording boundary standing at
+  the parser's two refusal surfaces (the
+  value options' missing-value and
+  value-in-value refusals naming the
+  option's canonical long flag at
+  confess and the --opt=value spelling
+  carrying a value-shaped refusal at
+  tally, with the equals sign standing
+  as the surface's split: the
+  missing-value refusal naming the long
+  flag where the space-separated
+  spelling leaves a value empty, and the
+  parser's own unexpected-argument
+  refusal, naming neither the flag nor a
+  value shape, where the equals spelling
+  supplies one), and the evidence-list
+  boundary standing at the Append option
+  kind (the scalar options read at their
+  last occurrence, the Append option's
+  occurrences accumulating in order, the
+  last-occurrence reading standing
+  independent of the options' relative
+  order, an occurrence carrying no value
+  refusing whole at confess and grade,
+  and the order of distinct options
+  standing immaterial everywhere but the
+  Append option's own occurrences, where
+  the swapped occurrences land records
+  differing exactly in the evidence
+  list's order and the outcome's
+  content-derived id). The regression
+  total stands at 272 cells, summing
+  from its parts: 10 pins cells, 2 pin
+  tests, and 260 gated cells (24 grading
+  battery, 22 chaining battery, 38
+  sentence battery, 18 dash-class cells,
+  28 whitespace cells, 33 output-form
+  cells, 36 evidence-form cells, 26
+  repeat-form cells, 23 order-form
+  cells, and 12 view-order cells). Both
+  arms agree on every cell.
+
+- WW-311. WW-311. THE GATE. The round's
+  gates ran in the tetlock-build
+  codespace
+  (tetlock-build-w4j4779gxwg29x57) under
+  the rotation rule, its logs directory
+  created by the gate launcher before
+  any launch; no other seat's codespace
+  was touched. The gate banks on disk
+  stand named in this item's account,
+  each under its own name with its size:
+  cs_start56.log at 95 bytes,
+  cs_prepare56.log at 431 bytes,
+  cs_start_loop56_driver.log at 9 bytes,
+  cs_clone56.log at 325 bytes,
+  csbase56_launch1_instant.txt at 21
+  bytes, csbase56_launch1_driver.log at
+  398 bytes, csbase56_launch1_outer.log
+  at 114 bytes,
+  csbase56_launch1_status.txt at 59
+  bytes, gate_base56_run1.log at 4,359
+  bytes, binary_base56.b64 at 2,688,256
+  bytes, and binary_base56_ssh.err at
+  zero bytes. The start account counted
+  from its bank (cs_start56.log): one
+  start attempt (2026-12-01T16:02:51Z),
+  the codespace standing started at
+  2026-12-01T16:03:19Z at the attempt's
+  hand, no start refused at the account
+  cap, no tunnel failure met. The
+  preparation read the stored codespace
+  standing ready (cs_prepare56.log:
+  x86_64, 4 cores, 15 GB of memory,
+  cargo 1.91.1, rustc 1.91.1, the prior
+  rounds' stored state standing). The
+  base tree stands cloned at the round's
+  base (cs_clone56.log: the gate script
+  transferred at 2,125 bytes, the
+  clone's HEAD at 66c22253, its
+  CONTRACT.md sha256 at 1dee74fb
+  matching the verified extraction byte
+  for byte, cargo fetch exit 0). The
+  regression's chains ran at one launch
+  each: chain B
+  (chainb56_launch1_instant.txt at
+  2026-12-01T16:03:15Z, exit 0 at
+  2026-12-01T16:17:03Z), chain A
+  (chain56a_launch1_instant.txt at
+  2026-12-01T16:08:29Z, exit 0 at
+  2026-12-01T16:17:02Z), and the gated
+  chain (gated56_launch1_instant.txt at
+  2026-12-01T16:08:29Z, exit 0 at
+  2026-12-01T16:20:16Z). The base gate
+  ran at one launch
+  (csbase56_launch1_instant.txt at
+  2026-12-01T16:05:39Z, its launch
+  standing exit 0 at
+  2026-12-01T16:07:20Z on
+  csbase56_launch1_status.txt), green
+  whole, its gate log
+  (gate_base56_run1.log) standing copied
+  back and verified byte for byte
+  against the codespace's own copy at
+  4,359 bytes at sha256 70375c65,
+  reading start 2026-12-01T16:05:54Z,
+  the registry configuration at 76 bytes
+  on its own line, FMT_EXIT 0,
+  CLIPPY_EXIT 0, TEST_EXIT 0, BUILD_EXIT
+  0, the tree's 31 tests (3 library, 28
+  integration) standing green, the
+  binary standing at 2,016,192 bytes at
+  sha256 11326b45, end
+  2026-12-01T16:06:24Z.
+
+- WW-312. WW-312. VIEWORDER56, a fresh
+  surface: the entry order of the three
+  view documents against the record's
+  own order, a surface Rounds 1 to 55
+  did not cell (the word sorted stands
+  nowhere in this contract; the prior
+  rounds compared whole view documents
+  over records whose arrangements were
+  not built to part the orders a view
+  could follow). The surface stands
+  celled at 12 cells on both arms
+  (vieworder56.py, its probe at
+  probe_vieworder56.py with the two arms
+  byte-identical over all 12 readings at
+  probe_vieworder56_rust.out and
+  probe_vieworder56_py.out), every cell
+  asserting the exit, the empty stderr,
+  the record standing byte for byte at
+  its seeded state, and the parsed
+  document equal to the expected
+  document built in the driver, array
+  order exact; the readings below are
+  scoped to this cell selection. At
+  ledger, one five-claim set (three
+  well-formed confessions with dues at
+  the 19th, 15th, and 17th and asserted
+  instants scrambled against record
+  order, two malformed confessions
+  interleaved, their sentences carrying
+  no terminal period and an internal
+  sentence break) stands in two record
+  permutations (x, m-one, y, m-two, z;
+  then z, m-two, y, m-one, x), and its
+  entries and its malformed list render
+  in record order in both, neither in
+  due order nor in asserted order. At
+  wall, in the week of 2026-09-14: two
+  confessions graded broke with their
+  outcomes asserted in the reverse of
+  confession order (the second
+  confession's outcome asserted
+  2026-09-14, the first's 2026-09-20)
+  render in confession order; two
+  ungraded confessions due descending
+  within the week (the 19th standing
+  before the 15th in record order)
+  render in record order; the whole set
+  reversed renders its broke list in the
+  swapped confession order and its
+  ungraded list in the new record order;
+  and the outcomes standing in the
+  record in the reverse of their
+  confessions' order render behind their
+  confessions still. At tally, the
+  actions array renders in code point
+  order against record orders built to
+  disagree with it: a
+  reverse-alphabetical pair (zebra,
+  apple) renders apple first; a prefix
+  pair (deploy-staging, deploy) renders
+  the shorter name first; a case pair
+  (deploy, Deploy) renders the
+  capital-led name first; a digit pair
+  (act2, act10) renders act10 first, the
+  order lexicographic and not numeric; a
+  non-ASCII BMP pair (éclair, zebra)
+  renders zebra first, U+007A before
+  U+00E9; the astral boundary pair (a
+  name led by U+10000 standing in the
+  record before one led by U+E000)
+  renders the U+E000-led name first, the
+  code point law and not the digest's
+  UTF-16 code unit law, under which the
+  astral name's high surrogate U+D800
+  would stand first; and an interleave
+  (beta, alpha, beta) merges its two
+  beta confessions into one row, counts
+  summed, the rows standing in code
+  point order. The probe's first run
+  refused its first ledger record on
+  both arms with the id-derivation
+  defect account, the lane having minted
+  four claims at their logical indices
+  rather than their record positions;
+  the claims stand reminted at their
+  record positions in the probe's second
+  run and in this driver, and three
+  expected-document readings stand
+  corrected from the arms' actual
+  documents during the driver's writing
+  (ledger's ungraded entries carry no
+  outcome key and its malformed list
+  keys its strings as reasons; wall's
+  document omits the held key when the
+  list is empty, its broke entries carry
+  no confession field, and its ungraded
+  entries carry no id; tally's document
+  carries by_state at all four states, a
+  graded count, and a by_grade object,
+  and its action rows carry no
+  confessions field), the orders
+  themselves matching the probe at every
+  cell.
