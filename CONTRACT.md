@@ -25653,3 +25653,104 @@ reviews, before the repair code).
   other field standing equal. No
   divergence stands on the surface: the
   two arms agree on all 23 cells.
+
+
+- WW-308. WW-308. Round 55's closure, in
+  its slice form, holding the round's
+  weather, its negatives, and the
+  closure's own shape, with the step 0
+  account and the final head's gate
+  figures standing owed at the
+  completion. This item's final text
+  carries the round's full account, this
+  body's included; nothing in the
+  round's record stands outside the
+  texts this item names: the CONTRACT's
+  items WW-304 to WW-308, this body, and
+  the gate report (gate_report55.md).
+  The round's weather, each event in its
+  own clause: the base gate's first
+  launch faulted on the lane's own tree
+  argument, the launch command's
+  unquoted tilde expanding on this box
+  to /home/hatch/tetlock-base55, a path
+  standing nowhere in the codespace, the
+  gate script refusing it at its cd line
+  (the refusal standing on the launch's
+  remote nohup bank at 97 bytes), no
+  gate log and no done marker standing
+  for the launch, and the lane stopping
+  the launch's polling driver at its own
+  hand when the fault stood read; chain
+  A's first launch waited on the shared
+  build slot behind another lane's
+  closure gate before its runner
+  started, its driver log standing at
+  zero bytes while it waited and at its
+  end, its figures standing on
+  differential55.log; the gated chain's
+  first launch was terminated mid-run by
+  a signal from outside the lane, its
+  battery and battery2 stages standing
+  green on their logs, its sentence
+  stage standing cut mid-log at its L12
+  line with no exit line, no status bank
+  standing for the launch, and nothing
+  from the launch counting; the gated
+  chain's second launch ran all nine
+  stages but four stages exited 1 (its
+  battery2 stage faulting on a symlink
+  standing in the first launch's
+  leftover work tree, a FileExistsError
+  at battery2_55.py's build_chain, and
+  its evidenceforms, repeatforms, and
+  orderforms stages faulting on the
+  volume's file-count quota, OSError
+  Errno 122 at their work-tree makedirs,
+  the volume standing at 100 percent on
+  its byte line at the read), none of
+  its figures counting, the lane
+  clearing the two download caches
+  (~/.cache/uv and ~/.cache/pip) and
+  removing the round's stale stage work
+  trees, verifying a 4 KB probe write
+  and read-back whole, and relaunching
+  the chain detached, its third launch
+  running green whole; the gate
+  launcher's copied header carried the
+  prior round's bank-name forms in four
+  comment lines, corrected at the lane's
+  hand to this round's forms before any
+  launch, the file's one remaining
+  prior-round string standing as its
+  5400-second poll deadline, not a round
+  figure; and the completion's staging
+  script carries the prior round's
+  completion account in its docstring,
+  standing to be rewritten against this
+  round's completion before its first
+  run at the completion staging. The
+  round's negatives stand in full: no
+  codespace start was refused at the
+  account cap and no SSH tunnel failure
+  was met; no other seat's codespace was
+  touched; no merge comment stands
+  posted by the lane before the gate; no
+  CodeRabbit comment was argued with
+  anywhere; no README change stands in
+  the round; storefront item 3 stands
+  DIVERGED, not repaired, its canonical
+  sentence standing as the storefront
+  owner's call; WW-62 stands carried by
+  name. The closure's own shape: a chain
+  of three commits on refine/ww-round55
+  from main 8943a23c, each CONTRACT.md
+  alone and carrying the sign-off
+  trailer, the CONTRACT recording 55 of
+  100 at this closure commit, the
+  completion substituting WW-306's full
+  account and this item's full text, the
+  final body restored whole and re-read
+  equal, and the round's one merge
+  comment standing owed until the final
+  body stands restored.
