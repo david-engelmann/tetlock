@@ -26203,11 +26203,22 @@ reviews, before the repair code).
   csbase56_launch1_status.txt at 59
   bytes, gate_base56_run1.log at 4,359
   bytes, binary_base56.b64 at 2,688,256
-  bytes, and binary_base56_ssh.err at
-  zero bytes. The start account counted
-  from its bank (cs_start56.log): one
-  start attempt (2026-12-01T16:02:51Z),
-  the codespace standing started at
+  bytes, binary_base56_ssh.err at zero
+  bytes, cs_head_manifest56.txt at 2,202
+  bytes, cs_head_manifest_local56.txt at
+  2,202 bytes, head56.tar.gz at 276,196
+  bytes, cshead56_launch1_instant.txt at
+  21 bytes, cshead56_launch1_driver.log
+  at 398 bytes,
+  cshead56_launch1_outer.log at 114
+  bytes, cshead56_launch1_status.txt at
+  59 bytes, gate_head56_run1.log at
+  4,358 bytes, cs_stop56.txt at 132
+  bytes, and survival56.json at 185
+  bytes. The start account counted from
+  its bank (cs_start56.log): one start
+  attempt (2026-12-01T16:02:51Z), the
+  codespace standing started at
   2026-12-01T16:03:19Z at the attempt's
   hand, no start refused at the account
   cap, no tunnel failure met. The
@@ -26253,7 +26264,40 @@ reviews, before the repair code).
   integration) standing green, the
   binary standing at 2,016,192 bytes at
   sha256 11326b45, end
-  2026-12-01T16:06:24Z.
+  2026-12-01T16:06:24Z. The head gate
+  ran against the closure tree
+  (1d79ecd3) transferred as a tarball
+  (head56.tar.gz) whose manifest read
+  matched the staging manifest file for
+  file (cs_head_manifest56.txt against
+  cs_head_manifest_local56.txt), at one
+  launch (cshead56_launch1_instant.txt
+  at 2026-12-01T16:55:11Z, its launch
+  standing exit 0 at
+  2026-12-01T16:56:15Z on
+  cshead56_launch1_status.txt), green
+  whole, its gate log
+  (gate_head56_run1.log) standing copied
+  back and verified byte for byte
+  against the codespace's own copy at
+  4,358 bytes at sha256 b81d8054,
+  reading start 2026-12-01T16:55:24Z,
+  the registry configuration at 76 bytes
+  on its own line, FMT_EXIT 0,
+  CLIPPY_EXIT 0, TEST_EXIT 0, BUILD_EXIT
+  0, the tree's 31 tests (3 library, 28
+  integration) standing green, the
+  binary standing at 2,016,192 bytes at
+  sha256 11326b45, end
+  2026-12-01T16:55:30Z. The codespace
+  stopped at the head gate's finish
+  (cs_stop56.txt: the stop issued
+  2026-12-01T16:57:39Z at exit 0, the
+  codespace's state reading ShuttingDown
+  at the stop's hand and Shutdown at the
+  verification read
+  2026-12-01T16:58:35Z); it stands
+  stopped as this item is written.
 
 - WW-312. WW-312. VIEWORDER56, a fresh
   surface: the entry order of the three
@@ -26368,21 +26412,22 @@ reviews, before the repair code).
   change standing in the round and no
   source change standing in the round.
   This item carries in its own text the
-  slice head's step 0 account, the
-  round's environmental events, and the
-  round's negatives; the closure head's
-  and the final head's step 0 accounts
-  stand in this body and the gate report
-  (gate_report56.md), and WW-311's full
-  gate account stands substituted in the
-  completion, this item's final text
-  included. Step 0 at the slice head
-  (e9edc284), read at two polls with
-  every form banked whole under a
-  per-form filename carrying its poll
-  tag: the Trunk note (7317903228) stood
-  unedited at 403 chars at both polls
-  (trunk56_poll1.txt and
+  slice head's and the closure head's
+  step 0 accounts, the round's
+  environmental events, and the round's
+  negatives; the final head's step 0
+  account stands in this body and the
+  gate report (gate_report56.md), and
+  nothing in the round's record stands
+  outside the texts this item names: the
+  CONTRACT's items WW-309 to WW-313,
+  this body, and the gate report. Step 0
+  at the slice head (e9edc284), read at
+  two polls with every form banked whole
+  under a per-form filename carrying its
+  poll tag: the Trunk note (7317903228)
+  stood unedited at 403 chars at both
+  polls (trunk56_poll1.txt and
   trunk56_poll2.txt), created
   2026-12-01T16:37:05Z; the CodeRabbit
   shell (7317909499) stood at 5,190
@@ -26421,12 +26466,50 @@ reviews, before the repair code).
   and Analyze for actions, python, and
   rust), every one completed and
   success. Step 0 at the closure head
-  and at the final head stands owed at
-  this item's writing; their accounts
-  stand in this body and the gate report
-  when they run, and the merge comment
-  stands owed until the final body
-  stands restored whole and re-read
+  (1d79ecd3), read at two polls with
+  every form banked whole under a
+  per-form filename carrying its poll
+  tag: the CodeRabbit shell (7317909499)
+  stood at 13,001 chars settled at both
+  polls (shell56_closure_poll1.txt and
+  shell56_closure_poll2.txt,
+  byte-identical), last edited
+  2026-12-01T16:51:48Z, in walkthrough
+  form at Merge Risk Low, carrying a
+  rate-limit notice block of 2,688 chars
+  banked verbatim at
+  ratelimit56_block.txt under Run ID
+  d4b698c9-16d1-419a-9330-ac1c79e3ab8e
+  in the notice's run configuration, the
+  notice stating the included allowance
+  spent and the next included review
+  available in 45 minutes at its
+  writing, the block standing in the
+  shell's form at this head; the Trunk
+  note (7317903228) stood unedited at
+  403 chars at both polls
+  (trunk56_closure_poll1.txt and
+  trunk56_closure_poll2.txt); no new
+  review and no new review comments
+  stand at this head, the slice head's
+  review (6135663529) standing as the
+  round's only review, its one finding
+  discharged in the completion as the
+  slice head's account states; no append
+  of the summary species stands at this
+  head; the head's check runs stood at
+  seven (the gate twice, CodeQL,
+  CodeRabbit at neutral, and Analyze for
+  actions, python, and rust), every one
+  completed, success but CodeRabbit's
+  neutral. Step 0 at the final head
+  stands owed at this item's writing,
+  the completion commit standing
+  unpushed as it is written; its account
+  stands in this body and the gate
+  report when it runs, and the merge
+  comment stands owed until the final
+  body stands restored whole and re-read
   equal. The round's environmental
   events stand in full, each in its own
   clause: the VIEWORDER56 probe's first
@@ -26475,37 +26558,41 @@ reviews, before the repair code).
   Rounds 55's and 54's scratches,
   verified standing there); and the
   completion's staging script
-  (stage_completion56.py) carries Round
+  (stage_completion56.py) carried Round
   55's completion account in its
   docstring (naming PR 108's review
   6133213116 and its review comment
-  4755581635) while its code stands in
+  4755581635) while its code stood in
   the generic block-replacement form,
-  the docstring standing to be rewritten
+  the docstring standing rewritten
   against this round's completion before
   the script's first run. The round's
   negatives stand in full: no codespace
   start was refused at the account cap
   and no SSH tunnel failure was met; no
-  chain and no gate so far has needed a
-  second launch; no other seat's
-  codespace was touched; no merge
-  comment stands posted by the lane
-  before the gate; no CodeRabbit comment
-  was argued with anywhere; no README
-  change stands in the round; storefront
-  item 3 stands DIVERGED, not repaired,
-  its canonical sentence standing as the
-  storefront owner's call; WW-62 stands
-  carried by name. The chain stands at
-  one commit as this item is written,
+  chain and no gate has needed a second
+  launch; no other seat's codespace was
+  touched; no merge comment stands
+  posted by the lane before the gate; no
+  CodeRabbit comment was argued with
+  anywhere; no README change stands in
+  the round; storefront item 3 stands
+  DIVERGED, not repaired, its canonical
+  sentence standing as the storefront
+  owner's call; WW-62 stands carried by
+  name. The chain stands at two commits
+  as this item is written, each
   CONTRACT.md alone and carrying the
   sign-off trailer: slice
   e9edc284f446b5c5547cd436488fe7f2f1d00616
   (tree
-  6bdd67c5d6330121c0038f072a46f832b5ef9ac7);
-  the closure and completion commits
-  stand owed, their SHAs and trees
+  6bdd67c5d6330121c0038f072a46f832b5ef9ac7)
+  and closure
+  1d79ecd3af9c1e6d8dde515b6819c92ebfd1844d
+  (tree
+  2f19dffff218b289623d5f52187db56f13497f7c);
+  the completion stands owed at this
+  item's writing, its SHA and tree
   standing in the gate report; the
   CONTRACT records 56 of 100 at the
   closure commit.
