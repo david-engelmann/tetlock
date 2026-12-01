@@ -24281,3 +24281,71 @@ reviews, before the repair code).
   unrecognized at exit 2. No divergence
   stands on the surface: the two arms
   agree on all 28 cells.
+
+
+- WW-298. Round 53 stands at 53 of 100,
+  the count standing in this item's own
+  text, the README rounds ledger line
+  already standing removed by pull
+  request 91 before Round 48 staged, so
+  the closure commit carries no README
+  change. This item stands in its
+  closure form here: its account of step
+  0 stands owed at this form, the pull
+  request not yet created at this
+  staging; the item's full account at
+  the completion carries the closure
+  head's step 0 account with its scoping
+  sentence standing in the item's final
+  text, and the final head's step 0
+  account rides into Round 54's
+  read-back item in the remedy's form.
+  The round's environmental events stand
+  stated here in their own clauses, and
+  stand stated in full in this item's
+  final text and in the body: the
+  codespace start went through at the
+  start loop's twenty-first attempt
+  after twenty failed attempts in three
+  shapes (eleven refusals on the fleet
+  cap, two tunnel-client failures on a
+  TLS handshake timeout, and seven SSH
+  failures on the server-preface read,
+  all banked in cs_start53.log, no other
+  seat's codespace touched); the base
+  gate's first launch never reached the
+  gate script, its tree argument
+  standing expanded on this box to a
+  local path the codespace does not
+  carry and the gate script refusing it
+  at its cd line, and that launch's poll
+  runner died by SIGTERM before any
+  status bank stood; the copied-script
+  label corrections at this lane's hand
+  before any launch, caught by the
+  residual sweep over setup53.py's
+  copies (cs_run_gate53.sh's three
+  header comment lines carrying the
+  templated cs<which>52_launch and
+  gate_<which>52_<RUN> forms, its
+  operative lines standing at 53;
+  outputforms53.py's docstring citing
+  its probe banks under this round's
+  names, which stand nowhere, corrected
+  to Round 52's scratch where those
+  banks stand verified); and
+  stage_completion53.py's copied
+  docstring carrying the prior rounds'
+  completion-constants account at setup
+  time, its code standing in the generic
+  block-replacement form. The round's
+  negatives stand stated here in this
+  item's own text in full: no EDQUOT
+  refusal stands at any stage so far; no
+  lane death stands; no poll has
+  delivered a false completion; no
+  restart has interrupted a stage's own
+  run. Storefront item 3 and WW-62 stand
+  carried in WW-294 by name, and stand
+  verified again in this item's final
+  text.
