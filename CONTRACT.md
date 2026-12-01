@@ -20824,3 +20824,781 @@ reviews, before the repair code).
   step 0 wait short at the closure head,
   no bank lost; and no write fault wave
   crossing the round's chains.
+
+
+- WW-274. The round opens by reading
+  pull request 93 back whole at this
+  hand, its body at 36,829 characters
+  with the owner completion record
+  appended, its chain standing at slice
+  2d39f0fa on parent a5798c86 at tree
+  3c63b2ee carrying CONTRACT.md alone,
+  closure 242fadff at tree a9560adf
+  carrying CONTRACT.md alone, and
+  completion de6343ae at tree 2724100c
+  carrying CONTRACT.md alone, the pull
+  request landed as squash 82d24ac8 with
+  single parent a5798c86 at tree
+  2724100c, the completion head's tree
+  itself, standing as current main at
+  this round's opening, the CONTRACT on
+  main ending at WW-273 and the README
+  on main carrying no rounds ledger
+  line, pull request 91 having removed
+  it before Round 48 staged. The owner
+  completion record's verdicts stand as
+  spec fidelity APPROVE with three
+  Minors, standards APPROVE with three
+  Minors, and red team APPROVE WITHHELD
+  with one Major: WW-272's dev cell is a
+  class, a value beginning with an ASCII
+  dash, longer than one character, and
+  containing a space, celled at one
+  member. The landing comment 7292719134
+  charges this round, and this item
+  discharges its read-back charges, each
+  in one line: (a) the dev class stands
+  celled at its boundaries at WW-277 in
+  the DASHCLASS49 battery and the
+  measured boundary stated there in the
+  class's own terms, the class carried
+  by name in this item until that
+  discharge, no repair charged, the
+  disagreement standing contracted as
+  the arms' standing behavior; (b) pull
+  request 93's final head's full step 0
+  account stands in this item's own text
+  below in the remedy's form, including
+  the shell's post-landing live form and
+  the Trunk note at its merged form,
+  each in drift-aware form; (c) pull
+  request 88's final head shell stands
+  stated here in figures at 13,631
+  characters, edited
+  2026-11-30T18:00:22Z, Run ID 56de65a0,
+  banked whole at shell88_final_head.txt
+  in Round 47's scratch at 13,646 bytes
+  as verified at this hand, discharging
+  Round 48's spec Minor on WW-269; (d)
+  the bank WW-271's list omitted stands
+  named here:
+  chain48a_launch1_driver.log, at zero
+  bytes in Round 48's scratch, with
+  survival48.json named beside it; (e)
+  chain A launch 1's queue span at Round
+  48 stands stated here in figures in
+  place of the item's about-40-minutes
+  form: launch 1 launched
+  2026-11-30T19:53:08Z, its stand-down
+  proposed at 20:22Z, and launch 2
+  started 20:26:36Z, the banks spanning
+  about 29 minutes to the proposal and
+  about 33 minutes to the second launch;
+  (f) the gate discipline charges, every
+  gate bank named with zero-byte banks
+  included and every chain's launches
+  stated in the gate item's own text,
+  ride in WW-276; (g) storefront item 3
+  stands carried by name as DIVERGED,
+  verified at this hand in its three
+  homes: the repository description at
+  133 characters (the standing
+  sentence), the Cargo.toml description
+  field byte-equal to it, and README
+  line 3 at 178 characters (the docs
+  baseline's sentence), not repaired and
+  not claimed passing; (h) WW-62 stands
+  carried by name: the storefront
+  sentence was not rewritten in this
+  round either. The comment census on
+  pull request 93 at this hand reads
+  four issue comments, the Trunk note
+  7291680995 at 113 characters in its
+  merged form, the shell 7291685179, the
+  merge comment 7292189051 at 12
+  characters, and the landing comment
+  7292719134 at 2,915 characters
+  carrying this round's charges, with
+  one review standing beside them,
+  6120459479 by coderabbitai[bot] in
+  state COMMENTED at 3,745 characters,
+  and one review comment, 4745419824 on
+  CONTRACT.md at 2,151 characters. This
+  item additionally carries pull request
+  93's final head's full step 0 account
+  in its own text, per the omitted-head
+  remedy: at the closure head 242fadff
+  the shell 7291685179 stands banked
+  whole per form under distinct
+  filenames in Round 48's scratch, its
+  first form observed at the first poll
+  at 5,188 characters under
+  shell93_poll1.txt standing as
+  CodeRabbit's review in progress
+  outright on Run ID
+  882e78f8-ad72-40c8-b75d-cca70f0ef0a8,
+  and its finished form at 8,477
+  characters edited 2026-11-30T20:59:58Z
+  under shell93_poll2.txt, banked as the
+  closure form under
+  shell93_closure_head.txt; one
+  substantive review stands at the
+  closure head, 6120459479 in state
+  COMMENTED at 3,745 characters carrying
+  one actionable comment, 4745419824
+  (Minor, Maintainability: name the
+  completion staging scan bank in WW-273
+  or list it in WW-271), its finding not
+  repaired, WW-273's final text naming
+  the completion staging scan bank at
+  scan48_run3.log in the item itself,
+  the dismissal verified as standing by
+  Round 48's spec lane and red team
+  both; the hosted checks at the closure
+  head read seven check runs, gate
+  twice, CodeQL, Analyze (actions),
+  Analyze (python), Analyze (rust), and
+  CodeRabbit, every one completed with
+  conclusion success; CodeRabbit edited
+  the pull request's body on its own
+  account at the closure head, the body
+  standing at 29,194 characters at the
+  closure hand against 28,531 as
+  created, the edited body banked whole
+  at pr93_body_live_at_closure.txt in
+  Round 48's scratch, and the body
+  stands restored whole at the final
+  re-patch at 33,385 characters read
+  back equal; at the final head de6343ae
+  the shell stands banked whole per form
+  under shell93_final_poll1.txt and
+  shell93_final_poll2.txt in Round 48's
+  scratch, its rate-limit form at 11,179
+  characters edited 2026-11-30T21:09:49Z
+  on Run ID 13cc6b9c, the two banks
+  standing at 11,199 bytes each as
+  measured at this hand; no review and
+  no review comments stand at the final
+  head beyond the closure head's; the
+  hosted checks at the final head read
+  at this hand stand at eight check
+  runs, gate twice, CodeQL, Analyze
+  (actions), Analyze (python), Analyze
+  (rust), CodeRabbit, and Trunk Merge
+  Queue (main), every one completed with
+  conclusion success but CodeRabbit at
+  conclusion neutral; the comment census
+  at the final hand reads the four issue
+  comments above with the shell in its
+  post-landing live form at 8,481
+  characters at this hand, the
+  rate-limit block dropped at the
+  landing with the closure review's
+  content standing, stated here in
+  drift-aware form, and the Trunk note
+  standing at 113 characters in its
+  merged form against 403 characters at
+  the closure hand.
+
+- WW-275. Regression re-run. The
+  differential's standing run (chain A
+  launch 1, launched
+  2026-11-30T23:33:36Z on
+  chain49a_launch1_instant.txt, the
+  build slot held from the launch,
+  window open after 2 probes at
+  2026-11-30T23:33:57Z, the differential
+  launched at 23:34:19Z on
+  differential49.log) ran the whole
+  suite against the base tree's
+  codespace-built binary, copied back
+  into this scratch and re-hashed at the
+  gate log's figure (sha256 11326b45)
+  before the run: cases 98, steps 591,
+  failures 0, its exit line reading
+  DIFFERENTIAL_EXIT 0 at
+  2026-11-30T23:40:22Z, the launch
+  standing exit 0 at 23:40:23Z on
+  chain49a_launch1_status.txt. The gated
+  chain ran whole at one launch (instant
+  2026-11-30T23:45:50Z on
+  gated49_launch1_instant.txt,
+  gated49.py battery battery2 sentence
+  class fresh, the launch standing exit
+  0 at 23:51:06Z on
+  gated49_launch1_status.txt):
+  battery49.log reads 24 of 24 cells
+  passing with grading-08b PASS by name
+  and BATTERY49_EXIT 0, battery2_49.log
+  reads 22 of 22 cells passing with
+  BATTERY2_EXIT 0, sentence49.log reads
+  SENTENCE49 38/38 cells passed with
+  SENTENCE49_EXIT 0 (the standing
+  SENTENCEFORMS48 driver re-run whole
+  under the advanced name), class49.log
+  reads DASHCLASS49 18/18 cells passed
+  with CLASS49_EXIT 0, and surface49.log
+  reads HAPPENED49 27/27 cells passed
+  with SURFACE49_EXIT 0. Chain B ran at
+  two launches: launch 1 (instant
+  2026-11-30T22:12:31Z on
+  chainb49_launch1_instant.txt, window
+  open after 2 probes at
+  2026-11-30T22:12:42Z) ran whole,
+  pins49.log's first run (start
+  22:12:42Z, PINS49_EXIT 0),
+  verify_pins49.log (start 22:21:43Z)
+  printing SECOND CAPTURE MATCHES BANK
+  with VERIFY_PINS49_EXIT 0, and
+  oracle49.log (start 22:26:07Z) reading
+  ORACLE49_EXIT 0, the chain standing
+  exit 0 at 22:27:47Z on
+  chainb49_launch1_status.txt; launch 2
+  (instant 2026-11-30T22:19:06Z on
+  chainb49_launch2_instant.txt) was
+  launched on the first launch's exec
+  wrapper's mid-flight exit report while
+  the first launch's process tree stood
+  alive and progressing, ran
+  concurrently with it, the two runs'
+  appends interleaving in pins49.log,
+  and died at its pins stage on a
+  surrogate credential timeout inside a
+  blob fetch (the traceback banked in
+  pins49.log, PINS49_EXIT 1), the chain
+  stopping at the pins stage and
+  standing exit 1 at 22:24:50Z on
+  chainb49_launch2_status.txt, counting
+  nowhere beyond the banks it left. The
+  pins' second capture stands matched
+  before the gated chain and the head
+  gate. The battery stands at 141 cells:
+  129 cells in the gated logs (24
+  battery cells, 22 battery2 cells, 38
+  sentence cells, 18 class cells, and 27
+  fresh surface cells), 10 pins cells in
+  pins49.log (five per family over two
+  families: the flighttape capture over
+  50 blobs at snapshot afd4d7d1, the
+  onrecord capture over 20 blobs at
+  snapshot 1ea53c3d, the one-byte
+  mutation of .github/workflows/ci.yml
+  convicted on both families, and the
+  two restore cells passing on both),
+  and the 2 pin tests in the cargo suite
+  (the_digest_is_pinned_to_the_family_golden
+  and
+  the_onrecord_minted_fixture_loads_sound,
+  standing in the gate run's log). The
+  oracle pin stands at snapshot e0244e88
+  (tetlock at the base tree 1d765b77
+  over 30 blobs).
+
+- WW-276. Gate. This round's full local
+  gates ran in the tetlock-build
+  codespace
+  (tetlock-build-w4j4779gxwg29x57), the
+  bench's third codespace round, under
+  David's order adopted 2026-11-30; the
+  codespace's start account stands
+  banked at cs_start49.log and
+  cs_start_loop49.out (the start loop's
+  attempts 1 to 29 refused on the
+  fleet's two-machine running cap,
+  muda-build and unheard-build standing
+  Available at the lane's list read at
+  22:59Z, the start going through at the
+  loop's thirtieth attempt when
+  muda-build stopped, the loop's own
+  prepare step dying on a tunnel TLS
+  handshake timeout, the machine
+  standing Available at the lane's list
+  read, the loop stopped at the lane's
+  hand with the machine up, and the lane
+  driving the preparation itself) and
+  its preparation at cs_clone49.log
+  (cs_gate49.sh transferred at 2,125
+  bytes, the base tree cloned fresh from
+  GitHub at ~/tetlock-base49 with HEAD
+  82d24ac8 and its CONTRACT.md at sha256
+  381231e9 matching the verified base
+  extraction, and cargo fetch standing
+  exit 0; the codespace's stored state
+  stands from Rounds 47 and 48, cargo
+  1.91.1 and rustc 1.91.1, tetlock
+  carrying no rust-toolchain.toml for a
+  pin to drive). The base gate ran whole
+  on the codespace's own clone at the
+  codespace gate chain's one launch: run
+  1 (gate_base49_run1.log, start
+  2026-11-30T23:29:59Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT 0
+  and BUILD_EXIT 0, the same 31 tests
+  passing (3 library tests and 28
+  integration tests), the binary at
+  2,016,192 bytes under sha256 11326b45,
+  ending 23:30:21Z, the launch (instant
+  2026-11-30T23:29:48Z on
+  csbase49_launch1_instant.txt) standing
+  exit 0 at 23:32:49Z on
+  csbase49_launch1_status.txt; the local
+  polling driver was killed by a service
+  restart after the nohup launch had
+  issued, the gate completed inside the
+  codespace on its own done marker, and
+  the log was copied back into this
+  scratch at the lane's hand
+  byte-verified at 4,359 bytes with
+  sha256 f05c56b7 matching the remote
+  figure, the recovery standing stated
+  on the status bank and the driver log.
+  The base binary stands identical to
+  Round 48's codespace figure at the
+  same tree (this round's base tree is
+  Round 48's head tree itself,
+  2724100c), and the binary was copied
+  back into this scratch over SSH and
+  re-hashed at 11326b45 before chain A
+  and the gated chain used it. The head
+  gate ran whole on the staged closure
+  at ~/tetlock-head49 in the same
+  codespace, the tree transferred from
+  this scratch as a tarball over the SSH
+  session and verified file for file
+  against the staging
+  (cs_head_manifest49.txt against
+  cs_head_manifest_local49.txt, 26 files
+  matching), at the codespace gate
+  chain's one launch: run 1
+  (gate_head49_run1.log, start
+  2026-12-01T00:00:03Z, the registry
+  configuration file standing at 76
+  bytes on its own log line) read
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT 0
+  and BUILD_EXIT 0, the same 31 tests
+  passing (3 library tests and 28
+  integration tests), the binary
+  identical to the base binary at
+  2,016,192 bytes under sha256 11326b45,
+  the round carrying no code change,
+  ending 2026-12-01T00:00:09Z, the log
+  copied back into this scratch
+  byte-verified at 4,358 bytes with
+  sha256 b68c2288 matching the remote
+  figure, the launch (instant
+  2026-11-30T23:59:51Z on
+  cshead49_launch1_instant.txt, its
+  first poll reading DONE at
+  2026-12-01T00:00:22Z) standing exit 0
+  at 2026-12-01T00:00:55Z on
+  cshead49_launch1_status.txt. The
+  codespace stands stopped at the head
+  gate's finish under the rotation rule
+  (gh codespace stop issued
+  2026-12-01T00:03:44Z on cs_stop49.txt,
+  the list reading ShuttingDown), its
+  storage keeping the toolchain and both
+  target caches for the next round. The
+  gated tree carried this item's
+  preliminary text; the final staging
+  differs from the gated tree in
+  CONTRACT.md alone, the code files
+  byte-identical, verified by the
+  manifest compare banked at
+  cs_head_manifest_final49.txt. The
+  lightweight regression pieces ran on
+  this box: chain B at two launches (its
+  accounting in WW-275, the second
+  launch a duplicate launched on the
+  first launch's false death report and
+  dead at its pins stage on a surrogate
+  credential timeout), chain A at one
+  launch whole under the build slot
+  (instant 2026-11-30T23:33:36Z on
+  chain49a_launch1_instant.txt, the
+  launch standing exit 0 at 23:40:23Z on
+  chain49a_launch1_status.txt), and the
+  gated chain at one launch whole
+  (instant 2026-11-30T23:45:50Z on
+  gated49_launch1_instant.txt, the
+  launch standing exit 0 at 23:51:06Z on
+  gated49_launch1_status.txt). The copy
+  scan stands at totals 0 and 0 over 26
+  text files under the base tree at
+  staging run 1 (scan49_run1.log), under
+  the staged closure the head gate ran
+  on at staging run 2 (scan49_run2.log),
+  and over the final staging at
+  scan49_run2_final.log, the planted
+  control reading U+2014 = 1 and U+2013
+  = 1 before any tree was trusted, and
+  the completion staging scan stands
+  named in WW-278's own text. The gate
+  banks the round leaves on disk stand
+  named as follows, every bank in the
+  lane scratch at this hand, zero-byte
+  banks included: battery49.log,
+  battery2_49.log, sentence49.log,
+  class49.log, surface49.log,
+  pins49.log, pins49_result.json,
+  verify_pins49.log, oracle49.log,
+  differential49.log, chain49a.log,
+  chain49a_launch1_instant.txt,
+  chain49a_launch1_driver.log (zero
+  bytes, the launch's driver writing
+  nothing to its own stdout, the run's
+  output standing in chain49a.log and
+  differential49.log),
+  chain49a_launch1_status.txt,
+  chain49a_launch1_outer.log,
+  chainb49_launch1_instant.txt,
+  chainb49_launch1_driver.log,
+  chainb49_launch1_status.txt,
+  chainb49_launch2_instant.txt,
+  chainb49_launch2_driver.log,
+  chainb49_launch2_status.txt,
+  chainb49_launch2_outer.log,
+  gated49_launch1_instant.txt,
+  gated49_launch1_driver.log,
+  gated49_launch1_status.txt,
+  gated49_launch1_outer.log,
+  gate_base49_run1.log,
+  gate_head49_run1.log, cs_start49.log,
+  cs_start_loop49.out (zero bytes, the
+  loop's own record standing in
+  cs_start49.log), cs_clone49.log,
+  cs_stop49.txt,
+  csbase49_launch1_instant.txt,
+  csbase49_launch1_driver.log,
+  csbase49_launch1_status.txt,
+  cshead49_launch1_instant.txt,
+  cshead49_launch1_driver.log,
+  cshead49_launch1_status.txt,
+  cshead49_launch1_outer.log,
+  cs_head_manifest49.txt,
+  cs_head_manifest_local49.txt,
+  cs_head_manifest_final49.txt,
+  scan49_run1.log, scan49_run2.log,
+  scan49_run2_final.log, and
+  survival49.json, the completion
+  staging's scan bank standing named in
+  WW-278's own text as the standing form
+  carries it. The survival check,
+  computed against main fetched fresh at
+  82d24ac8 before the pushes, stands at
+  exactly CONTRACT.md differing. The
+  round's environmental events stand
+  stated in this item and in WW-278: the
+  codespace start refused twenty-nine
+  times on the fleet's two-machine cap
+  before the machine started, with the
+  start's own tunnel handshake timeout
+  at the thirtieth attempt; the service
+  restart that killed the base gate's
+  local polling driver after its nohup
+  launch, the gate completing inside the
+  codespace and its log recovered
+  byte-verified at the lane's hand;
+  chain B's second launch standing as a
+  duplicate launched on the first
+  launch's false death report, run
+  concurrently and dead at its pins
+  stage on a surrogate credential
+  timeout; the codespace gate driver's
+  bank prefix repaired at the lane's
+  hand before any launch (the copied
+  driver standing at the unsubstituted
+  48 form, the defect Round 48 renamed
+  by hand after its base launch); the
+  happened probe's first run voided by a
+  splice defect in the probe's own grade
+  argv and re-run whole after repair;
+  and no write fault wave crossing the
+  round's chains.
+
+- WW-277. Fresh surface,
+  HAPPENEDFORMS49: the grade command's
+  --happened argument's own forms,
+  proposed in the lane record before any
+  run and probed firsthand on both arms
+  over every celled spelling
+  (probe_happened49.py, banked at
+  probe_happened49.out, its first run
+  voided by a splice defect in the
+  probe's own grade argv and re-run
+  whole after repair; probe_order49.py
+  for the order cells). The surface's
+  first question, whether the mechanical
+  sentence rule that runs at confess
+  runs at grade on the outcome's text,
+  stands answered no: a --happened value
+  the parser accepts lands and stands
+  stored verbatim as the outcome's text
+  for every non-empty spelling celled
+  outside the option-shaped forms celled
+  below, the sentence rule's four
+  classes all landing. The surface
+  stands at 27 of 27 cells at its first
+  gated run (surface49.log,
+  SURFACE49_EXIT 0): one control cell,
+  16 agreeing landings, 1 refusal, 3
+  dash cells (one of them a dev cell),
+  and 6 order cells (one of them a dev
+  cell), the arms agreeing byte for byte
+  on every celled spelling outside the
+  two dev cells. The agreeing landings
+  cell the value's forms over a standing
+  confessed record: 1. with its digit
+  head; the non-ASCII letter head in
+  Über alles.; digits and an internal
+  period in It landed at 9.; A., the
+  minimal letter head; the spelling with
+  no period; the trailing space after
+  the period; the ending in U+3002 in
+  place of the ASCII period; the
+  trailing newline; the internal
+  newline; the internal break in Mr.
+  Smith landed.; the double period; the
+  two periods alone; the period alone; a
+  space and the period; a zero-width
+  space (U+200B) head; and U+2026 with a
+  period, every one stored verbatim with
+  the record grown by exactly its
+  outcome line. The one refusal the
+  argument carries is the empty string,
+  refusing at exit 1 on both arms with
+  the wording error, text must be a
+  non-empty string, and no record
+  growth. The dash cells cell the
+  option-shaped class at grade: the
+  dash-led value with no space refuses
+  at exit 2 with the usage text on both
+  arms, byte-equal; the dash-led spaced
+  value through the equals form lands on
+  both arms stored verbatim; and the dev
+  cell, the dash-led spaced value in the
+  spaced form, where the Rust arm
+  refuses at exit 2 with the same usage
+  text and the Python arm lands it
+  stored verbatim, its record bytes
+  equal to its own equals-form landing,
+  each arm checked against its own
+  posture, the dev class of WW-272 and
+  DASHCLASS49 standing as a parser-level
+  behavior at a second command, not a
+  sentence-rule behavior. The order
+  cells cell the grade checks' places
+  among their neighbours: an unknown
+  confession with a no-period happened
+  refuses with the no-confession wording
+  on both arms; a bad at spelling with a
+  sound happened refuses with the
+  timestamp wording; an unknown
+  confession with a sound happened
+  refuses with the no-confession
+  wording; an unknown confession with an
+  empty happened refuses with the
+  no-confession wording, the confession
+  check standing before the text check;
+  a bad at spelling with an empty
+  happened refuses with the non-empty
+  wording, the text check standing
+  before the timestamp check; and the
+  order dev cell, an unknown confession
+  with the dash-led spaced happened,
+  where the Rust arm refuses at exit 2
+  with the usage text at parse time and
+  the Python arm reaches the confession
+  check and refuses at exit 1 with the
+  no-confession wording. The postures in
+  this item stand scoped to the
+  surface's cell selection. Standing
+  beside the fresh surface, the round's
+  first charge stands discharged in this
+  item's battery companion, DASHCLASS49
+  (class49.log, CLASS49_EXIT 0), celling
+  the dash-led sentence class of WW-274
+  at its boundaries at 18 of 18 cells at
+  its first gated run: one anchor cell
+  (the class's canonical member through
+  the equals form landing on both arms
+  stored verbatim), 6 rule-passing dev
+  cells (one space after the dash; two
+  spaces; glued at the dash with a space
+  standing later in the value; a double
+  dash, spaced; Unicode text after the
+  dash and space; and the Round 48 dev
+  cell's own member, each with the Rust
+  arm refusing at exit 2 with the usage
+  text byte-equal to its own no-space
+  reference refusal and the Python arm
+  landing the value stored verbatim, its
+  record bytes equal to its own
+  equals-form landing), 4 rule-failing
+  dev cells (the spaced dot form at the
+  empty wording; the no-period form at
+  the period wording; the internal-break
+  form at the break wording; and dash
+  and space alone at the period wording,
+  each with the Rust arm refusing at
+  exit 2 and the Python arm taking the
+  value and refusing at exit 1 with the
+  named wording, no record standing),
+  and 7 agreeing bounds (the dash-led
+  no-space forms and the glued form with
+  no space anywhere refusing at exit 2
+  byte-equal on both arms; the dash
+  alone reaching the rule on both arms
+  at the period wording; a U+2013-led
+  value and the dash as a second token
+  landing on both arms stored verbatim;
+  and the class's canonical member after
+  a -- separator refusing at exit 2
+  byte-equal on both arms). The measured
+  boundary stands as the red team stated
+  it and as WW-274 carries it: a value
+  that begins with an ASCII dash, is
+  longer than one character, and
+  contains a space anywhere in it is
+  option-shaped to the Rust arm and
+  taken as the value by the Python arm,
+  which lands it where the sentence rule
+  passes and refuses it under the rule
+  where the rule fails; no side deviates
+  from its own contracted form at any
+  celled member, no repair stands
+  charged, and the disagreement stands
+  contracted as the arms' standing
+  behavior.
+
+
+- WW-278. Round 49 stands at 49 of 100,
+  the count standing in this item's own
+  text, the README rounds ledger line
+  already standing removed by pull
+  request 91 before Round 48 staged, so
+  the closure commit carries no README
+  change. This item's account of step 0
+  stands scoped to the closure head in
+  this form, its scoping sentence
+  standing here in the item's final
+  text; the final head's step 0 account
+  rides into Round 50's read-back item
+  in the remedy's form. Step 0 at this
+  round's closure head (21b1ee72) stands
+  as follows: the shell 7296012087
+  stands banked whole per form under
+  distinct filenames in this scratch,
+  its first form observed at the first
+  poll at 5,188 characters under
+  shell96_poll1.txt standing as
+  CodeRabbit's review in progress
+  outright on Run ID
+  4addba8c-5dde-49be-9aaf-9604249f9781,
+  and its finished form at 8,357
+  characters edited 2026-12-01T00:12:33Z
+  under shell96_poll2.txt, banked as the
+  closure form under
+  shell96_closure_head.txt; one review
+  stands at the closure head, 6122860965
+  by coderabbitai[bot] in state
+  COMMENTED at 3,716 characters, a
+  substantive review carrying one
+  actionable comment, and one review
+  comment standing beside it, 4747380177
+  on CONTRACT.md at 1,802 characters
+  (Minor, Functional Correctness:
+  qualify the nonempty-value claim in
+  WW-277, a nonempty dash-led value
+  without a space standing refused by
+  both parsers as the item itself
+  records below), its finding repaired
+  in the completion commit, confined to
+  that item's one sentence, the claim
+  standing qualified in WW-277's final
+  text to the non-empty spellings the
+  parser accepts outside the
+  option-shaped forms; the hosted checks
+  at the closure head read seven check
+  runs, gate twice, CodeQL, Analyze
+  (actions), Analyze (python), Analyze
+  (rust), and CodeRabbit, every one
+  completed with conclusion success;
+  CodeRabbit edited the pull request's
+  body on its own account at the closure
+  head, appending its Summary by
+  CodeRabbit block at the body's end,
+  the body standing at 30,841 characters
+  at the closure hand against 30,323 as
+  created, the edited body banked whole
+  at pr96_body_live_at_closure.txt, and
+  the body stands restored whole at the
+  final re-patch; and the comment census
+  at the closure hand reads two issue
+  comments (the Trunk note 7296007950 at
+  403 characters in its long form and
+  the shell), one review, and one review
+  comment. The completion staging scan
+  (python3 scan49.py) stands at totals 0
+  and 0 over 26 text files under the
+  completion staging (stage_completion),
+  banked at scan49_run3.log, the planted
+  control reading 1 and 1 before the
+  tree was trusted, named here in this
+  item's own text; the completion commit
+  carries this item's full account and
+  the WW-277 repair alone, CONTRACT.md
+  alone in the tree. Storefront item 3
+  stands verified at this round's own
+  hand in its three homes, and the three
+  homes no longer agree: the repository
+  description read through the API and
+  the Cargo.toml description field each
+  stand as the standing sentence whole
+  at 133 chars and byte-equal at the
+  lane's own compare, while README line
+  3 reads the docs baseline's own
+  sentence since pull request 85 landed
+  (tetlock appends each confession and
+  each graded outcome to a JSON Lines
+  record as an onrecord claim, and its
+  ledger, wall and tally views are
+  computed from that record on demand.),
+  the divergence stated here for the
+  owner's disposition and not repaired
+  by this round. WW-62's standing
+  instruction stands carried by name:
+  the storefront sentence was not
+  rewritten in this round either. The
+  round's environmental events stand
+  stated here as in WW-276: the
+  codespace start refused twenty-nine
+  times on the fleet's two-machine cap
+  before the machine started, with the
+  start's own tunnel handshake timeout
+  at the thirtieth attempt and the loop
+  stopped at the lane's hand with the
+  machine up; the service restart that
+  killed the base gate's local polling
+  driver after its nohup launch, the
+  gate completing inside the codespace
+  and its log recovered byte-verified at
+  the lane's hand; chain B launch 2
+  standing as a duplicate launched on
+  launch 1's false death report, run
+  concurrently with it and dead at its
+  pins stage on a surrogate credential
+  timeout; the codespace gate driver's
+  bank prefix repaired before any
+  launch, the copied driver standing at
+  the unsubstituted 48 form; the
+  happened probe's first run voided by a
+  splice defect in the probe's own grade
+  argv and re-run whole after repair;
+  and a disk quota refusal at the
+  closure step's banking (the shell's
+  closure-form copy refused with EDQUOT,
+  the local download caches cleared, the
+  copy landing whole, no bank lost).
