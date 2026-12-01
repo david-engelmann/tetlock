@@ -26358,3 +26358,154 @@ reviews, before the repair code).
   confessions field), the orders
   themselves matching the probe at every
   cell.
+
+
+- WW-313. WW-313. Round 56's closure
+  record: tetlock stands at 56 of 100
+  rounds, this round's items (WW-309 to
+  WW-313) appended to CONTRACT.md alone
+  over main at 66c22253, no README
+  change standing in the round and no
+  source change standing in the round.
+  This item carries in its own text the
+  slice head's step 0 account, the
+  round's environmental events, and the
+  round's negatives; the closure head's
+  and the final head's step 0 accounts
+  stand in this body and the gate report
+  (gate_report56.md), and WW-311's full
+  gate account stands substituted in the
+  completion, this item's final text
+  included. Step 0 at the slice head
+  (e9edc284), read at two polls with
+  every form banked whole under a
+  per-form filename carrying its poll
+  tag: the Trunk note (7317903228) stood
+  unedited at 403 chars at both polls
+  (trunk56_poll1.txt and
+  trunk56_poll2.txt), created
+  2026-12-01T16:37:05Z; the CodeRabbit
+  shell (7317909499) stood at 5,190
+  chars at the first poll
+  (shell56_poll1.txt), created
+  2026-12-01T16:37:19Z, and at 10,299
+  chars at the second
+  (shell56_poll2.txt), last edited
+  2026-12-01T16:40:28Z, in walkthrough
+  form at Merge Risk Low, no rate-limit
+  block standing in the shell at this
+  head; one review stands (6135663529,
+  COMMENTED, 3,812 chars, banked at
+  review56_6135663529_poll2.txt),
+  submitted against the slice head under
+  Run ID
+  76da0fb8-e11b-4254-913a-a45474ced5a6
+  in its run configuration, carrying one
+  finding at Minor in its one review
+  comment (4757530841, 2,297 chars on
+  CONTRACT.md, banked at
+  reviewcomment56_4757530841_poll2.txt):
+  WW-311 does not record the head-gate
+  result, the finding reading WW-311's
+  preliminary form, under which the head
+  gate stood owed; the finding stands
+  valid against that form and discharged
+  by the completion's substitution of
+  WW-311's full account, the repair
+  confined to the completion's
+  substitutions and the restored body,
+  none dismissed; no append of the
+  summary species stands at this head;
+  the head's check runs stood at seven
+  (the gate twice, CodeQL, CodeRabbit,
+  and Analyze for actions, python, and
+  rust), every one completed and
+  success. Step 0 at the closure head
+  and at the final head stands owed at
+  this item's writing; their accounts
+  stand in this body and the gate report
+  when they run, and the merge comment
+  stands owed until the final body
+  stands restored whole and re-read
+  equal. The round's environmental
+  events stand in full, each in its own
+  clause: the VIEWORDER56 probe's first
+  draft carried two source defects
+  corrected at the lane's hand before
+  its first run, a timestamp literal
+  written in a garbled form and the
+  astral cell's U+E000 action name
+  written as a literal character, the
+  banks unaffected; the probe's first
+  run refused its first ledger record on
+  both arms with the identical
+  id-derivation defect account, the lane
+  having minted four claims at their
+  logical indices rather than their
+  record positions, the claims standing
+  reminted at their record positions for
+  the probe's second run, which stands
+  byte-identical on both arms; three
+  expected-document readings stand
+  corrected from the arms' actual
+  documents during the vieworder56.py
+  driver's writing (ledger's ungraded
+  entries carry no outcome key and its
+  malformed list keys its strings as
+  reasons; wall's document omits the
+  held key when the list is empty, its
+  broke entries carry no confession
+  field, and its ungraded entries carry
+  no id; tally's document carries
+  by_state at all four states, a graded
+  count, and a by_grade object, and its
+  action rows carry no confessions
+  field), the orders themselves matching
+  the probe at every cell; the setup
+  pass's residual sweep corrected three
+  copied instruments before any launch
+  (cs_run_gate56.sh's four templated
+  header comment lines carrying the
+  prior round's bank-name forms, and
+  orderforms56.py's and
+  repeatforms56.py's copied docstring
+  probe citations naming probes in this
+  scratch where no banks stand, both
+  corrected to the probes' own banks in
+  Rounds 55's and 54's scratches,
+  verified standing there); and the
+  completion's staging script
+  (stage_completion56.py) carries Round
+  55's completion account in its
+  docstring (naming PR 108's review
+  6133213116 and its review comment
+  4755581635) while its code stands in
+  the generic block-replacement form,
+  the docstring standing to be rewritten
+  against this round's completion before
+  the script's first run. The round's
+  negatives stand in full: no codespace
+  start was refused at the account cap
+  and no SSH tunnel failure was met; no
+  chain and no gate so far has needed a
+  second launch; no other seat's
+  codespace was touched; no merge
+  comment stands posted by the lane
+  before the gate; no CodeRabbit comment
+  was argued with anywhere; no README
+  change stands in the round; storefront
+  item 3 stands DIVERGED, not repaired,
+  its canonical sentence standing as the
+  storefront owner's call; WW-62 stands
+  carried by name. The chain stands at
+  one commit as this item is written,
+  CONTRACT.md alone and carrying the
+  sign-off trailer: slice
+  e9edc284f446b5c5547cd436488fe7f2f1d00616
+  (tree
+  6bdd67c5d6330121c0038f072a46f832b5ef9ac7);
+  the closure and completion commits
+  stand owed, their SHAs and trees
+  standing in the gate report; the
+  CONTRACT records 56 of 100 at the
+  closure commit.
