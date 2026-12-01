@@ -25504,16 +25504,50 @@ reviews, before the repair code).
   repeat-form cells, and 23 order-form
   cells). Both arms agree on every cell.
 
-- WW-306. WW-306. THE GATE, PRELIMINARY.
-  The round's gates run in the
-  tetlock-build codespace
+- WW-306. WW-306. THE GATE. The round's
+  gates ran in the tetlock-build
+  codespace
   (tetlock-build-w4j4779gxwg29x57) under
   the rotation rule, its logs directory
   created by the gate launcher before
-  any launch. The start account counted
-  from its bank (cs_start55.log): one
-  start attempt (2026-12-01T13:18:21Z),
-  the codespace standing started at
+  any launch; no other seat's codespace
+  was touched. The gate banks on disk
+  stand named in this item's account,
+  each under its own name with its size:
+  cs_start55.log at 95 bytes,
+  cs_prepare55.log at 431 bytes,
+  cs_start_loop55_nohup.log at 9 bytes,
+  cs_clone55.log at 325 bytes,
+  cs_clone55_driver.log at 325 bytes,
+  csbase55_launch1_instant.txt at 21
+  bytes, csbase55_launch1_driver.log at
+  214 bytes,
+  csbase55_launch1_nohup_local.log at
+  zero bytes,
+  csbase55_launch2_instant.txt at 21
+  bytes, csbase55_launch2_driver.log at
+  398 bytes,
+  csbase55_launch2_nohup_local.log at
+  114 bytes, csbase55_launch2_status.txt
+  at 59 bytes, gate_base55_run1.log at
+  4,359 bytes, binary_base55.b64 at
+  2,688,256 bytes, binary_copyback55.err
+  at zero bytes, cs_head_manifest55.txt
+  at 2,202 bytes,
+  cs_head_manifest_local55.txt at 2,202
+  bytes, head55.tar.gz at 270,611 bytes,
+  cshead55_launch1_instant.txt at 21
+  bytes, cshead55_launch1_driver.log at
+  398 bytes,
+  cshead55_launch1_nohup_local.log at
+  114 bytes, cshead55_launch1_status.txt
+  at 59 bytes, gate_head55_run1.log at
+  4,358 bytes, cs_stop55.txt at 286
+  bytes, and survival55.json at 185
+  bytes. The start account counted from
+  its bank (cs_start55.log): one start
+  attempt (2026-12-01T13:18:21Z), the
+  codespace standing started at
   2026-12-01T13:18:46Z at the attempt's
   hand, no start refused at the account
   cap, no tunnel failure met. The
@@ -25565,25 +25599,39 @@ reviews, before the repair code).
   binary standing at 2,016,192 bytes at
   sha256 11326b45, end
   2026-12-01T13:24:48Z. The head gate
-  stands owed at this commit, run
-  against the closure tree in the same
-  codespace before the codespace stops;
-  its account stands substituted whole
-  at the completion, the stop's account
-  with it. The gate banks standing at
-  this commit stand named in this item
-  as they are named: cs_start55.log,
-  cs_prepare55.log, cs_clone55.log,
-  cs_clone55_driver.log,
-  csbase55_launch1_instant.txt,
-  csbase55_launch1_driver.log,
-  csbase55_launch1_nohup_local.log,
-  csbase55_launch2_instant.txt,
-  csbase55_launch2_driver.log,
-  csbase55_launch2_nohup_local.log,
-  csbase55_launch2_status.txt,
-  gate_base55_run1.log, and
-  binary_base55.b64.
+  ran against the closure tree
+  (185f69f0) transferred as a tarball
+  (head55.tar.gz) whose manifest read
+  matched the staging manifest file for
+  file (cs_head_manifest55.txt against
+  cs_head_manifest_local55.txt), at one
+  launch (cshead55_launch1_instant.txt
+  at 2026-12-01T14:30:28Z, its launch
+  standing exit 0 at
+  2026-12-01T14:31:26Z on
+  cshead55_launch1_status.txt), green
+  whole, its gate log
+  (gate_head55_run1.log) standing copied
+  back and verified byte for byte
+  against the codespace's own copy at
+  4,358 bytes at sha256 e6429fc0,
+  reading start 2026-12-01T14:30:37Z,
+  the registry configuration at 76 bytes
+  on its own line, FMT_EXIT 0,
+  CLIPPY_EXIT 0, TEST_EXIT 0, BUILD_EXIT
+  0, the tree's 31 tests (3 library, 28
+  integration) standing green, the
+  binary standing at 2,016,192 bytes at
+  sha256 11326b45, end
+  2026-12-01T14:30:44Z. The codespace
+  stopped at the head gate's finish
+  (cs_stop55.txt: the stop issued
+  2026-12-01T14:32:17Z at exit 0, the
+  codespace's state reading ShuttingDown
+  at the stop's hand and Shutdown at the
+  verification read
+  2026-12-01T14:33:03Z); it stands
+  stopped as this item is written.
 
 - WW-307. WW-307. ORDERFORMS55, this
   round's fresh surface: the order of
@@ -25655,22 +25703,96 @@ reviews, before the repair code).
   two arms agree on all 23 cells.
 
 
-- WW-308. WW-308. Round 55's closure, in
-  its slice form, holding the round's
-  weather, its negatives, and the
-  closure's own shape, with the step 0
-  account and the final head's gate
-  figures standing owed at the
-  completion. This item's final text
-  carries the round's full account, this
-  body's included; nothing in the
-  round's record stands outside the
-  texts this item names: the CONTRACT's
-  items WW-304 to WW-308, this body, and
-  the gate report (gate_report55.md).
-  The round's weather, each event in its
-  own clause: the base gate's first
-  launch faulted on the lane's own tree
+- WW-308. WW-308. Round 55's closure
+  record: tetlock stands at 55 of 100
+  rounds, this round's items (WW-304 to
+  WW-308) appended to CONTRACT.md alone
+  over main at 8943a23c, no README
+  change standing in the round and no
+  source change standing in the round.
+  This item's step 0 account covers step
+  0 at the closure head and at the final
+  head, each at its own hand. This
+  item's final text carries the round's
+  full account, this body's included;
+  nothing in the round's record stands
+  outside the texts this item names: the
+  CONTRACT's items WW-304 to WW-308,
+  this body, and the gate report
+  (gate_report55.md). Step 0 at the
+  closure head (185f69f0), read at two
+  polls with every form banked whole
+  under a per-form filename carrying its
+  poll tag: the CodeRabbit shell
+  (7314094418) stood at 13,178 chars at
+  both polls (shell55_poll1.txt and
+  shell55_poll2.txt byte-identical),
+  created 2026-12-01T14:20:34Z and last
+  edited 2026-12-01T14:27:01Z, in
+  walkthrough form at Merge Risk Low
+  with its Merge Risk line reading
+  previous review fb9df, carrying a
+  rate-limit notice block of 2,688 chars
+  banked verbatim at
+  ratelimit55_block.txt under Run ID
+  b363febd-db1f-42d2-9cbe-ff999e5775c7
+  in the notice's run configuration, the
+  notice stating the included allowance
+  spent and the next included review
+  available in 53 minutes at its
+  writing; the Trunk note (7314087537)
+  stood unedited at 403 chars at both
+  polls (trunk55_poll1.txt and
+  trunk55_poll2.txt), created
+  2026-12-01T14:20:19Z; one review
+  stands (6133213116, COMMENTED, 3,839
+  chars, banked at
+  review55_6133213116_poll1.txt and
+  review55_6133213116_poll2.txt),
+  submitted 2026-12-01T14:23:51Z against
+  the slice head fb9dfa7f under Run ID
+  a6cfb5f7-b5c2-4f7b-a073-3e166d5c2c27
+  in its run configuration, carrying one
+  finding at Minor in its one review
+  comment (4755581635, 2,362 chars on
+  CONTRACT.md, banked at
+  reviewcomment55_4755581635_poll1.txt
+  and
+  reviewcomment55_4755581635_poll2.txt):
+  the closure item reported as
+  discharged before it exists, the
+  finding reading WW-304's discharge
+  clause and the body's Summary against
+  the slice head's forms, under which
+  WW-308 stood owed; the finding stands
+  valid against those forms and
+  discharged by the closure commit's
+  append of this item with its event
+  clauses and by the completion's full
+  accounts and restored body, the repair
+  confined to the completion's
+  substitutions and the restored body,
+  none dismissed; CodeRabbit's summary
+  append stood in the body at 528 chars,
+  banked whole at summary_append55.txt,
+  and stands absent from the restored
+  body; the head's check runs stood at
+  seven (the gate twice, CodeQL,
+  CodeRabbit at neutral, and Analyze for
+  actions, python, and rust), every one
+  completed and success but CodeRabbit's
+  neutral. Step 0 at the final head
+  stands owed at this item's writing,
+  the completion commit standing
+  unpushed as it is written; its account
+  stands in this body and the gate
+  report when it runs, and the merge
+  comment stands owed until the final
+  body stands restored whole and re-read
+  equal. The round's environmental
+  events stand in full, each in its own
+  clause: the base gate's first launch
+  faulted on the lane's own tree
   argument, the launch command's
   unquoted tilde expanding on this box
   to /home/hatch/tetlock-base55, a path
@@ -25724,33 +25846,55 @@ reviews, before the repair code).
   launch, the file's one remaining
   prior-round string standing as its
   5400-second poll deadline, not a round
-  figure; and the completion's staging
-  script carries the prior round's
-  completion account in its docstring,
-  standing to be rewritten against this
-  round's completion before its first
-  run at the completion staging. The
-  round's negatives stand in full: no
-  codespace start was refused at the
-  account cap and no SSH tunnel failure
-  was met; no other seat's codespace was
-  touched; no merge comment stands
-  posted by the lane before the gate; no
-  CodeRabbit comment was argued with
-  anywhere; no README change stands in
-  the round; storefront item 3 stands
-  DIVERGED, not repaired, its canonical
-  sentence standing as the storefront
-  owner's call; WW-62 stands carried by
-  name. The closure's own shape: a chain
-  of three commits on refine/ww-round55
-  from main 8943a23c, each CONTRACT.md
-  alone and carrying the sign-off
-  trailer, the CONTRACT recording 55 of
-  100 at this closure commit, the
-  completion substituting WW-306's full
-  account and this item's full text, the
-  final body restored whole and re-read
-  equal, and the round's one merge
-  comment standing owed until the final
-  body stands restored.
+  figure; the lane's first closure
+  staging ran a duplicate append of
+  WW-308 against the closure tree
+  stage55.py had already staged whole,
+  refused by the append script's own
+  guard, the staged closure standing
+  unharmed; the closure push's own
+  completion report was lost to a
+  verification failure at the harness,
+  the lane reading the remote branch
+  firsthand and confirming the closure
+  commit, its parent, its tree, and its
+  message before proceeding, and not
+  re-running the push; and the
+  completion's staging script
+  (stage_completion55.py) carried the
+  prior round's completion account in
+  its docstring (naming PR 106's review
+  6131156598, in a hybrid whose tail
+  already claimed the rewrite) while its
+  code stood in the generic
+  block-replacement form, the docstring
+  standing rewritten against this
+  round's completion before the script's
+  first run. The round's negatives stand
+  in full: no codespace start was
+  refused at the account cap and no SSH
+  tunnel failure was met; no other
+  seat's codespace was touched; no merge
+  comment stands posted by the lane
+  before the gate; no CodeRabbit comment
+  was argued with anywhere; no README
+  change stands in the round; storefront
+  item 3 stands DIVERGED, not repaired,
+  its canonical sentence standing as the
+  storefront owner's call; WW-62 stands
+  carried by name. The chain stands at
+  three commits, each CONTRACT.md alone
+  and carrying the sign-off trailer:
+  slice
+  fb9dfa7fb61a99e14bc3fea12a42fb911b666cdd
+  (tree
+  729c05c4026753ef24f6599426535cfd3558e8db),
+  closure
+  185f69f0d07eda4a4f0727d0d0afee8d9b235fe3
+  (tree
+  a785cb0034ed132724c551cdaeb4616dcdf7cbf0),
+  and the completion standing owed at
+  this item's writing, its SHA and tree
+  standing in the gate report; the
+  CONTRACT records 55 of 100 at the
+  closure commit.
