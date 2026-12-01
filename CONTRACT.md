@@ -24797,21 +24797,20 @@ reviews, before the repair code).
   divergence stands on any celled
   surface at this round.
 
-- WW-301. WW-301. The gate item in its
-  preliminary form, written at the
-  slice, holding the base gate's figures
-  and naming the head gate as owed at
-  the closure. The gate banks on disk in
-  this scratch stand named in this
-  item's account; a bank a later stage
-  creates is named in the account of
-  that stage, in WW-303 and the body.
-  The codespace stands started under the
-  rotation rule for the base gate: the
-  start loop's bank (cs_start54.log)
-  stands at one attempt (start attempt 1
-  banked 2026-12-01T11:23:35Z, the
-  codespace standing started at
+- WW-301. WW-301. The gate stands run
+  whole in the tetlock-build codespace
+  at the base and closure trees. The
+  gate banks on disk in this scratch
+  stand named in this item's account; a
+  bank a later stage creates is named in
+  the account of that stage, in WW-303
+  and the body. The codespace stands
+  started under the rotation rule for
+  the base gate: the start loop's bank
+  (cs_start54.log) stands at one attempt
+  (start attempt 1 banked
+  2026-12-01T11:23:35Z, the codespace
+  standing started at
   2026-12-01T11:23:57Z), no cap refusal
   and no tunnel failure standing at the
   start this round; the prepare bank
@@ -24833,15 +24832,16 @@ reviews, before the repair code).
   2026-12-01T11:30:38Z on
   csbase54_launch1_instant.txt, its
   driver log at
-  csbase54_launch1_driver.log): its log
-  (gate_base54_run1.log, start
-  2026-12-01T11:30:50Z, the registry
-  configuration file at 76 bytes on the
-  run's own log line) reads FMT_EXIT 0,
-  CLIPPY_EXIT 0, TEST_EXIT 0, and
-  BUILD_EXIT 0 with 31 tests passing (3
-  library, 28 integration) and the
-  binary at 2,016,192 bytes with sha256
+  csbase54_launch1_driver.log at 398
+  bytes): its log (gate_base54_run1.log,
+  start 2026-12-01T11:30:50Z, the
+  registry configuration file at 76
+  bytes on the run's own log line) reads
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT
+  0, and BUILD_EXIT 0 with 31 tests
+  passing (3 library, 28 integration)
+  and the binary at 2,016,192 bytes with
+  sha256
   11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
   ending 2026-12-01T11:31:17Z, the log
   copied back at 4,359 bytes with sha256
@@ -24850,14 +24850,45 @@ reviews, before the repair code).
   byte, and the launch standing exit 0
   at 2026-12-01T11:32:06Z
   (csbase54_launch1_status.txt). The
-  head gate stands owed at the closure
-  head at this writing; its full text
-  replaces this item at the completion,
-  and the codespace stands stopped the
-  moment the head gate finishes, its
-  stop banked and its state verified
-  after, no other seat's codespace
-  touched.
+  head tree stands transferred to the
+  codespace as a tarball over the SSH
+  session at 263,721 bytes and
+  manifest-verified file for file at the
+  transfer, 26 manifest lines standing
+  matched (the prep script banks no log
+  of its own; its match line stood in
+  the run's output at the lane's hand).
+  The head gate stands green whole at
+  its first and only launch on the
+  staged closure tree (instant
+  2026-12-01T12:20:08Z on
+  cshead54_launch1_instant.txt, its
+  driver log at
+  cshead54_launch1_driver.log at 398
+  bytes): its log (gate_head54_run1.log,
+  start 2026-12-01T12:20:22Z, the
+  registry configuration file at 76
+  bytes on the run's own log line) reads
+  FMT_EXIT 0, CLIPPY_EXIT 0, TEST_EXIT
+  0, and BUILD_EXIT 0 with the same 31
+  tests passing and the binary identical
+  at 2,016,192 bytes with sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
+  ending 2026-12-01T12:20:28Z, the log
+  copied back at 4,358 bytes with sha256
+  4109272adb7a8029123a7e7ea0760c1e268f2f7a44f988d79bbf5a0a6017ea3e
+  matching the remote figure byte for
+  byte, and the launch standing exit 0
+  at 2026-12-01T12:21:21Z
+  (cshead54_launch1_status.txt). The
+  codespace stands stopped at the head
+  gate's finish under the rotation rule
+  (gh codespace stop issued
+  2026-12-01T12:22:23Z, exit 0 at
+  2026-12-01T12:22:28Z, its state read
+  back as ShuttingDown at the read,
+  banked at cs_stop54.txt), and no other
+  seat's codespace was touched.
 
 - WW-302. WW-302. REPEATFORMS54, this
   round's fresh surface: the repeated
@@ -24944,75 +24975,142 @@ reviews, before the repair code).
 
 
 - WW-303. WW-303. Round 54's closure
-  record, in its slice form, holding the
-  round's weather, its negatives, and
-  the closure's own shape, with the step
-  0 account and the final head's gate
-  figures standing owed at this writing
-  and landing in this item's final text
-  at the completion. The round's events
-  stand as follows, each in its own
-  clause. The setup pass's residual
-  sweep found four templated header
-  comment lines in cs_run_gate54.sh
-  carrying the prior round's launch and
-  run forms, corrected at the lane's
-  hand before any launch, the header
-  standing at zero residual prior-round
-  figures after the correction. The
-  completion staging script stands
-  copied with the prior round's
-  completion-repair account in its
-  docstring, naming the prior round's
-  review comment, and stands rewritten
-  against this round's own completion
-  before its first run at the
-  completion. Chain B's first launch
-  failed at the pins stage on a 401 Bad
-  credentials answer from the GitHub
-  API, its stage log since overwritten
-  by the relaunch, the pins log standing
-  as a per-launch overwrite bank, the
-  failure's standing banks its driver
-  log and status bank; a diagnostic
-  rate-limit read at the lane's hand
-  answered normally, and no figure from
-  the failed launch stands counted
-  anywhere. The codespace start took one
-  attempt, no cap refusal and no tunnel
-  failure standing at the start. A
-  runtime service restart killed chain
-  A's first launch mid-run after its
-  differential launched, leaving no
-  status bank and its driver log at zero
-  bytes, and killed one of the lane's
-  own shell calls with it; the lane
-  itself survived the restart and every
-  bank written before it read back whole
-  after it. Chain A's second launch ran
-  its differential slow under the box's
-  load, weather and no fault. The
-  round's negatives stand in full: no
-  source change rides the round; no
-  README change rides the round; no
-  codespace start refusal and no tunnel
-  failure stands; no EDQUOT refusal
-  stands at any stage at this writing;
-  no pins divergence stands, the second
-  capture matching the banked manifest;
-  no lane death stands this round, the
-  lane surviving the restart that killed
-  its chain launch; and no divergence
-  stands on any celled surface. The
-  closure's shape stands as follows: the
-  items stand appended to CONTRACT.md
-  alone, the staged head's recursive
-  tree diff against current main naming
+  record: tetlock stands at 54 of 100
+  rounds, this round's items (WW-299 to
+  WW-303) appended to CONTRACT.md alone
+  over main at 049bb29c, no README
+  change standing in the round and no
+  source change standing in the round.
+  This item's step 0 account covers step
+  0 at the closure head only; the final
+  head's account stands in the body's
+  step 0 section and the owner
+  completion record. At the closure head
+  (3790b0fa), step 0 stands as follows.
+  The Trunk note (comment 7310905744,
+  created 2026-12-01T12:16:47Z) stands
+  in queue form at 403 chars, unedited,
+  banked whole at trunk54_poll1.txt.
+  CodeRabbit's shell (comment
+  7310910413, created
+  2026-12-01T12:16:58Z) stands at 8,796
+  chars settled at both polls, banked
+  whole per poll under distinct
+  filenames (shell54_poll1.txt and
+  shell54_poll2.txt, the two banks
+  byte-identical, last edited
+  2026-12-01T12:21:30Z), in walkthrough
+  form: its walkthrough carries the
+  round's changes as one summary
+  paragraph and one changes row group
+  (Round 54 records), no Run ID line
+  standing in this shell's own form, its
+  Merge Risk standing at Low up to
+  3790b, and its pre-merge checks
+  standing at 4 passed (the Description
+  check, the Title check, the Linked
+  Issues check, and the Out of Scope
+  Changes check; the Title check
+  passing, reading the title as naming
+  the round and the work-item range).
+  One review stands at this head
+  (6131156598, COMMENTED, 4,736 chars,
+  banked at review54_6131156598.txt)
+  carrying the run's Run ID
+  (d442940a-c698-4272-9c69-2bec03134278)
+  and two findings as additional
+  comments, and no review comments stand
+  at this head. The first finding
+  (Major) reads WW-301's preliminary
+  text against its owed head gate; it
+  stands valid against the preliminary
+  form and stands repaired in this
+  completion, WW-301's full account
+  standing in the preliminary text's
+  place, the repair confined to the
+  completion commit's WW-301
+  substitution. The second finding
+  (Minor) reads this item's closure form
+  marking step 0 as owed; it stands
+  valid against the closure form and
+  stands repaired in this completion,
+  this item's full account standing in
+  the closure form's place, the repair
+  confined to the completion commit's
+  WW-303 substitution. No other finding
+  stands at this head. Seven check runs
+  stand completed at this head, every
+  one success (CodeRabbit, CodeQL, gate
+  twice, and Analyze for rust, python,
+  and actions). The round's events stand
+  as follows, each in its own clause.
+  The setup pass's residual sweep found
+  four templated header comment lines in
+  cs_run_gate54.sh carrying the prior
+  round's launch and run forms,
+  corrected at the lane's hand before
+  any launch, the header standing at
+  zero residual prior-round figures
+  after the correction. The completion
+  staging script stood copied with the
+  prior round's completion-repair
+  account in its docstring, naming the
+  prior round's review comment, and
+  stands rewritten against this round's
+  own completion before its first run.
+  Chain B's first launch failed at the
+  pins stage on a 401 Bad credentials
+  answer from the GitHub API, its stage
+  log since overwritten by the relaunch,
+  the pins log standing as a per-launch
+  overwrite bank, the failure's standing
+  banks its driver log and status bank;
+  a diagnostic rate-limit read at the
+  lane's hand answered normally, and no
+  figure from the failed launch stands
+  counted anywhere. The codespace start
+  took one attempt, no cap refusal and
+  no tunnel failure standing at the
+  start. A runtime service restart
+  killed chain A's first launch mid-run
+  after its differential launched,
+  leaving no status bank and its driver
+  log at zero bytes, and killed one of
+  the lane's own shell calls with it;
+  the lane itself survived the restart
+  and every bank written before it read
+  back whole after it. Chain A's second
+  launch ran its differential slow under
+  the box's load, weather and no fault.
+  The head tree's transfer script banked
+  no log of its own, its manifest match
+  standing in its run's output at the
+  lane's hand, as WW-301's account
+  states. The round's negatives stand in
+  full: no source change rides the
+  round; no README change rides the
+  round; no codespace start refusal and
+  no tunnel failure stands; no EDQUOT
+  refusal stands at any stage; no pins
+  divergence stands, the second capture
+  matching the banked manifest; no lane
+  death stands this round, the lane
+  surviving the restart that killed its
+  chain launch; no poll false delivery
+  stands, the closure head's shell
+  standing byte-identical at both polls;
+  and no divergence stands on any celled
+  surface. The closure's shape stands as
+  follows: the staged head's recursive
+  tree diff against current main named
   CONTRACT.md alone at each push, every
   commit carrying the standing sign-off
   trailer, every push made through the
   Git Data API with the complete file
   list and its pushed tree asserted
   equal to the staged tree blob for
-  blob, and the CONTRACT recording 54 of
-  100 at the closure.
+  blob, the codespace stopped at the
+  head gate's finish as WW-301's account
+  states, and step 0 at the final head
+  riding into Round 55's read-back item
+  in the remedy's form.
