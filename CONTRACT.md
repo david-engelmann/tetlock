@@ -28311,21 +28311,97 @@ reviews, before the repair code).
   the closure append, WW-328 not yet
   standing drafted, and the closure
   stands re-staged with the item
-  drafted. Step 0 at the round's heads
-  stands as follows. STEP0PASSAGE The
-  round's negatives stand in full: the
-  codespace gate never ran and no local
-  fallback gate was run in its place; no
-  README change and no source change
-  stand in this round; storefront item 3
-  stands DIVERGED and not repaired;
-  WW-62 stands carried; and no finding
-  stands dismissed silently anywhere in
-  this round, any dismissal standing to
-  carry its one-line reason in the gate
-  report. This item states the round's
-  closure and its events in its own
-  text; the gate's bank naming stands in
-  WW-326 scoped to the banks it names,
-  and the regression's launches stand
-  stated in WW-325.
+  drafted. The completion staging script
+  stood in this round's one-substitution
+  form at this lane's reading before its
+  first run, its docstring's presumption
+  that no CodeRabbit review stands at
+  the slice or closure heads verified
+  true at the polls below. CodeRabbit
+  posted no review at the slice head or
+  at the closure head, so no finding
+  stands to disposition at either head
+  and none stands dismissed. Step 0 at
+  the slice head (734ae2e3): the Trunk
+  note (7333393120, created
+  2026-12-02T02:58:31Z) stands unedited
+  at 403 chars at both polls, its text
+  banked whole at every poll under the
+  restored per-form banking
+  (trunk59_slice_poll1.txt and
+  trunk59_slice_poll2.txt,
+  byte-identical); CodeRabbit's shell
+  (7333396153, created
+  2026-12-02T02:58:42Z) stands at 5,190
+  chars in progress at the first poll
+  (shell59_slice_poll1.txt) and settled
+  at 10,960 chars at the second
+  (shell59_slice_poll2.txt, last edited
+  2026-12-02T03:00:05Z), in walkthrough
+  form, Merge Risk Minimal, its labeled
+  Run ID line reading
+  1ac6961f-6c08-4b8e-bcef-5df1ffdf480a,
+  no rate-limit block standing in it; no
+  review and no review comments stand at
+  this head; the body stands read at
+  both polls (prbody59_slice_poll1.txt
+  at 18,925 chars, equal to the composed
+  body with no append standing, and
+  prbody59_slice_poll2.txt at 19,391
+  chars), CodeRabbit's summary append
+  standing at the body's end at 466
+  chars in the second read (banked whole
+  at summary_append59.txt), landed with
+  the shell's settled form; seven check
+  runs stand completed at this head,
+  every one success. Step 0 at the
+  closure head (b8b6cd4d): the Trunk
+  note stands unedited at 403 chars at
+  both polls, banked whole at
+  trunk59_closure_poll1.txt and
+  trunk59_closure_poll2.txt; the shell
+  stands at 13,662 chars at both polls,
+  byte-identical
+  (shell59_closure_poll1.txt and
+  shell59_closure_poll2.txt, last edited
+  2026-12-02T03:07:19Z), carrying two
+  labeled Run ID lines, this head's
+  2db0e8f9-e669-48d7-b630-f4fab02ffd88
+  and the slice head's
+  1ac6961f-6c08-4b8e-bcef-5df1ffdf480a,
+  and a rate-limit block (banked whole
+  at ratelimit59_block.txt, 2,688 chars)
+  stating the review limit reached with
+  the next included review available in
+  51 minutes, so CodeRabbit stands rate
+  limited at this head and no re-review
+  of the closure commit stands; no
+  review and no review comments stand at
+  this head; the body stands read at
+  both polls byte-identical at 19,391
+  chars (prbody59_closure_poll1.txt,
+  prbody59_closure_poll2.txt), the
+  summary append standing in it in its
+  slice form at 466 chars; seven check
+  runs stand completed at this head,
+  every one success but CodeRabbit
+  neutral. The round's negatives stand
+  in full: the codespace gate never ran
+  and no local fallback gate was run in
+  its place; no README change and no
+  source change stand in this round;
+  storefront item 3 stands DIVERGED and
+  not repaired; WW-62 stands carried;
+  and no finding stands dismissed
+  silently anywhere in this round, no
+  dismissal standing anywhere in it.
+  This item states the round's closure,
+  its events, and step 0 at the slice
+  and closure heads in its own text; the
+  final head's step 0 account stands in
+  the body's Step 0 section, completed
+  at the final re-patch from this
+  round's poll banks; the gate's bank
+  naming stands in WW-326 scoped to the
+  banks it names, and the regression's
+  launches stand stated in WW-325.
