@@ -28213,3 +28213,119 @@ reviews, before the repair code).
   week-date spellings land, instant
   spellings refuse, at both edges of
   each class as celled above.
+
+
+- WW-328. WW-328. Round 59 closes.
+  WW-324 reads Round 58 back whole and
+  discharges it in the remedy's form,
+  the final head's step 0 account with
+  the append's three forms and the
+  shell's Run ID forms stated from their
+  banks, the gate's resolution in one
+  line with its banks, the three
+  verdicts one line each, item 3
+  DIVERGED, and WW-62 carried. WW-325
+  stands the standing regression at 387
+  cells, all green: chain B at one
+  launch completing at exit 0; chain A
+  at one launch completing at exit 0,
+  the differential at cases 98, steps
+  591, failures 0; and the gated chain
+  at two launches, launch 1 dying at its
+  argument assertion on this lane's own
+  stage-less invocation and launch 2
+  completing at exit 0 with all thirteen
+  stages green. WW-326 stands the
+  codespace gate environment-blocked and
+  never run, this round's one start
+  probe refused under the HTTP 402
+  billing disallowance, the gate item's
+  naming scoped to the banks it names,
+  and the merge verdict standing on
+  hosted green on the exact head under
+  the Actions-first rule. WW-327 cells
+  the Round 58 red team's fourteen
+  uncelled shapes in the standing
+  dueboundary and atforms surfaces and
+  cells DATEFORMS59, the wall command's
+  --date argument's own spelling forms,
+  at 25 cells on both arms. The CONTRACT
+  records 59 of 100. The round's events
+  stand as follows, each in its own
+  clause. The fresh surface DATEFORMS59
+  stood proposed in progress.md before
+  any probe ran, and no --date spelling
+  was run at any hand before the
+  proposal stood written. The setup pass
+  copied the chain instruments from the
+  start, Round 58's setup omission not
+  repeated, and chains B and A each
+  completed at one launch. The residual
+  sweep applied eight fixes the setup
+  substitution list did not carry, each
+  asserted at its count in
+  fix59_sweep.py. The DATEFORMS59 probes
+  agreed on every reading on both arms,
+  and the driver's first smoke run
+  failed five cells on both arms alike
+  on two drafting errors of this lane's,
+  the expected ungraded entry carrying a
+  confession key wall does not render
+  and the empty refusal's expected
+  wording omitting the space after its
+  comma; both stand corrected from the
+  oracle's wall.py and the banked
+  refusal, and the second smoke run
+  stands at 25 of 25. The gated chain's
+  launch 1 died at gated59.py's argument
+  assertion on this lane's stage-less
+  invocation of its launcher, no stage
+  having run, and its launch 2 completed
+  green whole. Chain A's launch driver
+  log stands at zero bytes and counts
+  nowhere, its outcome standing on its
+  status bank and the differential's
+  proof log. Two terminal-result
+  deliveries reached this lane during
+  the chains' runs claiming completions
+  the banks did not hold, the combined
+  chain exec delivered as completed with
+  Round 58's figures while its process
+  stood still running and the gated
+  launch 2 exec delivered as completed
+  at thirteen stages while its driver
+  log stood at six; no outcome in this
+  round stands on a delivery, each
+  standing on its banks read at this
+  lane's hand, and neither process was
+  re-run. The codespace start probe
+  stood refused under the billing
+  disallowance at the round's gate, as
+  WW-326 records. The first slice push
+  attempt died on a credential-surrogate
+  timeout; the branch ref stood read
+  back at the parent 2c95dc17 before the
+  one re-push, which landed the slice at
+  734ae2e3. The staging script's first
+  run staged the slice and asserted at
+  the closure append, WW-328 not yet
+  standing drafted, and the closure
+  stands re-staged with the item
+  drafted. Step 0 at the round's heads
+  stands as follows. STEP0PASSAGE The
+  round's negatives stand in full: the
+  codespace gate never ran and no local
+  fallback gate was run in its place; no
+  README change and no source change
+  stand in this round; storefront item 3
+  stands DIVERGED and not repaired;
+  WW-62 stands carried; and no finding
+  stands dismissed silently anywhere in
+  this round, any dismissal standing to
+  carry its one-line reason in the gate
+  report. This item states the round's
+  closure and its events in its own
+  text; the gate's bank naming stands in
+  WW-326 scoped to the banks it names,
+  and the regression's launches stand
+  stated in WW-325.
