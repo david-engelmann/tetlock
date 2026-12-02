@@ -29281,7 +29281,6 @@ reviews, before the repair code).
   form, whose failure and landing forms
   disagree as celled.
 
-
 - WW-338. Round 61 closes. WW-334 reads
   Round 60 back whole and discharges it
   in the remedy's form, the final head's
@@ -29397,24 +29396,115 @@ reviews, before the repair code).
   2026-12-02T18:15:36Z behind other
   lines' slot holds, its chain starting
   at 2026-12-02T18:23:09Z, as WW-335
-  records. Step 0 at the round's heads
-  stands as follows. STEP0PASSAGE The
-  round's negatives stand in full: the
-  codespace gate never ran and no local
-  fallback gate was run in its place; no
-  README change and no source change
-  stand in this round; storefront item 3
-  stands DIVERGED and not repaired;
-  WW-62 stands carried; CodeQL run
+  records. The closure commit stands
+  pushed before the PR's creation, PR
+  120 standing created at the closure
+  head (8c9458ee), the slice head
+  (e37c1eb4) standing superseded as the
+  branch's head before any step 0 hand
+  stood on it, and step 0 stands taken
+  at the closure and final heads, the
+  slice head carrying no step 0 account
+  against the standing per-head form.
+  The copied compose and
+  stage-completion scripts carried the
+  stale append_items60 import, found at
+  this lane's read of both scripts
+  before either ran and corrected to
+  append_items61 in both. The closure
+  head's first three polls stood before
+  the shell and the gate runs
+  registered, the shell standing created
+  some nine minutes after the PR, and
+  the head's account stands completed at
+  its fifth poll. Step 0 at the round's
+  heads stands as follows. Step 0 at the
+  closure head (8c9458ee): the Trunk
+  note (7355477801, created
+  2026-12-02T19:00:18Z) stands unedited
+  at 403 chars at every poll, its text
+  banked whole at trunk61_c1.txt through
+  trunk61_c5.txt; CodeRabbit's shell
+  (7355692523, created
+  2026-12-02T19:08:51Z) stands at 5,190
+  chars in progress at the fourth poll
+  (shell61_c4.txt), its labeled Run ID
+  line reading
+  9b358beb-fa64-484d-be6d-d0cf6e7462e8,
+  and settled at 8,584 chars at the
+  fifth (shell61_c5.txt, last edited
+  2026-12-02T19:13:12Z), in walkthrough
+  form, Merge Risk Low, carrying no Run
+  ID line, its identifiers standing as
+  checkbox identifiers; one review
+  stands at this head (6157177774,
+  COMMENTED, submitted
+  2026-12-02T19:12:56Z, banked whole at
+  review61_6157177774_c5.txt at 5,173
+  chars) carrying two actionable Minor
+  findings (review comment 4774590179,
+  banked whole at
+  reviewcomment61_4774590179_c5.txt at
+  2,279 chars, and review comment
+  4774590192, banked whole at
+  reviewcomment61_4774590192_c5.txt at
+  1,819 chars): the first, on WW-337's
+  NOWFORMS61 tally count, stands INVALID
+  against the driver's own cell table,
+  fourteen tally landings and three
+  tally refusals standing as its
+  seventeen tally cells and the -05:00
+  spelling standing celled at tally and
+  at ledger as two distinct cells in the
+  standing NF-C1 form, the driver's
+  asserted total standing at 36 in its
+  own passing run, and the finding
+  stands dismissed with its one-line
+  reason in the gate report, its
+  embedded agent-prompt boilerplate
+  dispositioned on its merits and not
+  followed; the second, on this item's
+  STEP0PASSAGE token, stands cured in
+  this completion by the round's own
+  staging device, this full form
+  carrying the account in the token's
+  place; the body stands read at every
+  poll (prbody61_c1.txt at 24,748 chars,
+  equal to the composed body with no
+  append standing, and prbody61_c4.txt
+  and prbody61_c5.txt at 25,235 chars),
+  CodeRabbit's summary append standing
+  at the body's end at 487 chars from
+  the fourth poll, banked whole at
+  summary_append61.txt, landed with the
+  shell's in-progress form; three check
+  runs stand in progress at the first
+  poll, four stand at the second and
+  third (the three Analyze runs success
+  and CodeQL queued), seven stand at the
+  fourth (the two gate runs success and
+  CodeRabbit in progress), and seven
+  stand at the fifth, six completed (the
+  two gate runs, the three Analyze runs,
+  and CodeRabbit, every one success) and
+  CodeQL standing queued. The round's
+  negatives stand in full: the codespace
+  gate never ran and no local fallback
+  gate was run in its place; no README
+  change and no source change stand in
+  this round; storefront item 3 stands
+  DIVERGED and not repaired; WW-62
+  stands carried; CodeQL run
   143608841676's final disposition
   stands unstated, the run standing
   queued at this round's read; and no
   finding stands dismissed silently
-  anywhere in this round, any dismissal
-  standing to carry its one-line reason
-  in the gate report. This item states
-  the round's closure and its events in
-  its own text; the gate's bank naming
-  stands in WW-336 scoped to the banks
-  it names, and the regression's
-  launches stand stated in WW-335.
+  anywhere in this round, the one
+  dismissal standing with its one-line
+  reason in the gate report. This item
+  states the round's closure and its
+  events in its own text; the gate's
+  bank naming stands in WW-336 scoped to
+  the banks it names, and the
+  regression's launches stand stated in
+  WW-335.
