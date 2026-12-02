@@ -27706,3 +27706,110 @@ reviews, before the repair code).
   landing the canonical control, the
   last occurrence governing), the stage
   standing at 29 cells.
+
+
+- WW-323. WW-323. Round 58 closes.
+  WW-319 reads Round 57 back whole and
+  discharges it, the gate's resolution
+  in one line with its banks, the three
+  verdicts one line each, and the
+  per-form banking restoration carried
+  at its (d). WW-320 stands the standing
+  regression at 346 cells, all green:
+  chain B at two launches, launch 1
+  dying at its pins stage on the setup
+  pass's missed instruments and launch 2
+  completing at exit 0; chain A at two
+  launches, launch 1's differential
+  stage exiting 127 on the same omission
+  and launch 2 completing at exit 0, the
+  differential at cases 98, steps 591,
+  failures 0; and the gated chain at one
+  launch with all twelve stages green.
+  WW-321 stands the base gate
+  environment-blocked and never run,
+  this round's one codespace start probe
+  refused under the HTTP 402 billing
+  disallowance, the chains standing
+  against the Round 56 codespace-built
+  base binary at sha256 11326b45 on
+  byte-identical code files, and the
+  merge verdict standing on hosted green
+  on the exact head under the
+  Actions-first rule. WW-322 cells
+  ATFORMS58, the --at argument's own
+  spelling forms at the two write
+  commands, at 17 cells on both arms,
+  and cells the Round 57 red team's
+  uncelled shapes in the standing
+  dueboundary, vieworder, and orderforms
+  surfaces. The round's events stand as
+  follows, each in its own clause.
+  Before the fresh surface's proposal
+  stood written, the lane read the five
+  subcommands' help text and ran four
+  --at spellings at confess in /tmp to
+  establish the surface stands
+  unmeasured and cellable; no cell rests
+  on those readings, and the surface's
+  own probe stands banked in this
+  round's scratch. The codespace start
+  probe stood refused under the billing
+  disallowance at the round's gate, as
+  WW-321 records. The ATFORMS58 probe
+  overturned the drafting assumption
+  that the space-separated and
+  missing-seconds spellings refuse, both
+  landing at both commands stored
+  verbatim, as WW-322 records. The
+  seating proposal's vieworder stage
+  count stands corrected from 28 to 29,
+  the extension carrying three cells, as
+  WW-322 records. The setup pass's
+  residual sweep corrected the copied
+  instruments before any launch (the
+  append_items57 imports in
+  compose_body58.py and
+  stage_completion58.py; the chain57a
+  bank names and the probe_chain57 and
+  probe_chainb57 bank names; the head57
+  tarball name in cs_head_prep58.sh; the
+  target suffixes in cs_gate58.sh and
+  gate58.sh; five driver banners
+  standing at the prior round's number;
+  and dueboundary58.py's probe citation
+  naming this scratch for a bank
+  standing in Round 57's), each verified
+  standing corrected after the edit. The
+  setup pass's file list missed four
+  chain instruments (pins58.py,
+  verify_pins58.py, oracle58.py,
+  run_differential58.sh), found at the
+  chains' first launches, as WW-320
+  records; copy58_missing.py copied the
+  four forward with two citation fixes,
+  and both chains relaunched to
+  completion. The poll instrument stands
+  written fresh this round with the
+  per-form comment banking restored, the
+  Trunk note's text banked whole at
+  every poll alongside the body, as
+  WW-319(d) records. The round's
+  negatives stand in full: the gate
+  never ran and no codespace started
+  this round; no merge comment stands
+  posted at this item's drafting; no
+  finding stands open against the port
+  at any measured cell; no README change
+  and no source change stands in this
+  round. Item 3 stands DIVERGED, not
+  repaired. WW-62 stands carried. The
+  CONTRACT records 58 of 100 with this
+  round. The lane does not merge. The
+  accounts in this item are scoped to
+  this item's own text: step 0 at the
+  slice and closure heads stands
+  assigned to this item's completion
+  form and to the body; the gate's banks
+  stand named in WW-321 and claimed no
+  wider.
