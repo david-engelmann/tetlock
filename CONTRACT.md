@@ -28586,43 +28586,49 @@ reviews, before the repair code).
   refusing), its week law restated in
   the measured form (a week spelling
   lands exactly when the named ISO week
-  stands in the named year; 2026 holds
-  53 ISO weeks, and 2026-12-28 stands at
-  2026-W53-1), discharging Round 59's
-  red team Minor in the surface's own
-  text; the 9999-W52 top edge celled at
-  DF-T1 to DF-T8, the landing side
-  (9999-12-25 and 9999-12-26 landing on
-  the 9999-W51 document, and 9999-W51
-  itself) and the failing side
-  (9999-12-27, 9999-12-28, 9999-12-31,
-  9999-W52, and 9999-W52-5, each exiting
-  1 with empty stdout on both arms, the
-  Rust arm's stderr empty and the Python
-  arm's an uncaught OverflowError
-  traceback through wall.py line 263
-  ending OverflowError: date value out
-  of range, neither arm producing the
-  refusal wording), discharging the red
-  team's Major in the surface's own
-  cells under the boundary-class celling
-  rule; and the first attack bank's
-  agreeing shapes celled at DF-A1 to
-  DF-A22 (the compact week forms 2026W38
-  and 2026W384 landing on the week's
-  document; the year-0000 spellings
-  refusing; 2026-W53-1 landing on
-  2026-W53; 2000-02-29 landing on
-  2000-W09 beside refusing 1900-02-29
-  and 2100-02-29; the ordinals, the
-  lowercase week markers, and the
-  misplaced-separator forms refusing;
-  2026-W54, 2021-W53, 2026-W00,
-  2026-W38-0, and 2026-W38-8 refusing)
-  with its confess controls at DF-C1 to
-  DF-C6 (the instant spellings landing
-  at confess --at and refusing at
-  confess --due with the words error,
+  stands in the named year, with the
+  range exception celled at DF-T4 to
+  DF-T8: the final week of 9999 stands
+  in its year, and every spelling
+  selecting it fails in the measured
+  failure forms, that week's Sunday
+  passing the representable range's top;
+  2026 holds 53 ISO weeks, and
+  2026-12-28 stands at 2026-W53-1),
+  discharging Round 59's red team Minor
+  in the surface's own text; the
+  9999-W52 top edge celled at DF-T1 to
+  DF-T8, the landing side (9999-12-25
+  and 9999-12-26 landing on the 9999-W51
+  document, and 9999-W51 itself) and the
+  failing side (9999-12-27, 9999-12-28,
+  9999-12-31, 9999-W52, and 9999-W52-5,
+  each exiting 1 with empty stdout on
+  both arms, the Rust arm's stderr empty
+  and the Python arm's an uncaught
+  OverflowError traceback through
+  wall.py line 263 ending OverflowError:
+  date value out of range, neither arm
+  producing the refusal wording),
+  discharging the red team's Major in
+  the surface's own cells under the
+  boundary-class celling rule; and the
+  first attack bank's agreeing shapes
+  celled at DF-A1 to DF-A22 (the compact
+  week forms 2026W38 and 2026W384
+  landing on the week's document; the
+  year-0000 spellings refusing;
+  2026-W53-1 landing on 2026-W53;
+  2000-02-29 landing on 2000-W09 beside
+  refusing 1900-02-29 and 2100-02-29;
+  the ordinals, the lowercase week
+  markers, and the misplaced-separator
+  forms refusing; 2026-W54, 2021-W53,
+  2026-W00, 2026-W38-0, and 2026-W38-8
+  refusing) with its confess controls at
+  DF-C1 to DF-C6 (the instant spellings
+  landing at confess --at and refusing
+  at confess --due with the words error,
   due is not an ISO date; the plain date
   landing at both). NOWFORMS60, the
   --now argument's own spelling forms at
@@ -28657,7 +28663,6 @@ reviews, before the repair code).
   probes except the five top-edge
   failure spellings, whose failure forms
   disagree as celled at DF-T4 to DF-T8.
-
 
 - WW-333. WW-333. Round 60 closes.
   WW-329 reads Round 59 back whole and
@@ -28787,21 +28792,107 @@ reviews, before the repair code).
   and asserted at the closure append,
   WW-333 not yet standing drafted, and
   the closure stands re-staged with the
-  item drafted. Step 0 at the round's
-  heads stands as follows. STEP0PASSAGE
-  The round's negatives stand in full:
-  the codespace gate never ran and no
-  local fallback gate was run in its
-  place; no README change and no source
-  change stand in this round; storefront
-  item 3 stands DIVERGED and not
-  repaired; WW-62 stands carried; and no
-  finding stands dismissed silently
-  anywhere in this round, any dismissal
-  standing to carry its one-line reason
-  in the gate report. This item states
-  the round's closure and its events in
-  its own text; the gate's bank naming
-  stands in WW-331 scoped to the banks
-  it names, and the regression's
-  launches stand stated in WW-330.
+  item drafted. The completion staging
+  script stands rewritten before its
+  first run to a two-substitution form,
+  WW-332's law repair riding beside this
+  item's full form, its docstring
+  rewritten with it. Step 0 at the slice
+  head (964db8bf): the Trunk note
+  (7350920491, created
+  2026-12-02T15:47:21Z) stands unedited
+  at 403 chars at both polls, its text
+  banked whole at trunk60_s1.txt and
+  trunk60_s2.txt; CodeRabbit's shell
+  (7350925824, created
+  2026-12-02T15:47:33Z) stands at 5,190
+  chars in progress at the first poll
+  (shell60_s1.txt), its labeled Run ID
+  line reading
+  42f3ba80-a5e5-4140-abd0-57c0559d42a6,
+  and settled at 8,722 chars at the
+  second (shell60_s2.txt, last edited
+  2026-12-02T15:49:44Z), in walkthrough
+  form, Merge Risk Low, carrying no Run
+  ID line, its identifiers standing as
+  checkbox identifiers; one review
+  stands at this head (6154250411,
+  COMMENTED, submitted
+  2026-12-02T15:49:38Z, banked whole at
+  review60_6154250411_s2.txt at 4,595
+  chars) carrying one actionable Minor
+  finding (review comment 4772265192,
+  banked whole at
+  reviewcomment60_4772265192_s2.txt at
+  1,915 chars): the week law as WW-332
+  states it omits the celled top-edge
+  exception, the final week of 9999
+  standing in its year while every
+  spelling selecting it fails; the
+  finding stands VALID and repaired
+  confined in this completion, WW-332's
+  law sentence standing restated with
+  the range exception in the
+  completion's text and the driver's
+  docstring corrected with it, no cell
+  or disposition changed; the body
+  stands read at both polls
+  (prbody60_s1.txt at 17,919 chars,
+  equal to the composed body with no
+  append standing, and prbody60_s2.txt
+  at 18,350 chars), CodeRabbit's summary
+  append standing at the body's end at
+  431 chars in the second read (banked
+  whole at summary_append60.txt), landed
+  with the shell's settled form; six
+  check runs stand at the first poll,
+  the two gate runs success and the rest
+  in progress, and seven stand completed
+  at the second, every one success,
+  CodeQL the seventh. Step 0 at the
+  closure head (64142a27): the Trunk
+  note stands unedited at 403 chars at
+  every poll, banked whole at
+  trunk60_c1.txt and trunk60_c2.txt; the
+  shell stands at 11,424 chars at every
+  poll (shell60_c1.txt and
+  shell60_c2.txt, last edited
+  2026-12-02T15:54:37Z), carrying a
+  rate-limit block stating the review
+  limit reached with the next included
+  review available in 52 minutes and a
+  labeled Run ID line reading
+  513cfe8d-745d-4e3b-924a-a3c60f8489da,
+  so CodeRabbit stands rate limited at
+  this head and no re-review of the
+  closure commit stands; the slice
+  head's review and review comment stand
+  carried at their forms (4,595 and
+  1,915 chars, banked whole at
+  review60_6154250411_c1.txt and
+  reviewcomment60_4772265192_c1.txt);
+  the body stands read at 18,350 chars
+  at the closure polls
+  (prbody60_c1.txt), the summary append
+  standing in it in its slice form at
+  431 chars, its cure standing at the
+  body's re-patch whole at the final
+  head; seven check runs stand completed
+  at this head, every one success but
+  CodeRabbit neutral. The round's
+  negatives stand in full: the codespace
+  gate never ran and no local fallback
+  gate was run in its place; no README
+  change and no source change stand in
+  this round; storefront item 3 stands
+  DIVERGED and not repaired; WW-62
+  stands carried; and no finding stands
+  dismissed silently anywhere in this
+  round, any dismissal standing to carry
+  its one-line reason in the gate
+  report. This item states the round's
+  closure and its events in its own
+  text; the gate's bank naming stands in
+  WW-331 scoped to the banks it names,
+  and the regression's launches stand
+  stated in WW-330.
