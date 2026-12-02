@@ -27794,22 +27794,123 @@ reviews, before the repair code).
   per-form comment banking restored, the
   Trunk note's text banked whole at
   every poll alongside the body, as
-  WW-319(d) records. The round's
-  negatives stand in full: the gate
-  never ran and no codespace started
-  this round; no merge comment stands
-  posted at this item's drafting; no
-  finding stands open against the port
-  at any measured cell; no README change
-  and no source change stands in this
-  round. Item 3 stands DIVERGED, not
-  repaired. WW-62 stands carried. The
-  CONTRACT records 58 of 100 with this
-  round. The lane does not merge. The
-  accounts in this item are scoped to
-  this item's own text: step 0 at the
-  slice and closure heads stands
-  assigned to this item's completion
-  form and to the body; the gate's banks
-  stand named in WW-321 and claimed no
-  wider.
+  WW-319(d) records. CodeRabbit
+  re-rendered its summary append in the
+  body at the closure head, the append's
+  closure form at 648 chars (banked
+  whole at summary_append58_closure.txt)
+  superseding its slice form in the body
+  between the two heads, each head's
+  standing read from the body banked at
+  that head's polls. This script's
+  copied docstring for the completion
+  staging (stage_completion58.py)
+  narrated the prior round's completion
+  (its gate item's preliminary-to-full
+  substitution, its start loop's
+  termination, and its owed-gate
+  framing) at this lane's seating, and
+  its code stood in that
+  two-substitution form; the docstring
+  and the code stand rewritten against
+  this round's completion, one
+  substitution only (WW-323), before the
+  script's first run, WW-321's block
+  standing byte-identical between the
+  closure and the completion because the
+  gate item stood written in its full
+  form before the slice. CodeRabbit
+  posted no review at the slice head or
+  at the closure head, so no finding
+  stands to disposition this round and
+  none stands dismissed. Step 0 at the
+  slice head (45045b4b) stands as
+  follows: the Trunk note (7330809859,
+  created 2026-12-02T00:39:24Z) stands
+  unedited at 403 chars at both polls,
+  its text banked whole at
+  trunk58_slice_poll1.txt and
+  trunk58_slice_poll2.txt, the two banks
+  byte-identical; CodeRabbit's shell
+  (7330813449, created
+  2026-12-02T00:39:36Z) stands at 5,190
+  chars in progress at the first poll
+  (banked whole at
+  shell58_slice_poll1.txt) and settled
+  at 7,267 chars at the second poll
+  (banked whole at
+  shell58_slice_poll2.txt, last edited
+  2026-12-02T00:41:43Z), in walkthrough
+  form, its Run ID
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3
+  standing in its own run configuration,
+  no Merge Risk line and no rate-limit
+  block standing in it at this head; no
+  review and no review comments stand at
+  this head; the body stands read at
+  both polls under the append discipline
+  (banked at prbody58_slice_poll1.txt at
+  22,971 chars, equal to the composed
+  body with no append standing, and at
+  prbody58_slice_poll2.txt at 23,560
+  chars), CodeRabbit's summary append
+  standing at the body's end at 589
+  chars in the second read (banked whole
+  at summary_append58.txt), landed
+  between the two polls with the shell's
+  settled form; seven check runs stand
+  completed at this head, every one
+  success but CodeRabbit neutral. Step 0
+  at the closure head (fbbca736) stands
+  as follows: the Trunk note stands
+  unedited at 403 chars at both polls,
+  its text banked whole at
+  trunk58_closure_poll1.txt and
+  trunk58_closure_poll2.txt, the two
+  banks byte-identical; the shell stands
+  at 9,393 chars in progress at the
+  first poll (banked whole at
+  shell58_closure_poll1.txt, last edited
+  2026-12-02T00:47:25Z) and settled at
+  7,666 chars at the second poll (banked
+  whole at shell58_closure_poll2.txt,
+  last edited 2026-12-02T00:49:28Z), in
+  walkthrough form, its Run ID
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3
+  standing in its own run configuration,
+  no Merge Risk line and no rate-limit
+  block standing in it at this head; no
+  review and no review comments stand at
+  this head; the body stands read at
+  both polls (banked at
+  prbody58_closure_poll1.txt and
+  prbody58_closure_poll2.txt,
+  byte-identical at 23,619 chars),
+  CodeRabbit's summary append standing
+  in it in its re-rendered closure form
+  at 648 chars (banked whole at
+  summary_append58_closure.txt) and no
+  other append standing, the append
+  standing absent from the restored
+  final body; seven check runs stand
+  completed at this head, every one
+  success but CodeRabbit neutral. The
+  round's negatives stand in full: the
+  gate never ran and no codespace
+  started this round; no merge comment
+  stands posted at this item's drafting;
+  no finding stands open against the
+  port at any measured cell; no README
+  change and no source change stands in
+  this round. Item 3 stands DIVERGED,
+  not repaired. WW-62 stands carried.
+  The CONTRACT records 58 of 100 with
+  this round. The lane does not merge.
+  The accounts in this item are scoped
+  to this item's own text: step 0 at the
+  slice and closure heads stands in this
+  item and in the body; step 0 at the
+  final head stands in the body and the
+  gate report, not here; the gate's
+  banks stand named in WW-321 and
+  claimed no wider.
