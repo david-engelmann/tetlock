@@ -28657,3 +28657,151 @@ reviews, before the repair code).
   probes except the five top-edge
   failure spellings, whose failure forms
   disagree as celled at DF-T4 to DF-T8.
+
+
+- WW-333. WW-333. Round 60 closes.
+  WW-329 reads Round 59 back whole and
+  discharges it in the remedy's form,
+  the final head's step 0 account with
+  the Trunk note's merged form and the
+  shell's post-poll form byte-equal to
+  their banks, the append's absence from
+  the restored body, the owner's
+  closeout comment fault and its PATCH
+  repair, the gate's resolution in one
+  line with its bank, the three verdicts
+  one line each, item 3 DIVERGED, and
+  WW-62 carried. WW-330 stands the
+  standing regression at 440 cells plus
+  chain A standing apart, all green:
+  chain B at one launch completing at
+  exit 0; chain A re-run whole at its
+  third launch seating, the differential
+  at 98 cases, 591 steps, 0 failures,
+  its proof and status banked under the
+  names WW-325 cited; and the gated
+  chain at two launches, launch 1
+  exiting 1 at the driver's stage-name
+  assert on this lane's own wrong stage
+  name and launch 2 completing at exit 0
+  with all fourteen stages green. WW-331
+  stands the codespace gate
+  environment-blocked and never run,
+  this round's one start probe refused
+  under the HTTP 402 billing
+  disallowance, the gate item's naming
+  scoped to the banks it names, and the
+  merge verdict standing on hosted green
+  on the exact head under the
+  Actions-first rule. WW-332 cells the
+  9999-W52 top edge and the first attack
+  bank's agreeing shapes in DATEFORMS60
+  at 61 cells with the week law restated
+  in its measured form, and cells
+  NOWFORMS60, the --now argument's own
+  spelling forms at tally, at 17 cells.
+  The CONTRACT records 60 of 100. The
+  round's events stand as follows, each
+  in its own clause. The fresh surface
+  NOWFORMS60 stood proposed in
+  progress.md before any probe ran, and
+  no --now spelling was run at any hand
+  before the proposal stood written. The
+  setup pass copied the Round 59
+  instruments with the chain A banking
+  repaired in the copied launch and
+  runner scripts, the differential's log
+  and chain A's launch status standing
+  under the names WW-325 cited, and the
+  residual sweep corrected the target
+  suffixes in cs_gate60.sh and gate60.sh
+  and the append_items59 imports in
+  stage_completion60.py and
+  compose_body60.py, each found at this
+  lane's read of the copied scripts
+  before any of them ran. The codespace
+  start probe stood refused under the
+  billing disallowance at the round's
+  gate, as WW-331 records. The
+  dateforms60 driver's first smoke run
+  failed at its DF-L10 on the spelling
+  2026-257, its standing section
+  standing composed from a paraphrase of
+  the DATEFORMS59 docstring rather than
+  from that driver's own cell table
+  (dateforms60_smoke1.log); its standing
+  section stands rewritten from the
+  driver's own table in the standing
+  cells' own names, and its next three
+  smoke runs failed in its confess
+  helpers in sequence, on a stdout form
+  the command does not produce, on a
+  claim id derived at the wrong record
+  position, and on a due refusal wording
+  drafted from memory where the measured
+  wording stands in the probe bank
+  (dateforms60_smoke2.log,
+  dateforms60_smoke3.log, and
+  dateforms60_smoke4.log), its fifth run
+  passing whole at 61 cells
+  (dateforms60_smoke.log). Chain A's
+  first launch died in the build-slot
+  queue in the first service restart
+  window, its instant banked at
+  2026-12-02T11:48:15Z and its driver
+  log standing at zero bytes, the two
+  preserved at
+  chain60a_launch1_died_instant.txt and
+  chain60a_launch1_died_driver.log;
+  chain A's second launch died in the
+  queue in a second restart window, its
+  instant banked at 2026-12-02T13:50:58Z
+  and its driver log at zero bytes, the
+  two preserved at
+  chain60a_launch1_died2_instant.txt and
+  chain60a_launch1_died2_driver.log;
+  chain A's third launch queued about
+  twenty-eight minutes behind other
+  lanes' slot holds, its write probes
+  passed at 15:16:42Z and 15:17:02Z, and
+  the differential completed at
+  2026-12-02T15:21:19Z. The gated
+  chain's first launch left no bank at
+  all, its launcher dying with its
+  session before banking; its second
+  seating's launch 1 exited 1 at the
+  stage-name assert and its launch 2
+  completed green whole, as WW-330
+  records. The slice push's first two
+  invocations failed on this lane's
+  argument order before any API write,
+  and its third invocation's exec died
+  in a service restart with its outcome
+  uncertain; the branch ref stood read
+  back at 964db8bf with tree dc489e74
+  before any further step, the pushed
+  tree verified identical to the staging
+  tree blob for blob, and the push
+  stands not repeated. The staging
+  script's first run staged the slice
+  and asserted at the closure append,
+  WW-333 not yet standing drafted, and
+  the closure stands re-staged with the
+  item drafted. Step 0 at the round's
+  heads stands as follows. STEP0PASSAGE
+  The round's negatives stand in full:
+  the codespace gate never ran and no
+  local fallback gate was run in its
+  place; no README change and no source
+  change stand in this round; storefront
+  item 3 stands DIVERGED and not
+  repaired; WW-62 stands carried; and no
+  finding stands dismissed silently
+  anywhere in this round, any dismissal
+  standing to carry its one-line reason
+  in the gate report. This item states
+  the round's closure and its events in
+  its own text; the gate's bank naming
+  stands in WW-331 scoped to the banks
+  it names, and the regression's
+  launches stand stated in WW-330.
