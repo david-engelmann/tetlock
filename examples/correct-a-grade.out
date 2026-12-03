@@ -1,0 +1,46 @@
+
+$ tetlock confess record.jsonl --action migrate-orders --sentence "The orders table keeps every row and gains one nullable column." --due 2026-05-12 --at 2026-05-11T09:00:00Z --asserter agent --approval "change 41"
+claim-594d8a652130c1ab
+[exit 0]
+
+$ tetlock confess record.jsonl --action flush-cache --sentence "Read latency returns to normal within ten minutes." --due 2026-05-11 --at 2026-05-11T09:30:00Z --asserter agent --approval "change 42"
+claim-2e590ce1ee6a8517
+[exit 0]
+
+$ tetlock grade record.jsonl --confession claim-594d8a652130c1ab --grade held --happened "Row counts matched before and after." --at 2026-05-11T12:00:00Z --asserter operator --evidence check:rowcount-1
+claim-b3f0388fbfce7860
+[exit 0]
+
+$ tetlock grade record.jsonl --confession claim-594d8a652130c1ab --grade broke --happened "A trigger dropped soft-deleted rows during the copy." --at 2026-05-12T08:00:00Z --asserter operator
+error, confession claim-594d8a652130c1ab is already graded; a correction must supersede outcome claim-b3f0388fbfce7860
+[exit 1]
+
+$ tetlock grade record.jsonl --confession claim-594d8a652130c1ab --grade broke --happened "A trigger dropped soft-deleted rows during the copy." --at 2026-05-12T08:00:00Z --asserter operator --evidence audit:orders-diff --supersedes claim-b3f0388fbfce7860
+claim-7c64a3fd529cb449
+[exit 0]
+
+$ wc -l < record.jsonl
+4
+
+$ tetlock ledger --now 2026-05-12T12:00:00Z record.jsonl
+{
+  "confessions": [
+    {
+      "id": "claim-594d8a652130c1ab",
+      "action": "migrate-orders",
+      "sentence": "The orders table keeps every row and gains one nullable column.",
+      "due": "2026-05-12",
+      "grade": "broke",
+      "state": "graded"
+    },
+    {
+      "id": "claim-2e590ce1ee6a8517",
+      "action": "flush-cache",
+      "sentence": "Read latency returns to normal within ten minutes.",
+      "due": "2026-05-11",
+      "grade": null,
+      "state": "overdue"
+    }
+  ]
+}
+[exit 0]

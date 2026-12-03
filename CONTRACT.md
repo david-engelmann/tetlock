@@ -877,7 +877,7 @@ reviews, before the repair code).
   oracle, with the tetlock help text),
   extended in place. The goals-tree
   standing copy still carried the
-  pre-rename wallofwrong form, and the
+  pre-rename form, and the
   owner has canonicalized it from this
   round's harness. Before the pairing was
   traced, it reproduced 32 failures in a

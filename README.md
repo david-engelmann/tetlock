@@ -1,20 +1,49 @@
 # tetlock
 
-tetlock appends each confession and each graded outcome to a JSON Lines record as an onrecord claim, and its ledger, wall and tally views are computed from that record on demand.
-
 Before anything irreversible runs, the agent states in writing what it believes is about to happen. Then reality grades the sentence.
+
+tetlock appends each confession and each graded outcome to a JSON Lines record as an onrecord claim, and its ledger, wall and tally views are computed from that record on demand.
 
 Approvals in agent tools ask the wrong question. They show a command and ask whether it may run, and nobody can hold a command's consequences in their head at a glance. Tetlock asks for a confession instead. Before a destructive call runs, the agent states in one plain sentence what it believes is about to happen, and the operator approves the sentence. Later the outcome is graded against what actually happened. Tetlock grades predictions, onrecord keeps memories. A confession is an onrecord claim with a due date, and the ledger, the wall, and the tally are views computed from that record on every run, never a second store.
 
 ![ci](https://github.com/david-engelmann/tetlock/actions/workflows/ci.yml/badge.svg)
 
-## Run it
+## 30-second run
 
-From a clone, run one view over the sample record in the test fixtures. The first `cargo run` compiles the crate and its two pinned git dependencies. A view only reads the record, so the fixture is left as it was.
+From a clone, build once, then confess, grade and read the wall over a fresh record in a temporary directory. The first build compiles the crate and its two pinned git dependencies.
 
 ```sh
 git clone https://github.com/david-engelmann/tetlock.git
 cd tetlock
+cargo build --quiet
+rec="$(mktemp -d)/record.jsonl"
+./target/debug/tetlock confess "$rec" --action rotate-keys --sentence "Every client reconnects with the new key within the hour." --due 2026-03-04 --at 2026-03-02T08:00:00Z --asserter agent --approval "change 7"
+./target/debug/tetlock grade "$rec" --confession claim-b92f990b63a4a250 --grade broke --happened "Two batch workers kept the old key until they were restarted." --at 2026-03-03T10:00:00Z --asserter operator --evidence trace:rotate-run-2
+./target/debug/tetlock wall --date 2026-03-03 "$rec"
+```
+
+```text
+claim-b92f990b63a4a250
+claim-a2132c8cc3190838
+{
+  "week": "2026-W10",
+  "broke": [
+    {
+      "action": "rotate-keys",
+      "sentence": "Every client reconnects with the new key within the hour.",
+      "happened": "Two batch workers kept the old key until they were restarted.",
+      "outcome": "claim-a2132c8cc3190838"
+    }
+  ],
+  "ungraded": []
+}
+```
+
+In plain words: before rotating the keys, the agent confessed "Every client reconnects with the new key within the hour." The next day the operator graded that sentence broke, because two batch workers kept the old key until they were restarted. Each command prints the id of the claim it appended. Ids are derived from each claim's content and its position in the record, so the same commands print the same ids on every run. The wall for that week puts the broken sentence next to what happened.
+
+The tally view over the sample record in the test fixtures counts confessions by state and grade. A view only reads the record, so the fixture is left as it was.
+
+```sh
 cargo run --quiet -- tally --now 2026-01-09T00:00:00Z tests/fixtures/record_synthetic.jsonl
 ```
 
@@ -64,7 +93,8 @@ cargo run --quiet -- tally --now 2026-01-09T00:00:00Z tests/fixtures/record_synt
 ## Docs
 
 - [How tetlock works](docs/README.md) covers the record, the confession rule, grading and corrections, the states, the views and the exit codes.
-- [examples/](examples/README.md) has a script that runs every command against a fresh record, with the output of a real run.
+- [Design](docs/design.md) covers the problem, why it matters now, the mechanism, and what a run shows, with the commands that reproduce it.
+- [examples/](examples/README.md) has two scripts that run against a fresh record, each with the output of a real run.
 
 ## Install
 

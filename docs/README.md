@@ -68,5 +68,6 @@ A few inputs on which the Python reference implementation crashes exit 1 with no
 
 ## Further reading
 
-- [examples/](../examples/) has a script that runs every command against a fresh record, with its real output.
+- [design.md](./design.md) explains the problem tetlock addresses, why it matters now, the mechanism, and what a run shows, with the commands that reproduce it.
+- [examples/](../examples/README.md) has two scripts that run against a fresh record, each with the output of a real run.
 - The rustdoc for the library is built with `cargo doc --no-deps --open`.
