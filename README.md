@@ -93,7 +93,8 @@ cargo run --quiet -- tally --now 2026-01-09T00:00:00Z tests/fixtures/record_synt
 ## Docs
 
 - [How tetlock works](docs/README.md) covers the record, the confession rule, grading and corrections, the states, the views and the exit codes.
-- [examples/](examples/README.md) has a script that runs every command against a fresh record, with the output of a real run.
+- [Design](docs/design.md) covers the problem, why it matters now, the mechanism, and what a run shows, with the commands that reproduce it.
+- [examples/](examples/README.md) has two scripts that run against a fresh record, each with the output of a real run.
 
 ## Install
 
