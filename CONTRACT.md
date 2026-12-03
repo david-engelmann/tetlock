@@ -27914,3 +27914,1597 @@ reviews, before the repair code).
   gate report, not here; the gate's
   banks stand named in WW-321 and
   claimed no wider.
+
+
+- WW-324. WW-324 (read-back of Round 58,
+  PR 114, landed as squash 2c95dc17,
+  single parent 66ac5193, tree d03cdb88
+  identical to the final head b3fae100;
+  three commits on refine/ww-round58,
+  every commit CONTRACT.md alone: slice
+  45045b4b, closure fbbca736, completion
+  b3fae100; the body restored whole at
+  29,918 chars and standing at 35,694
+  chars with the owner's completion
+  record; the merge comment 7331370955
+  posted by the lane
+  2026-12-02T01:09:02Z; the owner's
+  landing comment 7332311722 standing at
+  1,121 chars): the final head's step 0
+  account stands discharged in this
+  line: the Trunk note 7330809859 stands
+  at its 114-char merged form, banked at
+  the red team's hand at
+  rt_comment_7330809859.txt in
+  ww58-reviews/rt and byte-equal at this
+  round's seating read; the shell
+  7330813449 stands at its 7,274-char
+  post-poll form, byte-equal at this
+  round's seating read to the lane's
+  post-poll bank
+  shell58_final_poll3.txt, its settled
+  form carrying the UUID
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3
+  exactly once as the autopilot block's
+  checkboxId and no labeled Run ID line;
+  the three in-progress shells each
+  carry a labeled Run ID line in their
+  own run-configuration blocks, the
+  slice head's
+  b6273383-76d4-47e8-89a9-ac485decc22b
+  in shell58_slice_poll1.txt, the
+  closure head's
+  d9030342-7955-4552-901e-447693b3fe08
+  in shell58_closure_poll1.txt, and the
+  final head's
+  36e4f7d8-bb9d-4da7-9bb4-cec9cad07093
+  in shell58_final_poll1.txt, each
+  verified at this round's hand against
+  its bank; the summary append's three
+  forms stand at 589 chars at the slice
+  head (summary_append58.txt), 648 chars
+  at the closure head
+  (summary_append58_closure.txt), and
+  624 chars at the final head
+  (summary_append58_final.txt), each
+  banked whole, standing in the poll
+  body reads, and absent from the
+  restored body at 29,918 chars, the
+  absence verified by containment at
+  this round's hand; CodeRabbit posted
+  no review at any head, so nothing
+  stands dispositioned or dismissed;
+  eight hosted check runs stand
+  completed at the final head (gate
+  twice success, CodeQL success, Analyze
+  rust, python, and actions success,
+  CodeRabbit neutral), the eighth named
+  as the Trunk Merge Queue (main) run,
+  verified at this round's hand in
+  pr114_checks_final_at59.json. The
+  gate's resolution stands in this line
+  with its banks: the codespace gate
+  never ran, one start probe at
+  2026-12-02T00:12:55Z refused on the
+  billing disallowance (HTTP 402,
+  cs_start_probe58.log at 346 bytes in
+  ww58-scratch), and the round closed on
+  hosted green on the exact head plus
+  the three reviews under the
+  Actions-first rule. The three verdicts
+  stand one line each: spec fidelity
+  APPROVE with no findings; standards
+  APPROVE WITHHELD on three Minors (the
+  Run ID form, the comparative
+  co-carriage claims, and the Verified
+  commands), its live-census checks
+  standing marked pending in its banked
+  report at ww58-reviews/standards.md
+  and covered across the spec and red
+  team axes, which verified those live
+  facts at their own hands; red team
+  APPROVE with no findings. Storefront
+  item 3 stands DIVERGED on tetlock, not
+  repaired: the repository description
+  and the Cargo.toml description field
+  stand byte-equal at the standing
+  133-char sentence, and README line 3
+  stands at the 178-char docs baseline
+  sentence, each verified at this
+  round's hand against the extracted
+  main tree. WW-62 stands carried.
+
+- WW-325. WW-325 (the standing
+  regression of Round 59): 387 cells,
+  all green, run against the Round 56
+  codespace-built base binary at sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
+  copied into this round's scratch and
+  re-hashed at this round's hand, on
+  byte-identical source (the extracted
+  main tree at ~/workspace/tetlock-r59,
+  26 files, every git identity
+  recomputed at fetch_base59.py). The
+  total stands as 10 pins cells and 2
+  pin tests on chain B and 375 gated
+  cells over thirteen stages on the
+  gated chain (battery 24, battery2 22,
+  sentence 38, class 18, whitespace 28,
+  outputforms 33, evidenceforms 36,
+  repeat 26, orderforms 29, vieworder
+  29, dueboundary 40, atforms 27,
+  dateforms 25). Chain B stands at one
+  launch: launch 1 green whole (its
+  window open after 2 probes at
+  2026-12-02T02:27:36Z; pins59 exit 0
+  with PINS59_EXIT 0 in pins59.log;
+  verify_pins59 exit 0 with SECOND
+  CAPTURE MATCHES BANK in
+  verify_pins59.log; oracle59 exit 0
+  with oracle verification complete in
+  oracle59.log; its status bank
+  chainb59_launch1_status.txt reading
+  exit 0 end 2026-12-02T02:39:50Z).
+  Chain A stands at one launch: launch 1
+  green (the differential on chain A at
+  cases 98, steps 591, failures 0 in
+  differential59_proof.log; its status
+  bank chain59a_launch1_status.txt
+  reading exit 0 end
+  2026-12-02T02:44:49Z; its launch
+  driver log chain59a_launch1_driver.log
+  stands at zero bytes and counts
+  nowhere). The gated chain stands at
+  two launches: launch 1 at exit 1,
+  dying at gated59.py's argument
+  assertion on this lane's own
+  stage-less invocation of
+  launch_gated59.sh (its driver log
+  gated59_launch1_driver.log at 381
+  bytes carrying the assertion; no stage
+  ran), and launch 2 green whole at
+  thirteen stages, every stage exit 0
+  (its status bank
+  gated59_launch2_status.txt reading
+  exit 0 end 2026-12-02T02:44:34Z; the
+  stage verdicts standing in
+  battery59.log, battery2_59.log,
+  sentence59.log, class59.log,
+  whitespace59.log, outputforms59.log,
+  evidenceforms59.log,
+  repeatforms59.log, orderforms59.log,
+  vieworder59.log, dueboundary59.log,
+  atforms59.log, and dateforms59.log).
+  Two terminal-result deliveries reached
+  this lane during the chains' runs
+  claiming completions the banks did not
+  hold (the combined chain B and chain A
+  exec delivered as completed with Round
+  58's figures while its process stood
+  still running, and the gated launch 2
+  exec delivered as completed at
+  thirteen stages while its driver log
+  stood at six); no chain outcome in
+  this item stands on a delivery, each
+  standing on its status file and stage
+  logs read at this lane's hand, and
+  neither process was re-run.
+
+- WW-326. WW-326 (the codespace gate of
+  Round 59): the gate item's naming
+  stands scoped to the banks it names,
+  each with its size, and claims no
+  more. One start probe of tetlock-build
+  (tetlock-build-w4j4779gxwg29x57)
+  stands run at 2026-12-02T02:30:29Z and
+  refused on the billing disallowance
+  (HTTP 402, probe exit 1 at
+  2026-12-02T02:30:34Z), banked at
+  cs_start_probe59.log at 346 bytes, the
+  probe script standing at
+  cs_start_probe59.sh at 770 bytes. The
+  codespace gate never ran: no base gate
+  and no head gate stand run in the
+  codespace, no codespace was created,
+  started, stopped, or touched beyond
+  the probe's own refused start attempt,
+  and the restart-killed local-build
+  route of Round 57 stands not repeated.
+  The unrun gate instruments stand named
+  with their sizes: gate59.sh at 2,000
+  bytes, cs_clone59.sh at 1,129 bytes,
+  cs_gate59.sh at 2,125 bytes,
+  cs_run_gate59.sh at 3,360 bytes, and
+  cs_head_prep59.sh at 1,372 bytes. The
+  merge verdict stands on hosted green
+  on the exact head plus the three
+  reviews under the Actions-first rule.
+
+- WW-327. WW-327 (the celled extensions
+  and the fresh surface):
+  dueboundary59.py stands extended from
+  34 cells to 40: the six century-seam
+  probes of rt_century58.out stand
+  celled as DB-C1 to DB-C6 (the flip law
+  at the century February edge at tally
+  and at ledger, with no 2100-02-29
+  standing; wall's week 2100-W08 holding
+  the broke outcome at its closing
+  Sunday and 2100-W09 holding the
+  ungraded confession at its opening
+  Monday), and the driver stands green
+  at 40 cells on both arms. atforms59.py
+  stands extended from 17 cells to 27:
+  the eight ATFORMS58 attack shapes of
+  rt_atforms58.out stand celled as AF-X1
+  to AF-X10 (the minutes-only offset at
+  confess and at grade, the fraction
+  with no seconds, the leap second
+  refusing on the split's own side, the
+  bare date at grade, the
+  space-separated form with an offset,
+  the pre-epoch instant at confess and
+  at grade, the lowercase z inside an
+  instant spelling for --due at confess,
+  and the same instant spelled two ways
+  on two confessions standing as two
+  records with differing ids), the
+  attack's lowercase-z-at-grade shape
+  standing already celled at AF-R2, and
+  the driver stands green at 27 cells on
+  both arms. The fresh surface
+  DATEFORMS59 measures the wall
+  command's --date argument's own
+  spelling forms, a surface Rounds 1 to
+  58 did not measure: every wall reading
+  in the standing batteries stands at a
+  plain calendar date, and no battery
+  varied the spelling of the date the
+  week is selected by. The surface was
+  proposed in progress.md before any
+  probe ran, and no --date spelling was
+  run at any hand before the proposal
+  stood written. Its probes
+  (probe_dateforms59.py and
+  probe_dateforms59b.py, banked at
+  probe_dateforms59.out and
+  probe_dateforms59b.out, the two arms
+  agreeing on every reading) established
+  the readings before the driver was
+  written. dateforms59.py cells 25
+  spellings over one seeded record
+  carrying a broke outcome asserted
+  inside the week of 2026-09-17 and an
+  ungraded confession due 2026-09-17:
+  ten land (the plain date as the
+  control, the week date with and
+  without a weekday, and the compact
+  form, each landing at the same
+  2026-W38 document; the week date
+  2026-W39 and the week date 2026-W53
+  beyond the year's own weeks, each
+  landing at its label with both lists
+  empty; the leap-valid date 2028-02-29
+  at 2028-W09; the pre-epoch date
+  1969-12-31 at 1970-W01; the century
+  date 2100-02-28 at 2100-W08; and the
+  year edge 0001-01-01 at the label
+  1-W01, the year rendered without zero
+  padding), and fifteen refuse with the
+  words "error, not an ISO date" and the
+  value echoed (every instant spelling:
+  the Z form at the day's first instant
+  and at mid-day, the offset spelling,
+  the space-separated form, the
+  missing-seconds form, the
+  fractional-second form, and the
+  lowercase z form; the ordinal date;
+  the year-month; the year alone; the
+  invalid calendar dates 2026-02-29,
+  2026-02-30, 2026-13-17, and
+  2026-09-31; and the empty value
+  through the equals form, its wording
+  standing as "error, not an ISO date, "
+  with the space the wording carries
+  after its comma). The driver stands
+  green at 25 of 25 cells on both arms.
+  The split stands at the boundary the
+  cells cell: calendar-date and
+  week-date spellings land, instant
+  spellings refuse, at both edges of
+  each class as celled above.
+
+
+- WW-328. WW-328. Round 59 closes.
+  WW-324 reads Round 58 back whole and
+  discharges it in the remedy's form,
+  the final head's step 0 account with
+  the append's three forms and the
+  shell's Run ID forms stated from their
+  banks, the gate's resolution in one
+  line with its banks, the three
+  verdicts one line each, item 3
+  DIVERGED, and WW-62 carried. WW-325
+  stands the standing regression at 387
+  cells, all green: chain B at one
+  launch completing at exit 0; chain A
+  at one launch completing at exit 0,
+  the differential at cases 98, steps
+  591, failures 0; and the gated chain
+  at two launches, launch 1 dying at its
+  argument assertion on this lane's own
+  stage-less invocation and launch 2
+  completing at exit 0 with all thirteen
+  stages green. WW-326 stands the
+  codespace gate environment-blocked and
+  never run, this round's one start
+  probe refused under the HTTP 402
+  billing disallowance, the gate item's
+  naming scoped to the banks it names,
+  and the merge verdict standing on
+  hosted green on the exact head under
+  the Actions-first rule. WW-327 cells
+  the Round 58 red team's fourteen
+  uncelled shapes in the standing
+  dueboundary and atforms surfaces and
+  cells DATEFORMS59, the wall command's
+  --date argument's own spelling forms,
+  at 25 cells on both arms. The CONTRACT
+  records 59 of 100. The round's events
+  stand as follows, each in its own
+  clause. The fresh surface DATEFORMS59
+  stood proposed in progress.md before
+  any probe ran, and no --date spelling
+  was run at any hand before the
+  proposal stood written. The setup pass
+  copied the chain instruments from the
+  start, Round 58's setup omission not
+  repeated, and chains B and A each
+  completed at one launch. The residual
+  sweep applied eight fixes the setup
+  substitution list did not carry, each
+  asserted at its count in
+  fix59_sweep.py. The DATEFORMS59 probes
+  agreed on every reading on both arms,
+  and the driver's first smoke run
+  failed five cells on both arms alike
+  on two drafting errors of this lane's,
+  the expected ungraded entry carrying a
+  confession key wall does not render
+  and the empty refusal's expected
+  wording omitting the space after its
+  comma; both stand corrected from the
+  oracle's wall.py and the banked
+  refusal, and the second smoke run
+  stands at 25 of 25. The gated chain's
+  launch 1 died at gated59.py's argument
+  assertion on this lane's stage-less
+  invocation of its launcher, no stage
+  having run, and its launch 2 completed
+  green whole. Chain A's launch driver
+  log stands at zero bytes and counts
+  nowhere, its outcome standing on its
+  status bank and the differential's
+  proof log. Two terminal-result
+  deliveries reached this lane during
+  the chains' runs claiming completions
+  the banks did not hold, the combined
+  chain exec delivered as completed with
+  Round 58's figures while its process
+  stood still running and the gated
+  launch 2 exec delivered as completed
+  at thirteen stages while its driver
+  log stood at six; no outcome in this
+  round stands on a delivery, each
+  standing on its banks read at this
+  lane's hand, and neither process was
+  re-run. The codespace start probe
+  stood refused under the billing
+  disallowance at the round's gate, as
+  WW-326 records. The first slice push
+  attempt died on a credential-surrogate
+  timeout; the branch ref stood read
+  back at the parent 2c95dc17 before the
+  one re-push, which landed the slice at
+  734ae2e3. The staging script's first
+  run staged the slice and asserted at
+  the closure append, WW-328 not yet
+  standing drafted, and the closure
+  stands re-staged with the item
+  drafted. The completion staging script
+  stood in this round's one-substitution
+  form at this lane's reading before its
+  first run, its docstring's presumption
+  that no CodeRabbit review stands at
+  the slice or closure heads verified
+  true at the polls below. CodeRabbit
+  posted no review at the slice head or
+  at the closure head, so no finding
+  stands to disposition at either head
+  and none stands dismissed. Step 0 at
+  the slice head (734ae2e3): the Trunk
+  note (7333393120, created
+  2026-12-02T02:58:31Z) stands unedited
+  at 403 chars at both polls, its text
+  banked whole at every poll under the
+  restored per-form banking
+  (trunk59_slice_poll1.txt and
+  trunk59_slice_poll2.txt,
+  byte-identical); CodeRabbit's shell
+  (7333396153, created
+  2026-12-02T02:58:42Z) stands at 5,190
+  chars in progress at the first poll
+  (shell59_slice_poll1.txt) and settled
+  at 10,960 chars at the second
+  (shell59_slice_poll2.txt, last edited
+  2026-12-02T03:00:05Z), in walkthrough
+  form, Merge Risk Minimal, its labeled
+  Run ID line reading
+  1ac6961f-6c08-4b8e-bcef-5df1ffdf480a,
+  no rate-limit block standing in it; no
+  review and no review comments stand at
+  this head; the body stands read at
+  both polls (prbody59_slice_poll1.txt
+  at 18,925 chars, equal to the composed
+  body with no append standing, and
+  prbody59_slice_poll2.txt at 19,391
+  chars), CodeRabbit's summary append
+  standing at the body's end at 466
+  chars in the second read (banked whole
+  at summary_append59.txt), landed with
+  the shell's settled form; seven check
+  runs stand completed at this head,
+  every one success. Step 0 at the
+  closure head (b8b6cd4d): the Trunk
+  note stands unedited at 403 chars at
+  both polls, banked whole at
+  trunk59_closure_poll1.txt and
+  trunk59_closure_poll2.txt; the shell
+  stands at 13,662 chars at both polls,
+  byte-identical
+  (shell59_closure_poll1.txt and
+  shell59_closure_poll2.txt, last edited
+  2026-12-02T03:07:19Z), carrying two
+  labeled Run ID lines, this head's
+  2db0e8f9-e669-48d7-b630-f4fab02ffd88
+  and the slice head's
+  1ac6961f-6c08-4b8e-bcef-5df1ffdf480a,
+  and a rate-limit block (banked whole
+  at ratelimit59_block.txt, 2,688 chars)
+  stating the review limit reached with
+  the next included review available in
+  51 minutes, so CodeRabbit stands rate
+  limited at this head and no re-review
+  of the closure commit stands; no
+  review and no review comments stand at
+  this head; the body stands read at
+  both polls byte-identical at 19,391
+  chars (prbody59_closure_poll1.txt,
+  prbody59_closure_poll2.txt), the
+  summary append standing in it in its
+  slice form at 466 chars; seven check
+  runs stand completed at this head,
+  every one success but CodeRabbit
+  neutral. The round's negatives stand
+  in full: the codespace gate never ran
+  and no local fallback gate was run in
+  its place; no README change and no
+  source change stand in this round;
+  storefront item 3 stands DIVERGED and
+  not repaired; WW-62 stands carried;
+  and no finding stands dismissed
+  silently anywhere in this round, no
+  dismissal standing anywhere in it.
+  This item states the round's closure,
+  its events, and step 0 at the slice
+  and closure heads in its own text; the
+  final head's step 0 account stands in
+  the body's Step 0 section, completed
+  at the final re-patch from this
+  round's poll banks; the gate's bank
+  naming stands in WW-326 scoped to the
+  banks it names, and the regression's
+  launches stand stated in WW-325.
+
+
+- WW-329. Round 59's read-back: PR 116
+  discharged. Its chain stands at three
+  commits on refine/ww-round59 from main
+  2c95dc17, every commit CONTRACT.md
+  alone: slice 734ae2e3 at tree
+  7921dc68, closure b8b6cd4d at tree
+  48de6845, completion 1d233f16 at tree
+  24148742; its body stood restored
+  whole at 26,466 chars; its merge
+  comment 7333846912 stands at 12 chars;
+  it landed 2026-12-02T03:31:20Z as
+  squash 2700b531 with single parent
+  2c95dc17 and tree 24148742, identical
+  to the final head; eight check runs
+  stand completed at the final head, the
+  eighth the Trunk Merge Queue (main)
+  run itself. Its final head step 0
+  account: three comments censused; the
+  Trunk note 7333393120 stands at its
+  114-char merged form, banked whole at
+  the Round 59 red team's hand at
+  rt_comment_7333393120.txt in
+  ww59-reviews/rt and byte-equal to this
+  round's read; the shell 7333396153
+  stands at its 10,966-char post-poll
+  form, byte-equal to its bank at
+  rt_comment_7333396153.txt; CodeRabbit
+  posted no review at any head, its
+  reviews and review comments standing
+  empty at this round's read as at the
+  lane's; CodeRabbit stood rate limited
+  at the closure and final heads, its
+  block banked whole at both heads at
+  2,688 chars each, its wait figures
+  standing at 51 minutes at the closure
+  head and 41 minutes in the final form;
+  the 466-char summary append stands
+  banked whole at summary_append59.txt
+  in ww59-scratch and absent from the
+  restored body. The owner completion
+  record stands at body 38,156 chars
+  with landing comment 7343714239; the
+  owner's closeout carried a fault of
+  its own: the posted landing comment's
+  tree stood mangled at nine chars by
+  the closeout skeleton's comment
+  substitution, the fault found at the
+  owner's verification and repaired by a
+  PATCH read back equal, the comment
+  standing at 3,283 chars, created
+  2026-12-02T11:17:56Z and updated
+  11:19:00Z, the full tree standing
+  exactly once and no mangled form
+  standing at this round's read. Round
+  59's gate stands resolved in one line:
+  the codespace gate never ran, its one
+  start probe refused on the account
+  billing disallowance at
+  cs_start_probe59.log (346 bytes), and
+  the round's verdict stood on hosted
+  green on the exact head plus its three
+  reviews. The reviews stand: spec
+  APPROVE WITHHELD one Major (chain A's
+  claimed banks standing nowhere in the
+  scratch); standards APPROVE WITHHELD
+  two Minors (the gate report's
+  probe-agreement sentence in a form its
+  banks do not hold; the merge comment
+  instrument carrying neither a census
+  nor a live assert); red team APPROVE
+  WITHHELD one Major and one Minor (the
+  9999-W52 top edge's split failure
+  form; the week law as WW-327 stated
+  it). Storefront item 3 stands DIVERGED
+  in tetlock, verified again at this
+  round's seating: the repository
+  description and the Cargo.toml field
+  stand byte-equal at the standing
+  133-char sentence while README line 3
+  reads the docs baseline's 178-char
+  sentence; the bench does not author
+  storefront copy. WW-62 stands carried.
+
+- WW-330. The standing regression stands
+  green whole on the standing base
+  binary at sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
+  the Round 56 codespace-built binary,
+  its source byte-identical to main
+  2700b531's tree at every code file,
+  the CONTRACT the only difference: 440
+  cells standing as 10 pins cells and 2
+  pin tests on chain B and 428 gated
+  cells over fourteen stages (battery
+  24, battery2 22, sentence 38, class
+  18, whitespace 28, outputforms 33,
+  evidenceforms 36, repeat 26,
+  orderforms 29, vieworder 29,
+  dueboundary 40, atforms 27, dateforms
+  61, nowforms 17), and chain A standing
+  apart as the differential. Chain A
+  stands RE-RUN WHOLE at the repair of
+  Round 59's spec Major: its third
+  launch seating queued on the build
+  slot from 14:49Z, its two write probes
+  passed at 15:16:42Z and 15:17:02Z, and
+  the differential ran direct against
+  the standing binary, ending
+  2026-12-02T15:21:19Z at
+  DIFFERENTIAL_EXIT 0 with its proof
+  banked at differential59_proof.log and
+  its status at
+  chain59a_launch1_status.txt in this
+  round's scratch, the two names WW-325
+  cited and neither standing anywhere in
+  Round 59's scratch; its figures stand
+  at 98 cases, 591 steps, 0 failures,
+  equal in every figure to the figures
+  WW-325 claimed, the claim standing
+  true and its banks standing supplied.
+  Chain B stands green whole at launch 1
+  (chainb60_launch1_status.txt at exit
+  0, end 2026-12-02T12:13:27Z; pins60,
+  verify_pins60, and oracle60 each at
+  exit 0). The gated chain stands green
+  whole at launch 2 over its fourteen
+  stages, each stage's exit standing at
+  0 in its stage log (battery60.log,
+  battery2_60.log, sentence60.log,
+  class60.log, whitespace60.log,
+  outputforms60.log,
+  evidenceforms60.log,
+  repeatforms60.log, orderforms60.log,
+  vieworder60.log, dueboundary60.log,
+  atforms60.log, dateforms60.log,
+  nowforms60.log), its status banked at
+  gated60_launch2_status.txt, end
+  2026-12-02T15:35:16Z; its launch 1
+  exited 1 at its launch instant on this
+  lane's wrong stage name (orderforms
+  for the stage key order) at the
+  driver's stage-name assert, before any
+  stage ran, its banks at
+  gated60_launch1_driver.log and
+  gated60_launch1_status.txt. The
+  chains' earlier launch seatings stand
+  in WW-333's events.
+
+- WW-331. The gate: tetlock-build stands
+  refused. This round's one start probe
+  at 2026-12-02T11:47:58Z refused with
+  the account billing disallowance, HTTP
+  402 (cs_start_probe60.log, 346 bytes),
+  and the codespace gate never ran, as
+  in Rounds 57 to 59. The local build
+  route stands not repeated: Round 57's
+  local build of its own base died
+  mid-compile in a service restart, and
+  the merge verdict stands on hosted
+  green on the exact head plus the three
+  reviews under the standing
+  Actions-first rule. The gate banks
+  this item names are
+  cs_start_probe60.sh, the probe
+  instrument, and cs_start_probe60.log,
+  its bank; the item claims no more. The
+  regression's binary stands named in
+  WW-330.
+
+- WW-332. The surfaces: DATEFORMS60, the
+  --date argument's spelling forms at
+  wall, stands measured at 61 cells in
+  dateforms60.py over the DATEFORMS59
+  seeded record: its 25 standing cells
+  carried in their own names (DF-L1 to
+  DF-L10 landing, DF-R1 to DF-R15
+  refusing), its week law restated in
+  the measured form (a week spelling
+  lands exactly when the named ISO week
+  stands in the named year, with the
+  range exception celled at DF-T4 to
+  DF-T8: the final week of 9999 stands
+  in its year, and every spelling
+  selecting it fails in the measured
+  failure forms, that week's Sunday
+  passing the representable range's top;
+  2026 holds 53 ISO weeks, and
+  2026-12-28 stands at 2026-W53-1),
+  discharging Round 59's red team Minor
+  in the surface's own text; the
+  9999-W52 top edge celled at DF-T1 to
+  DF-T8, the landing side (9999-12-25
+  and 9999-12-26 landing on the 9999-W51
+  document, and 9999-W51 itself) and the
+  failing side (9999-12-27, 9999-12-28,
+  9999-12-31, 9999-W52, and 9999-W52-5,
+  each exiting 1 with empty stdout on
+  both arms, the Rust arm's stderr empty
+  and the Python arm's an uncaught
+  OverflowError traceback through
+  wall.py line 263 ending OverflowError:
+  date value out of range, neither arm
+  producing the refusal wording),
+  discharging the red team's Major in
+  the surface's own cells under the
+  boundary-class celling rule; and the
+  first attack bank's agreeing shapes
+  celled at DF-A1 to DF-A22 (the compact
+  week forms 2026W38 and 2026W384
+  landing on the week's document; the
+  year-0000 spellings refusing;
+  2026-W53-1 landing on 2026-W53;
+  2000-02-29 landing on 2000-W09 beside
+  refusing 1900-02-29 and 2100-02-29;
+  the ordinals, the lowercase week
+  markers, and the misplaced-separator
+  forms refusing; 2026-W54, 2021-W53,
+  2026-W00, 2026-W38-0, and 2026-W38-8
+  refusing) with its confess controls at
+  DF-C1 to DF-C6 (the instant spellings
+  landing at confess --at and refusing
+  at confess --due with the words error,
+  due is not an ISO date; the plain date
+  landing at both). NOWFORMS60, the
+  --now argument's own spelling forms at
+  tally, a surface Rounds 1 to 59 did
+  not measure, proposed in this round's
+  progress.md before any probe ran,
+  stands measured at 17 cells in
+  nowforms60.py over one seeded ungraded
+  confession due 2026-09-17: the offset
+  spellings denoting each flip instant
+  read their denoted instant's state
+  (NF-O1 to NF-O3), the
+  fractional-second spellings stand at
+  their instants (NF-F1 and NF-F2), the
+  lowercase z form and the leap second
+  refuse with the words error, now is
+  not an ISO timestamp (NF-Z1 and
+  NF-L1), and the space-separated form,
+  the missing-seconds form, the
+  minutes-only offset form, the bare
+  date, and the no-zone form land at
+  their denoted instants (NF-S1, NF-M1,
+  NF-M2, NF-D1, NF-N1), the pre-epoch
+  instant and the top-of-range instant
+  landing at their documents (NF-E1 and
+  NF-X1), with one ledger control at the
+  overdue offset spelling (NF-C1). The
+  probes stand banked at
+  probe_dateforms60.out and
+  probe_nowforms60.out, the two arms
+  agreeing on every reading of both
+  probes except the five top-edge
+  failure spellings, whose failure forms
+  disagree as celled at DF-T4 to DF-T8.
+
+- WW-333. WW-333. Round 60 closes.
+  WW-329 reads Round 59 back whole and
+  discharges it in the remedy's form,
+  the final head's step 0 account with
+  the Trunk note's merged form and the
+  shell's post-poll form byte-equal to
+  their banks, the append's absence from
+  the restored body, the owner's
+  closeout comment fault and its PATCH
+  repair, the gate's resolution in one
+  line with its bank, the three verdicts
+  one line each, item 3 DIVERGED, and
+  WW-62 carried. WW-330 stands the
+  standing regression at 440 cells plus
+  chain A standing apart, all green:
+  chain B at one launch completing at
+  exit 0; chain A re-run whole at its
+  third launch seating, the differential
+  at 98 cases, 591 steps, 0 failures,
+  its proof and status banked under the
+  names WW-325 cited; and the gated
+  chain at two launches, launch 1
+  exiting 1 at the driver's stage-name
+  assert on this lane's own wrong stage
+  name and launch 2 completing at exit 0
+  with all fourteen stages green. WW-331
+  stands the codespace gate
+  environment-blocked and never run,
+  this round's one start probe refused
+  under the HTTP 402 billing
+  disallowance, the gate item's naming
+  scoped to the banks it names, and the
+  merge verdict standing on hosted green
+  on the exact head under the
+  Actions-first rule. WW-332 cells the
+  9999-W52 top edge and the first attack
+  bank's agreeing shapes in DATEFORMS60
+  at 61 cells with the week law restated
+  in its measured form, and cells
+  NOWFORMS60, the --now argument's own
+  spelling forms at tally, at 17 cells.
+  The CONTRACT records 60 of 100. The
+  round's events stand as follows, each
+  in its own clause. The fresh surface
+  NOWFORMS60 stood proposed in
+  progress.md before any probe ran, and
+  no --now spelling was run at any hand
+  before the proposal stood written. The
+  setup pass copied the Round 59
+  instruments with the chain A banking
+  repaired in the copied launch and
+  runner scripts, the differential's log
+  and chain A's launch status standing
+  under the names WW-325 cited, and the
+  residual sweep corrected the target
+  suffixes in cs_gate60.sh and gate60.sh
+  and the append_items59 imports in
+  stage_completion60.py and
+  compose_body60.py, each found at this
+  lane's read of the copied scripts
+  before any of them ran. The codespace
+  start probe stood refused under the
+  billing disallowance at the round's
+  gate, as WW-331 records. The
+  dateforms60 driver's first smoke run
+  failed at its DF-L10 on the spelling
+  2026-257, its standing section
+  standing composed from a paraphrase of
+  the DATEFORMS59 docstring rather than
+  from that driver's own cell table
+  (dateforms60_smoke1.log); its standing
+  section stands rewritten from the
+  driver's own table in the standing
+  cells' own names, and its next three
+  smoke runs failed in its confess
+  helpers in sequence, on a stdout form
+  the command does not produce, on a
+  claim id derived at the wrong record
+  position, and on a due refusal wording
+  drafted from memory where the measured
+  wording stands in the probe bank
+  (dateforms60_smoke2.log,
+  dateforms60_smoke3.log, and
+  dateforms60_smoke4.log), its fifth run
+  passing whole at 61 cells
+  (dateforms60_smoke.log). Chain A's
+  first launch died in the build-slot
+  queue in the first service restart
+  window, its instant banked at
+  2026-12-02T11:48:15Z and its driver
+  log standing at zero bytes, the two
+  preserved at
+  chain60a_launch1_died_instant.txt and
+  chain60a_launch1_died_driver.log;
+  chain A's second launch died in the
+  queue in a second restart window, its
+  instant banked at 2026-12-02T13:50:58Z
+  and its driver log at zero bytes, the
+  two preserved at
+  chain60a_launch1_died2_instant.txt and
+  chain60a_launch1_died2_driver.log;
+  chain A's third launch queued about
+  twenty-eight minutes behind other
+  lanes' slot holds, its write probes
+  passed at 15:16:42Z and 15:17:02Z, and
+  the differential completed at
+  2026-12-02T15:21:19Z. The gated
+  chain's first launch left no bank at
+  all, its launcher dying with its
+  session before banking; its second
+  seating's launch 1 exited 1 at the
+  stage-name assert and its launch 2
+  completed green whole, as WW-330
+  records. The slice push's first two
+  invocations failed on this lane's
+  argument order before any API write,
+  and its third invocation's exec died
+  in a service restart with its outcome
+  uncertain; the branch ref stood read
+  back at 964db8bf with tree dc489e74
+  before any further step, the pushed
+  tree verified identical to the staging
+  tree blob for blob, and the push
+  stands not repeated. The staging
+  script's first run staged the slice
+  and asserted at the closure append,
+  WW-333 not yet standing drafted, and
+  the closure stands re-staged with the
+  item drafted. The completion staging
+  script stands rewritten before its
+  first run to a two-substitution form,
+  WW-332's law repair riding beside this
+  item's full form, its docstring
+  rewritten with it. Step 0 at the slice
+  head (964db8bf): the Trunk note
+  (7350920491, created
+  2026-12-02T15:47:21Z) stands unedited
+  at 403 chars at both polls, its text
+  banked whole at trunk60_s1.txt and
+  trunk60_s2.txt; CodeRabbit's shell
+  (7350925824, created
+  2026-12-02T15:47:33Z) stands at 5,190
+  chars in progress at the first poll
+  (shell60_s1.txt), its labeled Run ID
+  line reading
+  42f3ba80-a5e5-4140-abd0-57c0559d42a6,
+  and settled at 8,722 chars at the
+  second (shell60_s2.txt, last edited
+  2026-12-02T15:49:44Z), in walkthrough
+  form, Merge Risk Low, carrying no Run
+  ID line, its identifiers standing as
+  checkbox identifiers; one review
+  stands at this head (6154250411,
+  COMMENTED, submitted
+  2026-12-02T15:49:38Z, banked whole at
+  review60_6154250411_s2.txt at 4,595
+  chars) carrying one actionable Minor
+  finding (review comment 4772265192,
+  banked whole at
+  reviewcomment60_4772265192_s2.txt at
+  1,915 chars): the week law as WW-332
+  states it omits the celled top-edge
+  exception, the final week of 9999
+  standing in its year while every
+  spelling selecting it fails; the
+  finding stands VALID and repaired
+  confined in this completion, WW-332's
+  law sentence standing restated with
+  the range exception in the
+  completion's text and the driver's
+  docstring corrected with it, no cell
+  or disposition changed; the body
+  stands read at both polls
+  (prbody60_s1.txt at 17,919 chars,
+  equal to the composed body with no
+  append standing, and prbody60_s2.txt
+  at 18,350 chars), CodeRabbit's summary
+  append standing at the body's end at
+  431 chars in the second read (banked
+  whole at summary_append60.txt), landed
+  with the shell's settled form; six
+  check runs stand at the first poll,
+  the two gate runs success and the rest
+  in progress, and seven stand completed
+  at the second, every one success,
+  CodeQL the seventh. Step 0 at the
+  closure head (64142a27): the Trunk
+  note stands unedited at 403 chars at
+  every poll, banked whole at
+  trunk60_c1.txt and trunk60_c2.txt; the
+  shell stands at 11,424 chars at every
+  poll (shell60_c1.txt and
+  shell60_c2.txt, last edited
+  2026-12-02T15:54:37Z), carrying a
+  rate-limit block stating the review
+  limit reached with the next included
+  review available in 52 minutes and a
+  labeled Run ID line reading
+  513cfe8d-745d-4e3b-924a-a3c60f8489da,
+  so CodeRabbit stands rate limited at
+  this head and no re-review of the
+  closure commit stands; the slice
+  head's review and review comment stand
+  carried at their forms (4,595 and
+  1,915 chars, banked whole at
+  review60_6154250411_c1.txt and
+  reviewcomment60_4772265192_c1.txt);
+  the body stands read at 18,350 chars
+  at the closure polls
+  (prbody60_c1.txt), the summary append
+  standing in it in its slice form at
+  431 chars, its cure standing at the
+  body's re-patch whole at the final
+  head; seven check runs stand completed
+  at this head, every one success but
+  CodeRabbit neutral. The round's
+  negatives stand in full: the codespace
+  gate never ran and no local fallback
+  gate was run in its place; no README
+  change and no source change stand in
+  this round; storefront item 3 stands
+  DIVERGED and not repaired; WW-62
+  stands carried; and no finding stands
+  dismissed silently anywhere in this
+  round, any dismissal standing to carry
+  its one-line reason in the gate
+  report. This item states the round's
+  closure and its events in its own
+  text; the gate's bank naming stands in
+  WW-331 scoped to the banks it names,
+  and the regression's launches stand
+  stated in WW-330.
+
+
+- WW-334. Round 60's read-back: PR 118
+  discharged. Its chain stands at three
+  commits on refine/ww-round60 from main
+  2700b531, every commit CONTRACT.md
+  alone: slice 964db8bf at tree
+  dc489e74, closure 64142a27 at tree
+  377ee43f, completion ba0c9fbc at tree
+  2d7e012a; its body stood restored
+  whole at 27,424 chars and stands at
+  38,896 chars with the owner completion
+  record standing in it; its merge
+  comment 7351790515 stands at 12 chars;
+  it landed 2026-12-02T16:32:50Z as
+  squash 63b816bc with single parent
+  2700b531 and tree 2d7e012a, identical
+  to the final head; eight check runs
+  stand at the final head, the eighth
+  the Trunk Merge Queue (main) run
+  itself, completed success. Its final
+  head step 0 account: the Trunk note
+  7350920491 stands at its 114-char
+  merged form, banked whole at the Round
+  60 red team's hand at
+  rt_comment_7350920491.txt in
+  ww60-reviews/rt and byte-equal to this
+  round's read banked at
+  pr118_comment_7350920491_at61.txt; the
+  shell 7350925824 stands at its
+  8,728-char settled form, byte-equal to
+  its bank at rt_comment_7350925824.txt
+  in the same directory; one review
+  stands (6154250411, COMMENTED, 4,595
+  chars) carrying one actionable Minor
+  (review comment 4772265192), the
+  finding VALID and repaired confined in
+  the completion, the review comment
+  standing at 1,958 chars in its edited
+  form with the addressed-in-commits
+  marker naming 64142a2 to ba0c9fb;
+  CodeRabbit stood rate limited at the
+  closure and final heads, its block
+  banked whole at both heads; the
+  431-char summary append stands banked
+  whole at summary_append60.txt in
+  ww60-scratch and absent from the
+  restored body. The owner completion
+  record stands at body 38,896 chars
+  with landing comment 7353406709 at
+  3,770 chars, the full tree standing
+  exactly once in it. CodeQL run
+  143608841676 stands carried as
+  standing queued in one line: read live
+  at this round's hand at its own
+  check-run endpoint
+  (codeql_checkrun_143608841676_at61.json),
+  its status stands queued with no
+  conclusion, started
+  2026-12-02T16:08:40Z at head ba0c9fbc,
+  and no final disposition stands to
+  state. Round 60's gate stands resolved
+  in one line: the codespace gate never
+  ran, its one start probe refused on
+  the account billing disallowance
+  (cs_start_probe60.log, 346 bytes), and
+  the round's verdict stood on hosted
+  green on the exact head plus its three
+  reviews, the queued CodeQL run
+  standing disclosed wherever the runs
+  stood enumerated and outside the
+  verdict formula's unqualified terms as
+  Round 60's spec Minor charged. The
+  reviews stand: spec APPROVE WITHHELD
+  two Minors (specific charged spellings
+  of rt_attack_dateforms59.out standing
+  in no cell of dateforms60.py, every
+  celled disposition correct and every
+  uncelled spelling agreeing on both
+  arms with its family's disposition,
+  and the bank's name standing in no
+  text; and the verdict formula's
+  hosted-green limb withheld over the
+  queued CodeQL run); standards APPROVE
+  WITHHELD four Minors (WW-332's
+  NOWFORMS60 enumeration naming fifteen
+  of its seventeen cells; WW-333
+  carrying its own tag twice at its
+  opening; the final head shell's f5
+  form stated at 11,440 chars where its
+  bank holds 11,426; and WW-330 closing
+  with a deferral sentence sending the
+  seatings to WW-333's events); red team
+  APPROVE WITHHELD one Minor (9999-W52-6
+  and 9999-W52-7 failing in a third,
+  uncelled form). Four corrections stand
+  in this read-back, each in its own
+  line. WW-333's doubled tag stands
+  corrected: its opening reads WW-333.
+  Round 60 closes. with the tag standing
+  once, the doubled form standing
+  nowhere in this round's texts. The
+  final head shell's f5 form stands read
+  back at 11,426 chars, its bank's
+  figure at shell60_f5.txt in
+  ww60-scratch, byte-equal to
+  shell60_f2.txt, the 11,440 standing as
+  the form's byte count and not its char
+  count. WW-330's deferral sentence
+  stands corrected by this read-back's
+  own statement of the seatings in the
+  regression's terms: chain A's first
+  launch died in the build-slot queue in
+  the first service restart window, its
+  instant banked at 2026-12-02T11:48:15Z
+  and its driver log standing at zero
+  bytes, the two preserved at
+  chain60a_launch1_died_instant.txt and
+  chain60a_launch1_died_driver.log in
+  ww60-scratch; chain A's second launch
+  died in the queue in a second restart
+  window, its instant banked at
+  2026-12-02T13:50:58Z and its driver
+  log at zero bytes, the two preserved
+  at chain60a_launch1_died2_instant.txt
+  and chain60a_launch1_died2_driver.log;
+  and the gated chain's first launch
+  left no bank at all, its launcher
+  dying with its session before banking,
+  its second seating's launch 1 exiting
+  1 at the driver's stage-name assert on
+  the lane's own wrong stage name and
+  its launch 2 completing green whole
+  over its fourteen stages. WW-332's
+  enumeration of NOWFORMS60 stands
+  completed: NF-T1 (the canonical Z
+  spelling 2026-09-17T23:59:59Z at
+  tally, reading awaiting) and NF-T2
+  (the canonical Z spelling
+  2026-09-18T00:00:00Z at tally, reading
+  overdue), the canonical Z controls at
+  the two flip instants, stand named
+  with the surface's other fifteen cells
+  (NF-O1 to NF-O3, NF-F1, NF-F2, NF-Z1,
+  NF-S1, NF-M1, NF-M2, NF-D1, NF-N1,
+  NF-L1, NF-E1, NF-X1, and NF-C1), the
+  count of seventeen standing whole.
+  Storefront item 3 stands DIVERGED in
+  tetlock, verified again at this
+  round's seating: the repository
+  description and the Cargo.toml field
+  stand byte-equal at the standing
+  133-char sentence while README line 3
+  reads the docs baseline's 178-char
+  sentence; the bench does not author
+  storefront copy. WW-62 stands carried.
+
+- WW-335. The standing regression stands
+  green whole on the standing base
+  binary at sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
+  the Round 56 codespace-built binary,
+  its source byte-identical to main
+  63b816bc's tree at every code file,
+  the CONTRACT the only difference
+  (fetch_base61.py's manifest comparison
+  at this round's seating): 503 cells
+  standing as 10 pins cells and 2 pin
+  tests on chain B and 491 gated cells
+  over fifteen stages (battery 24,
+  battery2 22, sentence 38, class 18,
+  whitespace 28, outputforms 33,
+  evidenceforms 36, repeat 26,
+  orderforms 29, vieworder 29,
+  dueboundary 40, atforms 27, dateforms
+  86, nowforms 36, actionforms 19), and
+  chain A standing apart as the
+  differential. Chain A stands green
+  whole at launch 1: its launcher queued
+  on the build slot from its launch
+  instant (chain61a_launch1_instant.txt,
+  2026-12-02T18:15:36Z) behind other
+  lines' slot holds, its chain starting
+  at 2026-12-02T18:23:09Z
+  (chain61a.log), its write window open
+  after two probes, the runner's own
+  probes passing at 18:23:30Z and
+  18:23:50Z, and the differential ran
+  direct against the standing binary,
+  ending 2026-12-02T18:29:10Z at
+  DIFFERENTIAL_EXIT 0 with its proof
+  banked at differential61_proof.log
+  (4,728 bytes) and its status at
+  chain61a_launch1_status.txt; its
+  figures stand at 98 cases, 591 steps,
+  0 failures, equal in every figure to
+  the standing differential's figures.
+  Chain B stands green whole at launch 1
+  (chainb61_launch1_status.txt at exit
+  0, end 2026-12-02T18:35:17Z; pins61,
+  verify_pins61, and oracle61 each at
+  exit 0 in pins61.log,
+  verify_pins61.log, and oracle61.log).
+  The gated chain stands green whole at
+  launch 1 over its fifteen stages, each
+  stage's exit standing at 0 in its
+  stage log (battery61.log,
+  battery2_61.log, sentence61.log,
+  class61.log, whitespace61.log,
+  outputforms61.log,
+  evidenceforms61.log,
+  repeatforms61.log, orderforms61.log,
+  vieworder61.log, dueboundary61.log,
+  atforms61.log, dateforms61.log,
+  nowforms61.log, actionforms61.log),
+  its status banked at
+  gated61_launch1_status.txt, end
+  2026-12-02T18:44:01Z.
+
+- WW-336. The gate: tetlock-build stands
+  refused. This round's one start probe
+  at 2026-12-02T17:55:59Z refused with
+  the account billing disallowance, HTTP
+  402 (cs_start_probe61.log, 346 bytes),
+  and the codespace gate never ran, as
+  in Rounds 57 to 60. The local build
+  route stands not repeated: Round 57's
+  local build of its own base died
+  mid-compile in a service restart, and
+  the merge verdict stands on hosted
+  green on the exact head plus the three
+  reviews under the standing
+  Actions-first rule, every hosted run's
+  standing stated exactly as it stands
+  at each poll in WW-338 and in the
+  body's Step 0 section, a run standing
+  queued stated as queued in every text
+  and never under an unqualified green.
+  The gate banks this item names are
+  cs_start_probe61.sh, the probe
+  instrument, and cs_start_probe61.log,
+  its bank; the item claims no more. The
+  regression's binary stands named in
+  WW-335.
+
+- WW-337. The surfaces: DATEFORMS61, the
+  --date argument's spelling forms at
+  wall, stands measured at 86 cells in
+  dateforms61.py over the DATEFORMS59
+  seeded record: its 61 standing cells
+  carried in their own names (DF-L1 to
+  DF-L10 landing, DF-R1 to DF-R15
+  refusing, DF-T1 to DF-T8 the top edge,
+  DF-A1 to DF-A22 the first attack
+  bank's agreeing shapes, DF-C1 to DF-C6
+  the confess controls); the 9999-W52
+  top edge completed at DF-T9 and DF-T10
+  (9999-W52-6 and 9999-W52-7 celled in
+  their measured refusal-wording form:
+  their denoted days, 10000-01-01 and
+  10000-01-02, stand outside the
+  representable range entirely, so the
+  parse refuses before any week
+  computation; both arms exit 1 with
+  empty stdout and the record standing,
+  the Rust arm's stderr empty and the
+  Python arm's stderr carrying the words
+  error, not an ISO date, and the
+  spelling; the arms disagree in that
+  form), discharging Round 60's red team
+  Minor in the surface's own cells under
+  the boundary-class celling rule, the
+  surface's law sentence standing scoped
+  to the two failure forms as its
+  docstring states; and the remaining
+  charged spellings of
+  rt_attack_dateforms59.out celled at
+  DF-A23 to DF-A45 (the ordinals
+  2026-366, 2026-001, and 2026-60; the
+  misplaced-separator and reordered
+  forms 2026.09.17, 09-17-2026,
+  2026-0917, 202609-17, and 202609170;
+  the unpadded, signed, and space-padded
+  family 2026-9-17, 2026-09-7, 2026-9-7,
+  +2026-09-17, the leading-space
+  spelling, and the trailing-space
+  spelling, each refusal echoing the
+  spelling byte for byte with the
+  trailing space standing in the echo;
+  1969-12-30 landing on the 1970-W01
+  document; 2026-W99, 2026-W54-7, and
+  2026-W38-9; and the five instant
+  spellings at --date in their probed
+  forms, 2026-09-17T00:00:00+00:00,
+  2026-09-17T23:59:60Z,
+  2026-09-17t00:00:00Z,
+  2026-09-17T00:00:00, and
+  2026-09-17T00:00Z), discharging Round
+  60's spec Minor in the surface's own
+  cells, the bank standing fully celled
+  between DATEFORMS60 and DATEFORMS61.
+  NOWFORMS61, the --now argument's
+  spelling forms at tally, stands
+  measured at 36 cells in nowforms61.py
+  over one seeded ungraded confession
+  due 2026-09-17: its 17 standing cells
+  carried in their own names (NF-T1 and
+  NF-T2 the canonical Z controls at the
+  two flip instants among them) and the
+  Round 60 red team's nineteen NOWATTACK
+  probes from rt_attack60.out celled at
+  NF-A1 to NF-A19 (seventeen tally
+  cells: the fractional spellings
+  2026-09-17T23:59:59.5Z and
+  2026-09-17T23:59:59.999999Z reading
+  awaiting and 2026-09-18T00:00:00.001Z
+  reading overdue; the offset spellings
+  denoting each flip instant at +01:00,
+  -05:00, and +14:00; the explicit
+  +00:00 form reading awaiting; the
+  nine-digit fraction reading awaiting;
+  the lowercase t form landing at tally
+  reading awaiting; the hour-24 and
+  minute-60 spellings refusing; the bare
+  date 2026-09-18 reading overdue; the
+  bottom instant 0001-01-01T00:00:00Z
+  reading awaiting and the top instant
+  9999-12-31T23:59:59.999Z reading
+  overdue with the top leap second
+  refusing; and two ledger controls, at
+  2026-09-17T23:59:59Z carrying the
+  awaiting entry and at
+  2026-09-17T19:00:00-05:00 carrying the
+  overdue entry), every probe agreeing
+  on the stated law at the attack hand
+  and re-measured at this round's probe.
+  ACTIONFORMS61, the confess command's
+  --action argument's own spelling
+  forms, a surface Rounds 1 to 60 did
+  not measure, proposed in this round's
+  progress.md before any probe ran,
+  stands measured at 19 cells in
+  actionforms61.py over the DATEFORMS
+  seeded record: fourteen spellings land
+  with the appended claim standing third
+  in the record, its subject standing as
+  the spelling stands and its id derived
+  at that position (AF-L1 to AF-L14:
+  deploy, Deploy, and DEPLOY; deploy-now
+  and deploy_now; deploy now with its
+  internal space, the leading-space and
+  trailing-space spellings verbatim; the
+  single character a; the non-ASCII
+  spelling déployer; deploy:prod and
+  deploy/prod; the 300-character
+  spelling; and the option-shaped value
+  --due handed through the equals form);
+  the empty spelling refuses in its
+  separate and equals forms with the
+  words error, the action names nothing
+  (AF-R1 and AF-R2); the dash-led
+  spelling -deploy stands refused at the
+  argument parser on both arms, exit 2
+  with the usage text ending argument
+  --action: expected one argument and
+  the record standing (AF-R3); the
+  spaced dash form stands split (AF-T1:
+  the Rust arm exit 2 with the same
+  usage text, the Python arm landing the
+  spelling - deploy verbatim as a
+  subject); and one ledger control reads
+  the appended Deploy back as its
+  entry's action (AF-C1). The probes
+  stand banked at
+  probe_dateforms61b.out,
+  probe_nowforms61b.out, and
+  probe_actionforms61.out, the two arms
+  agreeing on every reading of the three
+  probes except the dateforms probe's
+  four top-edge spellings (9999-W52,
+  9999-W52-5, 9999-W52-6, and
+  9999-W52-7) and the actionforms split
+  form, whose failure and landing forms
+  disagree as celled.
+
+- WW-338. Round 61 closes. WW-334 reads
+  Round 60 back whole and discharges it
+  in the remedy's form, the final head's
+  step 0 account with the Trunk note's
+  merged form and the shell's settled
+  form byte-equal to their banks, the
+  append's absence from the restored
+  body, the gate's resolution in one
+  line with its bank, the three verdicts
+  one line each, CodeQL run 143608841676
+  carried as standing queued in one
+  line, the four corrections each in its
+  own line, item 3 DIVERGED, and WW-62
+  carried. WW-335 stands the standing
+  regression at 503 cells plus chain A
+  standing apart, all green: chain B at
+  one launch completing at exit 0; chain
+  A at one launch, its launcher queued
+  on the build slot behind other lines'
+  holds, the differential at 98 cases,
+  591 steps, 0 failures; and the gated
+  chain at one launch completing at exit
+  0 with all fifteen stages green.
+  WW-336 stands the codespace gate
+  environment-blocked and never run,
+  this round's one start probe refused
+  under the HTTP 402 billing
+  disallowance, the gate item's naming
+  scoped to the banks it names, and the
+  merge verdict standing on hosted green
+  on the exact head plus the three
+  reviews under the Actions-first rule,
+  every hosted run's standing stated
+  exactly as it stands at each poll.
+  WW-337 cells the 9999-W52 top edge's
+  last two days and the remaining
+  charged spellings of
+  rt_attack_dateforms59.out in
+  DATEFORMS61 at 86 cells with the
+  surface's law sentence standing scoped
+  to its two failure forms, cells the
+  Round 60 red team's nineteen NOWATTACK
+  probes in NOWFORMS61 at 36 cells, and
+  measures ACTIONFORMS61, the confess
+  command's --action argument's own
+  spelling forms, at 19 cells. The
+  CONTRACT records 61 of 100. The
+  round's events stand as follows, each
+  in its own clause. The fresh surface
+  ACTIONFORMS61 stood proposed in
+  progress.md before any probe ran, and
+  no --action spelling was run at any
+  hand before the proposal stood
+  written. The setup pass copied the
+  Round 60 instruments with the gated
+  stage table gaining its fifteenth
+  stage and chain A's banks standing
+  under this round's own names, and the
+  residual sweep corrected stage61.py's
+  carried docstring line on the rounds
+  ledger, found at this lane's read of
+  the copied script before it ran. A
+  service restart interrupted one edit
+  call during the setup, on
+  fetch_base61.py's import line, and its
+  effect stands verified applied on
+  read-back before the script ran. The
+  read-back's first fetch read the
+  CodeQL run's id at the workflow-runs
+  endpoint and stood refused at 404, the
+  id naming a check run and not a
+  workflow run, and the run's
+  disposition stands read at its own
+  check-run endpoint in the second
+  fetch, as WW-334 records. The second
+  fetch's contents-API read of main's
+  CONTRACT.md returned zero chars, the
+  file standing over a megabyte on main,
+  and the blob route in the base
+  extraction supplied the file whole
+  with its identity recomputed. The
+  codespace start probe stood refused
+  under the billing disallowance at the
+  round's gate, as WW-336 records. The
+  dateforms probe's first bank
+  (probe_dateforms61.out) holds every
+  reading failing on the record's defect
+  check under this lane's hand-rolled id
+  derivation standing in for the
+  oracle's, and the probe stands
+  corrected to import the oracle's
+  derive_id, its corrected bank standing
+  at probe_dateforms61b.out. The
+  nowforms probe's first bank
+  (probe_nowforms61.out) holds its own
+  ledger-key fault, the ledger
+  document's confessions key read as
+  entries, after its 34 tally readings
+  banked, and its corrected bank stands
+  at probe_nowforms61b.out holding all
+  38 readings. The actionforms driver's
+  first run failed at AF-L10 on this
+  lane's expectation serialization, the
+  appended claim's non-ASCII subject
+  standing escaped in the expectation
+  where both arms write it raw
+  (actionforms61_smoke.log), and the
+  expectation stands corrected to the
+  measured byte form, its second run
+  passing whole
+  (actionforms61_smoke2.log). Chain A's
+  launcher queued on the build slot from
+  2026-12-02T18:15:36Z behind other
+  lines' slot holds, its chain starting
+  at 2026-12-02T18:23:09Z, as WW-335
+  records. The closure commit stands
+  pushed before the PR's creation, PR
+  120 standing created at the closure
+  head (8c9458ee), the slice head
+  (e37c1eb4) standing superseded as the
+  branch's head before any step 0 hand
+  stood on it, and step 0 stands taken
+  at the closure and final heads, the
+  slice head carrying no step 0 account
+  against the standing per-head form.
+  The copied compose and
+  stage-completion scripts carried the
+  stale append_items60 import, found at
+  this lane's read of both scripts
+  before either ran and corrected to
+  append_items61 in both. The closure
+  head's first three polls stood before
+  the shell and the gate runs
+  registered, the shell standing created
+  some nine minutes after the PR, and
+  the head's account stands completed at
+  its fifth poll. Step 0 at the round's
+  heads stands as follows. Step 0 at the
+  closure head (8c9458ee): the Trunk
+  note (7355477801, created
+  2026-12-02T19:00:18Z) stands unedited
+  at 403 chars at every poll, its text
+  banked whole at trunk61_c1.txt through
+  trunk61_c5.txt; CodeRabbit's shell
+  (7355692523, created
+  2026-12-02T19:08:51Z) stands at 5,190
+  chars in progress at the fourth poll
+  (shell61_c4.txt), its labeled Run ID
+  line reading
+  9b358beb-fa64-484d-be6d-d0cf6e7462e8,
+  and settled at 8,584 chars at the
+  fifth (shell61_c5.txt, last edited
+  2026-12-02T19:13:12Z), in walkthrough
+  form, Merge Risk Low, carrying no Run
+  ID line, its identifiers standing as
+  checkbox identifiers; one review
+  stands at this head (6157177774,
+  COMMENTED, submitted
+  2026-12-02T19:12:56Z, banked whole at
+  review61_6157177774_c5.txt at 5,173
+  chars) carrying two actionable Minor
+  findings (review comment 4774590179,
+  banked whole at
+  reviewcomment61_4774590179_c5.txt at
+  2,279 chars, and review comment
+  4774590192, banked whole at
+  reviewcomment61_4774590192_c5.txt at
+  1,819 chars): the first, on WW-337's
+  NOWFORMS61 tally count, stands INVALID
+  against the driver's own cell table,
+  fourteen tally landings and three
+  tally refusals standing as its
+  seventeen tally cells and the -05:00
+  spelling standing celled at tally and
+  at ledger as two distinct cells in the
+  standing NF-C1 form, the driver's
+  asserted total standing at 36 in its
+  own passing run, and the finding
+  stands dismissed with its one-line
+  reason in the gate report, its
+  embedded agent-prompt boilerplate
+  dispositioned on its merits and not
+  followed; the second, on this item's
+  STEP0PASSAGE token, stands cured in
+  this completion by the round's own
+  staging device, this full form
+  carrying the account in the token's
+  place; the body stands read at every
+  poll (prbody61_c1.txt at 24,748 chars,
+  equal to the composed body with no
+  append standing, and prbody61_c4.txt
+  and prbody61_c5.txt at 25,235 chars),
+  CodeRabbit's summary append standing
+  at the body's end at 487 chars from
+  the fourth poll, banked whole at
+  summary_append61.txt, landed with the
+  shell's in-progress form; three check
+  runs stand in progress at the first
+  poll, four stand at the second and
+  third (the three Analyze runs success
+  and CodeQL queued), seven stand at the
+  fourth (the two gate runs success and
+  CodeRabbit in progress), and seven
+  stand at the fifth, six completed (the
+  two gate runs, the three Analyze runs,
+  and CodeRabbit, every one success) and
+  CodeQL standing queued. The round's
+  negatives stand in full: the codespace
+  gate never ran and no local fallback
+  gate was run in its place; no README
+  change and no source change stand in
+  this round; storefront item 3 stands
+  DIVERGED and not repaired; WW-62
+  stands carried; CodeQL run
+  143608841676's final disposition
+  stands unstated, the run standing
+  queued at this round's read; and no
+  finding stands dismissed silently
+  anywhere in this round, the one
+  dismissal standing with its one-line
+  reason in the gate report. This item
+  states the round's closure and its
+  events in its own text; the gate's
+  bank naming stands in WW-336 scoped to
+  the banks it names, and the
+  regression's launches stand stated in
+  WW-335.
