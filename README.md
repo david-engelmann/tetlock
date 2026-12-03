@@ -8,13 +8,42 @@ Approvals in agent tools ask the wrong question. They show a command and ask whe
 
 ![ci](https://github.com/david-engelmann/tetlock/actions/workflows/ci.yml/badge.svg)
 
-## Run it
+## 30-second run
 
-From a clone, run one view over the sample record in the test fixtures. The first `cargo run` compiles the crate and its two pinned git dependencies. A view only reads the record, so the fixture is left as it was.
+From a clone, build once, then confess, grade and read the wall over a fresh record in a temporary directory. The first build compiles the crate and its two pinned git dependencies.
 
 ```sh
 git clone https://github.com/david-engelmann/tetlock.git
 cd tetlock
+cargo build --quiet
+rec="$(mktemp -d)/record.jsonl"
+./target/debug/tetlock confess "$rec" --action rotate-keys --sentence "Every client reconnects with the new key within the hour." --due 2026-03-04 --at 2026-03-02T08:00:00Z --asserter agent --approval "change 7"
+./target/debug/tetlock grade "$rec" --confession claim-b92f990b63a4a250 --grade broke --happened "Two batch workers kept the old key until they were restarted." --at 2026-03-03T10:00:00Z --asserter operator --evidence trace:rotate-run-2
+./target/debug/tetlock wall --date 2026-03-03 "$rec"
+```
+
+```text
+claim-b92f990b63a4a250
+claim-a2132c8cc3190838
+{
+  "week": "2026-W10",
+  "broke": [
+    {
+      "action": "rotate-keys",
+      "sentence": "Every client reconnects with the new key within the hour.",
+      "happened": "Two batch workers kept the old key until they were restarted.",
+      "outcome": "claim-a2132c8cc3190838"
+    }
+  ],
+  "ungraded": []
+}
+```
+
+In plain words: before rotating the keys, the agent confessed "Every client reconnects with the new key within the hour." The next day the operator graded that sentence broke, because two batch workers kept the old key until they were restarted. Each command prints the id of the claim it appended. Ids are derived from each claim's content and its position in the record, so the same commands print the same ids on every run. The wall for that week puts the broken sentence next to what happened.
+
+The tally view over the sample record in the test fixtures counts confessions by state and grade. A view only reads the record, so the fixture is left as it was.
+
+```sh
 cargo run --quiet -- tally --now 2026-01-09T00:00:00Z tests/fixtures/record_synthetic.jsonl
 ```
 
