@@ -30615,8 +30615,19 @@ reviews, before the repair code).
   failures (dateforms63.log,
   nowforms63.log, actionforms63.log,
   confessionforms63.log,
-  commandforms63.log).
-
+  commandforms63.log). Step 0 at the
+  slice head generated no finding
+  against this item's text: the
+  CodeRabbit shell's completed review of
+  the slice head states that no
+  actionable comments were generated in
+  it, and no review and no review
+  comment stands at the slice head at
+  any poll; the shell's one inconclusive
+  pre-merge check, its Title check
+  against the pull request's title,
+  stands dispositioned in the lane's
+  gate report and touches no item text.
 
 - WW-348. Round 63's closure. The round
   stands: WW-344 (PR 122's read-back in
@@ -30630,8 +30641,16 @@ reviews, before the repair code).
   HTTP 402), WW-347 (the surfaces at 236
   cells, with COMMANDFORMS63 the fresh
   surface), and this item; the CONTRACT
-  records 63 of 100. Step 0 at the slice
-  head (5777ad2c) stands at eight polls
+  records 63 of 100. The chain stands at
+  three commits, each carrying
+  CONTRACT.md alone: the slice
+  (5777ad2c, tree e0a5c1c7, WW-344 to
+  WW-347), the closure (9fe0df57, tree
+  47dae4de, WW-348 in its closure form),
+  and the completion (this commit,
+  WW-347 and WW-348 in their full
+  accounts), on main 4c1d7ee0. Step 0 at
+  the slice head stands at eight polls
   (s1 to s8), banked per form in the
   lane's scratch: two comments stand,
   the Trunk note (7869837573, 403 chars
@@ -30684,9 +30703,58 @@ reviews, before the repair code).
   progress at s1, s2, and s3 and
   completed success from s4 on). No
   reviews and no review comments stand
-  at any poll at the slice head. The
-  round's environmental events stand:
-  the codespace start probe's HTTP 402
+  at any poll at the slice head. Step 0
+  at the closure head stands at five
+  polls (c1 to c5), banked per form: two
+  comments stand, the Trunk note
+  unchanged and the shell edited for the
+  closure cycle, at c1 at 15,323 chars
+  (updated 2026-12-19T15:53:05Z, banked
+  at shell63_c1.txt) carrying a
+  rate-limit banner at its head, the
+  closure cycle's own review standing
+  rate-limited, its new
+  run-configuration section naming Run
+  ID
+  9c5425ee-d862-4a5c-a9fa-edf641399abc;
+  at c2 at 12,581 chars (updated
+  2026-12-19T15:55:02Z, the banner
+  removed, banked at shell63_c2.txt); at
+  c3 at 12,606 chars (updated
+  2026-12-19T15:55:52Z, its Title check
+  passage reworded again, banked at
+  shell63_c3.txt); at c4 at 12,555 chars
+  (updated 2026-12-19T15:57:00Z, banked
+  at shell63_c4.txt); and at c5 at
+  12,587 chars (updated
+  2026-12-19T15:57:57Z, banked at
+  shell63_c5.txt), any later edit
+  standing banked per form at its own
+  poll. The shell appended nothing to
+  the body at the closure head (the body
+  standing at its composed 29,366 chars
+  at c1). The shell's completed review
+  states that no actionable comments
+  were generated in it, and its Title
+  check stands inconclusive again in its
+  new wording under the same
+  disposition. Seven check runs stand at
+  the head (gate twice success, Analyze
+  (python) and (actions) success, and
+  CodeQL success at every poll, Analyze
+  (rust) in progress at c1 and completed
+  success from c2 on, and the CodeRabbit
+  check run completed neutral at this
+  head). No reviews and no review
+  comments stand at any poll at the
+  closure head. Step 0 at the final head
+  stands banked per form at every poll
+  the lane takes there (the f-polls),
+  its account standing in the body's
+  Step 0 section at that head and in the
+  lane's gate report. The round's
+  environmental events stand: the
+  codespace start probe's HTTP 402
   refusal stands in WW-346's own
   account; setup63.py's first run caught
   stage_completion63.py's stale import
@@ -30728,27 +30796,28 @@ reviews, before the repair code).
   its marker) reads 0 tokens over this
   round's item texts as staged, the
   composed body, and the gate report at
-  the slice head; the whole staged
-  CONTRACT reads exactly three brace
-  forms, each standing in predecessor
-  text (the dollar-brace-WHICH templated
-  bank-name form in Rounds 51 and 52
-  items), none in this round's items.
-  Item 3 of the storefront census stands
-  DIVERGED on tetlock, carried by name:
-  the repository description and the
+  every head (the slice head's scan
+  banked at tokens_slice63.out, the
+  closure head's at
+  tokens_closure63.out, and the final
+  head's at tokens_final63.out); the
+  whole staged CONTRACT reads exactly
+  three brace forms, each standing in
+  predecessor text (the
+  dollar-brace-WHICH templated bank-name
+  form in Rounds 51 and 52 items), none
+  in this round's items. Item 3 of the
+  storefront census stands DIVERGED on
+  tetlock, carried by name: the
+  repository description and the
   Cargo.toml field stand byte-equal at
   133 chars, and README line 3 reads the
   178-char sentence; WW-62 carried. No
   local gate ran, no local fallback ran,
   and no README text changed at this
-  round. This item's closure form
-  carries the slice head's step 0
-  account; the closure and final heads'
-  step 0 accounts stand carried in this
-  item's completion form. This item's
-  claims stand scoped to the banks and
-  texts this item names, and every
-  figure in it stands verified against
-  its named bank at the lane's own hand
-  before this item shipped.
+  round. This item's claims stand scoped
+  to the banks and texts this item
+  names, and every figure in it stands
+  verified against its named bank at the
+  lane's own hand before this item
+  shipped.
