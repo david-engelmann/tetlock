@@ -31372,3 +31372,71 @@ reviews, before the repair code).
   invocation's stdin standing closed and
   no file named for the dash standing
   created.
+
+
+- WW-353. Round 64's closure. The round
+  stands: WW-349 (PR 124's read-back in
+  the remedy's form, with the
+  placeholder scan's coverage claim
+  corrected in one line and item 3 of
+  the storefront census carried
+  DIVERGED), WW-350 (the standing
+  regression at 658 cells with chain A
+  apart at 98 cases and 591 steps),
+  WW-351 (the gate as one codespace
+  start probe refused with HTTP 402),
+  WW-352 (the surfaces at 296 cells,
+  with RECORDFORMS64 the fresh surface),
+  and this item; the CONTRACT records 64
+  of 100. Step 0 at the slice head
+  stands banked per form in the lane's
+  scratch and stands carried in full in
+  this item's completion form. The
+  round's environmental events stand:
+  the codespace start probe's HTTP 402
+  refusal stands in WW-351's own
+  account; chain B's first launch stood
+  queued on the shared build slot and
+  died unrun in this box's service
+  restart, and chain A lost two launches
+  the same way and at its launching
+  shell's teardown, each banked in
+  WW-350's account; chain A's third
+  launch stood killed unrun by this lane
+  after the slot's unbounded queue, and
+  chain A stands complete at its fourth
+  launch run directly under chain64a.sh
+  without the launcher's flock, the
+  deviation and its reasons banked at
+  chain64a_launch3_killed.txt and stated
+  in WW-350; and the chain B status
+  log's chainb62 echo naming stands as a
+  bank-text artifact in WW-350's
+  account. The placeholder scan
+  (scan_tokens64.py, its planted control
+  reading its brace token and its
+  marker) reads 0 tokens over this
+  round's item texts as staged, the
+  composed body, and the gate report at
+  the slice head, each of those texts
+  standing scanned in the bank the claim
+  names (tokens_slice64.out). Item 3 of
+  the storefront census stands DIVERGED
+  on tetlock, carried by name: the
+  repository description and the
+  Cargo.toml field stand byte-equal at
+  133 chars, and README line 3 reads the
+  178-char sentence; WW-62 carried. No
+  local gate ran, no local fallback ran,
+  and no README text changed at this
+  round. This item's closure form
+  carries the round's account with the
+  slice head's step 0 standing in
+  summary; the slice, closure, and final
+  heads' step 0 accounts stand carried
+  in this item's completion form. This
+  item's claims stand scoped to the
+  banks and texts this item names, and
+  every figure in it stands verified
+  against its named bank at the lane's
+  own hand before this item shipped.
