@@ -32100,7 +32100,6 @@ reviews, before the repair code).
   naming all six missing options under
   the confess usage).
 
-
 - WW-358. Round 65's closure. The round
   stands: WW-354 (PR 126's read-back in
   the remedy's form, with the three
@@ -32121,16 +32120,114 @@ reviews, before the repair code).
   WW-357 (the surfaces at 352 cells,
   with EXTRAFORMS65 the fresh surface),
   and this item; the CONTRACT records 65
-  of 100. Step 0 at the slice head
-  stands banked per form in the lane's
-  scratch and stands carried in full in
-  this item's completion form; the poll
-  scripts' census output, the check runs
-  included, stands banked at every poll
-  of this round under per-poll filenames
-  in the lane's scratch. The round's
-  environmental events stand: the
-  codespace start probe's HTTP 402
+  of 100. The chain stands at three
+  commits, each carrying CONTRACT.md
+  alone: the slice (b529fb3c, tree
+  8db2e616, WW-354 to WW-357), the
+  closure (ec1eb0c5, tree e257eaf2,
+  WW-358 in its closure form), and the
+  completion (this commit, WW-358 in its
+  full account, WW-357 standing in the
+  form it was staged), on main 3ba84b2b.
+  Step 0 at the slice head stands at six
+  polls (s1 to s6), banked per form in
+  the lane's scratch, the census output
+  at every poll banked under per-poll
+  filenames, the check runs included:
+  two comments stand, the Trunk note
+  (7876364178, 403 chars at its live
+  form, created 2026-12-19T23:05:56Z,
+  banked at trunk65_s1.txt and standing
+  unchanged at every later poll) and the
+  CodeRabbit shell (7876365303),
+  standing at its in-progress form at
+  5,586 chars at s1 and s2 (created
+  2026-12-19T23:06:01Z, its labeled
+  run-configuration line naming Run ID
+  c880c103-3e70-481f-a105-24bb2ab2a434,
+  banked at shell65_s1.txt and its s2
+  copy), then edited to its completed
+  form at 13,376 chars at s3 (updated
+  2026-12-19T23:09:40Z, banked at
+  shell65_s3.txt), standing unchanged at
+  s4, edited once more at s5 to 13,039
+  chars (updated 2026-12-19T23:14:25Z,
+  banked at shell65_s5.txt), and edited
+  at s6 to 12,963 chars (updated
+  2026-12-19T23:16:47Z, its merge-risk
+  badge and Title check passage reworded
+  at each edit, its Run ID and its
+  no-actionable-comments statement
+  standing unchanged, banked at
+  shell65_s6.txt). The completed shell
+  states that no actionable comments
+  were generated in its review, at
+  Minimal merge risk; its one
+  inconclusive pre-merge check, its
+  Title check against this pull
+  request's title, stands dismissed in
+  the lane's gate report with its
+  one-line reason, the title standing in
+  the programme's settled per-round
+  form. The shell appended its
+  release-notes summary to the body
+  before s3 (the body standing at 24,472
+  chars against its composed 24,057 at
+  creation, the append banked at
+  summary_append65_s3.txt), and the
+  slice re-patch restored the body whole
+  without it, the body standing
+  byte-equal to its re-patched form at
+  s5 and s6. Seven check runs stand at
+  the head, the census at every poll
+  standing banked at checks65_s1.json
+  through checks65_s6.json (gate twice
+  success, Analyze (rust), (python), and
+  (actions) success, CodeQL completed
+  neutral at s1 and completed success
+  from s2 on, and the CodeRabbit check
+  run in progress at s1 and s2 and
+  completed success at s3). No reviews
+  and no review comments stand at any
+  poll at the slice head. Step 0 at the
+  closure head stands at three polls (c1
+  to c3), banked per form: two comments
+  stand, the Trunk note unchanged and
+  the shell edited for the closure cycle
+  to 13,016 chars at c1 (updated
+  2026-12-19T23:23:03Z, banked at
+  shell65_c1.txt), standing unchanged at
+  c2 and c3, its labeled
+  run-configuration line still naming
+  Run ID
+  c880c103-3e70-481f-a105-24bb2ab2a434.
+  The shell appended nothing to the body
+  at the closure head (the body standing
+  at its composed 29,486 chars at c1 and
+  byte-equal at c3, body reads standing
+  banked at this head's polls). The
+  shell's completed review states that
+  no actionable comments were generated
+  in it, and its Title check stands
+  inconclusive again in its new wording
+  under the same disposition. Seven
+  check runs stand at the head (gate
+  twice success, Analyze (rust),
+  (python), and (actions) success,
+  CodeQL success, and the CodeRabbit
+  check run completed neutral at this
+  head), the census at every poll
+  standing banked at checks65_c1.json
+  through checks65_c3.json. No reviews
+  and no review comments stand at any
+  poll at the closure head. Step 0 at
+  the final head stands banked per form
+  at every poll the lane takes there
+  (the f-polls), its account standing in
+  the body's Step 0 section at that head
+  and in the lane's gate report. The
+  round's environmental events stand:
+  the codespace start probe's HTTP 402
   refusal stands in WW-356's own
   account; the gated chain's first
   launch died unrun at its launch, its
@@ -32151,21 +32248,48 @@ reviews, before the repair code).
   every shape, the event banked at
   probe_actionforms65_first.out, and the
   probe stands corrected and re-run
-  clean at probe_actionforms65.out; and
-  the chain B status log's chainb62 echo
-  naming stands as a bank-text artifact
-  in WW-355's account. The placeholder
-  scan (scan_tokens65.py, its planted
-  control reading its brace token and
-  its marker) reads 0 tokens over this
+  clean at probe_actionforms65.out; the
+  copied body composer carried the
+  predecessor round's module name in its
+  import line, corrected at this lane's
+  hand before the composer first ran, no
+  body standing composed under the stale
+  import, and the copied completion
+  stager carried the same stale import,
+  its first run failing on it with no
+  staging produced, the import corrected
+  and the stager re-run clean;
+  scan_tokens65.py stood absent from
+  setup65.py's copy list and stands
+  copied forward by hand with the
+  round's substitutions before its first
+  use; and the chain B status log's
+  chainb62 echo naming stands as a
+  bank-text artifact in WW-355's
+  account. The placeholder scan
+  (scan_tokens65.py, its planted control
+  reading its brace token and its
+  marker) reads 0 tokens over this
   round's item texts as staged, the
   composed body, and the gate report at
-  the slice head, the body as composed
-  at creation standing scanned in
-  tokens_slice65.out and the body as
-  re-patched whole at the slice head
-  standing scanned in
-  tokens_slice65_repatch.out. Item 3 of
+  every head, each head's bank scanning
+  all three texts (tokens_slice65.out
+  over the body as composed at creation
+  and tokens_slice65_repatch.out over
+  the body as re-patched whole at the
+  slice head, tokens_closure65.out, and
+  tokens_final65.out); the whole staged
+  CONTRACT reads exactly three brace
+  forms, all of them the standing WHICH
+  token in braces in predecessor items
+  (Rounds 51 and 52), as the Round 64
+  spec review located them. The poll
+  scripts' census output, the check runs
+  included, stands banked at every poll
+  of this round under per-poll filenames
+  in the lane's scratch, and no run
+  standing in any text of this round
+  rests on an unbanked census. Item 3 of
   the storefront census stands DIVERGED
   on tetlock, carried by name: the
   repository description and the
@@ -32174,14 +32298,9 @@ reviews, before the repair code).
   178-char sentence; WW-62 carried. No
   local gate ran, no local fallback ran,
   and no README text changed at this
-  round. This item's closure form
-  carries the round's account with the
-  slice head's step 0 standing in
-  summary; the slice, closure, and final
-  heads' step 0 accounts stand carried
-  in this item's completion form. This
-  item's claims stand scoped to the
-  banks and texts this item names, and
-  every figure in it stands verified
-  against its named bank at the lane's
-  own hand before this item shipped.
+  round. This item's claims stand scoped
+  to the banks and texts this item
+  names, and every figure in it stands
+  verified against its named bank at the
+  lane's own hand before this item
+  shipped.
