@@ -30616,3 +30616,139 @@ reviews, before the repair code).
   nowforms63.log, actionforms63.log,
   confessionforms63.log,
   commandforms63.log).
+
+
+- WW-348. Round 63's closure. The round
+  stands: WW-344 (PR 122's read-back in
+  the remedy's form, with the three
+  one-line statements and item 3 of the
+  storefront census carried DIVERGED),
+  WW-345 (the standing regression at 598
+  cells with chain A apart at 98 cases
+  and 591 steps), WW-346 (the gate as
+  one codespace start probe refused with
+  HTTP 402), WW-347 (the surfaces at 236
+  cells, with COMMANDFORMS63 the fresh
+  surface), and this item; the CONTRACT
+  records 63 of 100. Step 0 at the slice
+  head (5777ad2c) stands at eight polls
+  (s1 to s8), banked per form in the
+  lane's scratch: two comments stand,
+  the Trunk note (7869837573, 403 chars
+  at its live form, created
+  2026-12-19T15:39:57Z, banked at
+  trunk63_s1.txt and standing unchanged
+  at every later poll) and the
+  CodeRabbit shell (7869840810),
+  standing at its in-progress form at
+  5,586 chars at s1, s2, and s3 (created
+  2026-12-19T15:40:11Z, its labeled
+  run-configuration line naming Run ID
+  fe63a93f-333b-4a4e-94c2-171986f92f4b,
+  banked at shell63_s1.txt and its s2
+  and s3 copies), then edited through
+  its completed forms at 12,687 chars at
+  s4 (updated 2026-12-19T15:45:23Z,
+  banked at shell63_s4.txt), at 12,624
+  chars at s5 (updated
+  2026-12-19T15:46:09Z, its Title check
+  passage reworded, banked at
+  shell63_s5.txt), at 12,580 chars at s6
+  (updated 2026-12-19T15:46:37Z, banked
+  at shell63_s6.txt), and at 12,586
+  chars at s7 (updated
+  2026-12-19T15:47:26Z, banked at
+  shell63_s7.txt), standing unchanged at
+  s8 (banked at shell63_s8.txt). The
+  completed shell states that no
+  actionable comments were generated in
+  its review; its one inconclusive
+  pre-merge check, its Title check
+  against this pull request's title,
+  stands dismissed in the lane's gate
+  report with its one-line reason, the
+  title standing in the programme's
+  settled per-round form. The shell
+  appended its release-notes summary to
+  the body before s1 (the body standing
+  at 21,753 chars against its composed
+  21,212 at creation, the append banked
+  at summary_append63_s1.txt), and the
+  slice re-patch restored the body whole
+  without it at 21,222 chars. Seven
+  check runs stand at the head at every
+  poll (gate twice success, Analyze
+  (rust), (python), and (actions)
+  success, and CodeQL success at every
+  poll, and the CodeRabbit check run in
+  progress at s1, s2, and s3 and
+  completed success from s4 on). No
+  reviews and no review comments stand
+  at any poll at the slice head. The
+  round's environmental events stand:
+  the codespace start probe's HTTP 402
+  refusal stands in WW-346's own
+  account; setup63.py's first run caught
+  stage_completion63.py's stale import
+  of the round module at its final
+  assert, the same defect class as Round
+  62's third standards Minor, the
+  substitution standing added to
+  setup63.py's critical list, its copied
+  outputs cleared, and its second run
+  standing clean;
+  extend_actionforms63.py failed twice
+  on its docstring anchors before its
+  third run stood clean, and
+  extend_confessionforms63.py failed
+  once on its probe-passage anchor
+  before its second run stood clean;
+  compose_body63.py failed at its first
+  run on its stale import of the round
+  module and stands corrected before any
+  body stood composed from it; the three
+  chain launches' first attempts died at
+  exec on their copied launch scripts'
+  missing execute bits, the failures
+  banked at
+  chainb63_launch1_execfail.log,
+  chain63a_launch1_execfail.log, and
+  gated63_launch1_execfail.log, the bits
+  standing restored and each chain
+  standing complete at its second
+  launch; and the chain launches stood
+  queued on the shared build slot behind
+  other lines' holds, chain B's window
+  opening after 2 probes at
+  2026-12-19T15:10:35Z and chain A's
+  window opening after 2 probes at
+  2026-12-19T15:19:00Z. The placeholder
+  scan (scan_tokens63.py, its planted
+  control reading its brace token and
+  its marker) reads 0 tokens over this
+  round's item texts as staged, the
+  composed body, and the gate report at
+  the slice head; the whole staged
+  CONTRACT reads exactly three brace
+  forms, each standing in predecessor
+  text (the dollar-brace-WHICH templated
+  bank-name form in Rounds 51 and 52
+  items), none in this round's items.
+  Item 3 of the storefront census stands
+  DIVERGED on tetlock, carried by name:
+  the repository description and the
+  Cargo.toml field stand byte-equal at
+  133 chars, and README line 3 reads the
+  178-char sentence; WW-62 carried. No
+  local gate ran, no local fallback ran,
+  and no README text changed at this
+  round. This item's closure form
+  carries the slice head's step 0
+  account; the closure and final heads'
+  step 0 accounts stand carried in this
+  item's completion form. This item's
+  claims stand scoped to the banks and
+  texts this item names, and every
+  figure in it stands verified against
+  its named bank at the lane's own hand
+  before this item shipped.
