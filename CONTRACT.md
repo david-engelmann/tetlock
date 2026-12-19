@@ -32099,3 +32099,89 @@ reviews, before the repair code).
   options absent, the required wording
   naming all six missing options under
   the confess usage).
+
+
+- WW-358. Round 65's closure. The round
+  stands: WW-354 (PR 126's read-back in
+  the remedy's form, with the three
+  one-line statements standing in it:
+  WW-352's RECORDFORMS64 freshness
+  sentence standing wider than the
+  record in its spelling-shape limb, the
+  slice head's s1 to s5 check-run
+  censuses standing in no bank in Round
+  64, and the Round 64 gate report's
+  execute-bits clause standing in no
+  clause of WW-349 to WW-353 and nowhere
+  in the body), WW-355 (the standing
+  regression at 714 cells with chain A
+  apart at 98 cases and 591 steps),
+  WW-356 (the gate as one codespace
+  start probe refused with HTTP 402),
+  WW-357 (the surfaces at 352 cells,
+  with EXTRAFORMS65 the fresh surface),
+  and this item; the CONTRACT records 65
+  of 100. Step 0 at the slice head
+  stands banked per form in the lane's
+  scratch and stands carried in full in
+  this item's completion form; the poll
+  scripts' census output, the check runs
+  included, stands banked at every poll
+  of this round under per-poll filenames
+  in the lane's scratch. The round's
+  environmental events stand: the
+  codespace start probe's HTTP 402
+  refusal stands in WW-356's own
+  account; the gated chain's first
+  launch died unrun at its launch, its
+  launching exec session's process group
+  torn down as the session closed, the
+  event banked at
+  gated65_launch1_dead.txt and stated in
+  WW-355, and the gated chain stands
+  complete at its second launch run
+  detached under setsid; chain B and
+  chain A each stand complete at their
+  first launches; the actionforms
+  probe's first run failed on the
+  probe's own expected-line
+  construction, the arms agreeing with
+  each other and the derived ids
+  agreeing with the verify bank's at
+  every shape, the event banked at
+  probe_actionforms65_first.out, and the
+  probe stands corrected and re-run
+  clean at probe_actionforms65.out; and
+  the chain B status log's chainb62 echo
+  naming stands as a bank-text artifact
+  in WW-355's account. The placeholder
+  scan (scan_tokens65.py, its planted
+  control reading its brace token and
+  its marker) reads 0 tokens over this
+  round's item texts as staged, the
+  composed body, and the gate report at
+  the slice head, the body as composed
+  at creation standing scanned in
+  tokens_slice65.out and the body as
+  re-patched whole at the slice head
+  standing scanned in
+  tokens_slice65_repatch.out. Item 3 of
+  the storefront census stands DIVERGED
+  on tetlock, carried by name: the
+  repository description and the
+  Cargo.toml field stand byte-equal at
+  133 chars, and README line 3 reads the
+  178-char sentence; WW-62 carried. No
+  local gate ran, no local fallback ran,
+  and no README text changed at this
+  round. This item's closure form
+  carries the round's account with the
+  slice head's step 0 standing in
+  summary; the slice, closure, and final
+  heads' step 0 accounts stand carried
+  in this item's completion form. This
+  item's claims stand scoped to the
+  banks and texts this item names, and
+  every figure in it stands verified
+  against its named bank at the lane's
+  own hand before this item shipped.
