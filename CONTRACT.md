@@ -31576,3 +31576,526 @@ reviews, before the repair code).
   verified against its named bank at the
   lane's own hand before this item
   shipped.
+
+
+- WW-354. Round 65's read-back of PR
+  126, Round 64's pull request, stands
+  discharged in the remedy's form, each
+  predecessor claim below standing
+  re-read at this round's hand against
+  banks verified on disk, the readings
+  banked under this round's fetch banks
+  (fetch126.py's banks: pr126_at65.json,
+  pr126_body_at65.txt,
+  pr126_comments_at65.json with its
+  per-form comment banks
+  pr126_comment_7873912181_at65.txt,
+  pr126_comment_7873913467_at65.txt,
+  pr126_comment_7874264833_at65.txt, and
+  pr126_comment_7875400464_at65.txt,
+  pr126_reviews_at65.json,
+  pr126_review_comments_at65.json,
+  pr126_commits_at65.json,
+  pr126_checks_final_at65.json,
+  pr126_codeql_finalhead_at65.json,
+  pr126_merge_commit_at65.json,
+  main_at65.json, and repo_at65.json).
+  The Trunk note 7873912181 stands at
+  its 228-char merged form (created
+  2026-12-19T20:09:38Z, updated
+  2026-12-19T20:41:34Z), byte-equal at
+  this hand to the Round 64 lane's
+  post-landing bank trunk64_merged.txt
+  in ww64-scratch and to its red team's
+  bank rt_comment_7873912181.txt in
+  ww64-reviews/rt. The shell 7873913467
+  stands at 12,409 chars in its standing
+  post-landing form (created
+  2026-12-19T20:09:43Z, updated
+  2026-12-19T20:32:49Z), byte-equal at
+  this hand to the Round 64 lane's
+  post-landing bank shell64_merged.txt
+  and to its red team's bank
+  rt_comment_7873913467.txt, its labeled
+  run-configuration line carrying Run ID
+  183b9323-524b-455b-9cbf-6f9f13846584.
+  Merge comment 7874264833, the words
+  /trunk merge at 12 chars, stands
+  posted 2026-12-19T20:34:31Z by the
+  Round 64 lane's census-first script.
+  PR 126 stands merged
+  2026-12-19T20:41:33Z by trunk-io[bot]
+  as squash
+  3ba84b2b0caed6bef5a7b7e39ec9c76014274410,
+  single parent e6bea6a6, at tree
+  b64322c63677a7950d4cf597d2ae34968ddf7c82
+  identical to the reviewed final head
+  49acefb3c90cfc393b3de406a62a893a17fb498b.
+  The chain stands at three commits on
+  refine/ww-round64 from main e6bea6a6,
+  every commit CONTRACT.md alone: slice
+  2cd73b60 (tree
+  05968787b1f5bb8328988310c7fe9871abdd9f72,
+  WW-349 to WW-352), closure b1dd5499
+  (tree
+  28c5219c3ad3165e2603e0ec847a77fa319611d4,
+  WW-353 standing in its closure form),
+  and completion 49acefb3 (tree
+  b64322c63677a7950d4cf597d2ae34968ddf7c82,
+  WW-352 and WW-353 standing in full).
+  The body stands at 55,842 chars with
+  the owner's completion record appended
+  after the landing, read back at this
+  hand; the owner's landing comment
+  7875400464 (6,001 chars, posted
+  2026-12-19T21:56:07Z) carries this
+  round's charges. The body's opening
+  summary and its Review readiness
+  Summary state the chain at three
+  commits as a count, and its readiness
+  Verified names all three pushed trees
+  in full with the exact commands. Step
+  0 at the slice head stands at six
+  polls (s1 to s6): the Trunk note at
+  403 chars in its live form unchanged
+  throughout; the shell in progress at
+  5,586 chars at s1 and s2 under Run ID
+  183b9323-524b-455b-9cbf-6f9f13846584,
+  edited to its completed form at 12,745
+  chars at s3 (updated
+  2026-12-19T20:13:01Z), unchanged at s4
+  and s5, and edited once more at s6 to
+  12,418 chars (updated
+  2026-12-19T20:18:18Z); the shell's
+  summary append standing before s3 (the
+  body at 27,301 chars against its
+  composed 26,706 at creation, banked at
+  summary_append64_s3.txt) and removed
+  by the re-patch at 27,826 chars; seven
+  check runs standing at the head as the
+  round's texts state them (gate twice
+  success, Analyze (rust), (python), and
+  (actions) success, CodeQL completed
+  success from s2 on with its s1 census
+  reading completed neutral, and the
+  CodeRabbit check run in progress at s1
+  and s2 and completed success at s5),
+  the s1 to s5 check-run readings
+  standing as the second statement below
+  bounds them; no review and no review
+  comment at any poll. Step 0 at the
+  closure head stands at three polls (c1
+  to c3): the note unchanged, the shell
+  edited for the closure cycle to 12,525
+  chars (updated 2026-12-19T20:23:46Z)
+  and unchanged at c2 and c3, its Run ID
+  standing unchanged; no append standing
+  at this head (the body at its composed
+  32,561 chars at c1 and byte-equal at
+  c3); seven check runs with CodeQL
+  success and the CodeRabbit check run
+  completed neutral; no review and no
+  review comment at any poll. Step 0 at
+  the final head stands at four polls
+  (f1 to f4): the note unchanged, the
+  shell at 12,465 chars at f1 (updated
+  2026-12-19T20:30:47Z) and 12,409 chars
+  at f3 (updated 2026-12-19T20:32:49Z);
+  no append, the final body at 41,101
+  chars standing byte-equal; seven check
+  runs all completed with CodeRabbit
+  neutral; no review and no review
+  comment at any poll. The queue polls
+  stand at three (q1 to q3): the note at
+  its 138-char waiting form, the queue
+  run standing stated as queued at q1
+  and q2 and in progress at q3, as it
+  stood at each poll's instant. The
+  post-landing hand stands: the body at
+  41,101 chars byte-equal, the note at
+  its 228-char merged form, the shell
+  unchanged at 12,409 chars, and all
+  eight hosted runs completed, the
+  eighth standing as the queue's own
+  Trunk Merge Queue (main) run at
+  success. CodeQL stands completed
+  success at the final head (its check
+  run 155933076292, started
+  2026-12-19T20:29:21Z and completed
+  2026-12-19T20:29:22Z, standing read at
+  its own endpoint at this hand).
+  CodeRabbit's one inconclusive Title
+  check stands dismissed in the Round 64
+  gate report with its one-line reason,
+  its premise verified against the
+  shipped title64.txt, the title
+  standing in the programme's settled
+  per-round form. The gate's resolution
+  stands in one line: Round 64's one
+  codespace start probe
+  (cs_start_probe64.sh) stood refused
+  with HTTP 402 on the account billing
+  disallowance, probe exit 1, banked at
+  cs_start_probe64.log at 346 bytes, so
+  the gate never ran and no local gate
+  ran in its place, and WW-351's account
+  stands scoped to exactly the two banks
+  it names. Spec fidelity stands
+  WITHHELD with one Minor: WW-352's
+  RECORDFORMS64 freshness sentence
+  stands wider than the record in its
+  spelling-shape limb, as the first
+  statement below states. Standards
+  stands WITHHELD with two Minors: the
+  slice head's check-run censuses at
+  polls s1 to s5 stand in no bank, as
+  the second statement below states; and
+  the Round 64 gate report's Events
+  paragraph closes with an execute-bits
+  clause standing in the gate report
+  alone, as the third statement below
+  states. Red team stands WITHHELD with
+  one Minor, converging on the slice
+  head's s1 to s5 check-run banking gap,
+  its own re-runs standing at 23 of 23
+  banks identical after its named
+  normalizations. WW-352's RECORDFORMS64
+  freshness sentence stands wider than
+  the record in its spelling-shape limb,
+  WW-172's path-postures surface
+  (pathpostures28.py, P01 to P10) having
+  celled several of Round 64's spelling
+  shapes under the filesystem-posture
+  framing (P02 as RC-R3's shape, P03 and
+  P04 as RC-R1's and RC-R7's, P05 as
+  RC-L9's, P07 adjacent to RC-L4 and
+  RC-L11, and P08 near-exact as
+  RC-L10's), neither the sentence nor
+  the proposal census behind it naming
+  WW-172. The slice head's check-run
+  censuses at polls s1 to s5 stand in no
+  bank in Round 64, the checks64 banks
+  standing at s6 and every later poll
+  alone, the transient readings the
+  texts state for those polls resting on
+  the lane's composed texts alone,
+  against the texts' claim of per-form
+  banking complete at every poll. The
+  Round 64 gate report's Events
+  paragraph closes with the clause that
+  the launch scripts' execute bits stood
+  set before the first launch so Round
+  63's exec-bit deaths did not recur,
+  that clause standing in no clause of
+  WW-349 to WW-353 and nowhere in the
+  body, under the gate report's own
+  framing sentence claiming each listed
+  event stands in the items and in the
+  body.
+
+- WW-355. The standing regression stands
+  at 714 cells all passing on the
+  standing binary (sha256 11326b45, full
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
+  copied from Round 64's banked binary
+  into target-base65/debug/tetlock and
+  re-hashed at this round's hand, every
+  code file standing identical at
+  3ba84b2b under fetch_base65.py's
+  manifest diff): chain B at 12 cells
+  (10 pins cells and 2 pin tests:
+  pins65.py, verify_pins65.py, and
+  oracle65.py, banked at pins65.log at
+  1,178 bytes, verify_pins65.log at 346
+  bytes, and oracle65.log at 823 bytes,
+  each stage's exit line standing in its
+  bank) and the gated chain at 702 cells
+  over nineteen stages, every stage exit
+  0 (battery 24, battery2 22, sentence
+  38, class 18, whitespace 28,
+  outputforms 33, evidenceforms 36,
+  repeat 26, orderforms 29, vieworder
+  29, dueboundary 40, atforms 27,
+  dateforms 86, nowforms 36, actionforms
+  74, confessionforms 37, commandforms
+  57, recordforms 45, and extraforms 17,
+  banked at battery65.log,
+  battery2_65.log, sentence65.log,
+  class65.log, whitespace65.log,
+  outputforms65.log,
+  evidenceforms65.log,
+  repeatforms65.log, orderforms65.log,
+  vieworder65.log, dueboundary65.log,
+  atforms65.log, dateforms65.log,
+  nowforms65.log, actionforms65.log,
+  confessionforms65.log,
+  commandforms65.log, recordforms65.log,
+  and extraforms65.log, the launch's
+  status standing at
+  gated65_launch2_status.txt, exit 0);
+  chain A stands apart at 98 cases, 591
+  steps, and 0 failures
+  (differential65_proof.log at 4,728
+  bytes, DIFFERENTIAL_EXIT 0). No
+  deferral sentence stands in this item.
+  The chain launches' events stand as
+  events of this round, each banked: the
+  gated chain's first launch died unrun
+  at its launch (its launching exec
+  session's process group torn down as
+  the session closed, the launcher gone
+  at this lane's check minutes later, no
+  instant or status bank standing for
+  it, the event banked at
+  gated65_launch1_dead.txt, the Round 64
+  chain A first launch's death in the
+  same form); the gated chain stands
+  complete at its second launch (launch
+  2026-12-19T22:35:42Z, its window open
+  after 2 probes at
+  2026-12-19T22:35:48Z, exit 0 at
+  2026-12-19T22:53:52Z), run detached
+  under setsid after the first launch's
+  death. Chain B stands complete at its
+  first launch (launch
+  2026-12-19T22:34:31Z, its window open
+  after 2 probes at
+  2026-12-19T22:34:37Z, CHAIN B DONE at
+  2026-12-19T22:43:44Z, CHAINB65_EXIT
+  0). Chain A stands complete at its
+  first launch (launch
+  2026-12-19T22:44:25Z, its own
+  two-probe window open at
+  2026-12-19T22:45:08Z with the
+  differential launching at that
+  instant, DIFFERENTIAL_EXIT 0 at
+  2026-12-19T22:54:30Z). None of the
+  dead launches is a gate run, and none
+  counts in this item's figures. The
+  chain B status log's header and
+  closing lines carry its copied launch
+  script's chainb62 echo naming,
+  standing as a bank-text artifact of
+  the copied script, no figure in this
+  item resting on those lines.
+
+- WW-356. The gate stands as one start
+  probe of the tetlock-build codespace,
+  banked at this round.
+  cs_start_probe65.sh, written in the
+  Round 57 form (the codespace named
+  tetlock-build-w4j4779gxwg29x57, the
+  proxy variables unset for the ssh
+  process only), ran once on 2026-12-19:
+  its start attempt at
+  2026-12-19T22:18:41Z stood refused
+  with HTTP 402 (usage of this codespace
+  is currently disallowed, a billing
+  issue standing on the account), and
+  the probe exited 1 at
+  2026-12-19T22:18:45Z, the attempt
+  banked at cs_start_probe65.log at 346
+  bytes. The codespace gate never runs,
+  and no local fallback gate stands run
+  in its place. This item's gate account
+  stands scoped to the two banks it
+  names (cs_start_probe65.sh and
+  cs_start_probe65.log) and claims no
+  more. The merge verdict for this round
+  rests, under the standing rule, on the
+  hosted runs at the pull request's
+  heads and the owner's three reviews.
+
+- WW-357. The surfaces stand at 352
+  cells over seven batteries.
+  DATEFORMS65 stands at 86 cells and
+  NOWFORMS65 at 36 cells, each carrying
+  its standing cells unchanged, their
+  predecessors' charges standing
+  discharged in their own docstrings.
+  ACTIONFORMS65 stands at 74 cells: the
+  Round 64 red team's verify bank
+  (rt_verify64.out in ww64-reviews/rt)
+  fourteen one-step-past action shapes
+  stand celled, re-measured at this
+  round's probe (probe_actionforms65.py,
+  banked at probe_actionforms65.out,
+  every reading agreeing with the bank
+  byte for byte) before the driver was
+  extended: eight landings at AF-L30 to
+  AF-L37 (the ideographic space U+3000
+  with the zero-width space U+200B,
+  landing verbatim with its derived id
+  claim-c591d3fcd8efd027; U+200B with
+  U+3000, claim-f22f1cee9662eb3d; the
+  byte order mark U+FEFF doubled,
+  claim-0633b95bec5aa6f5; U+FEFF with a
+  trailing space,
+  claim-37a1857d1e66dea1; U+200B with
+  U+FEFF, claim-42968c518b96521b; the
+  equals form of U+3000 with U+200B,
+  standing as AF-L30's own id
+  claim-c591d3fcd8efd027; the ogham
+  space mark U+1680 with U+200B,
+  claim-27faee5d6f43adaa; and U+200B
+  with a trailing letter,
+  claim-5989333ee5e30983), and six
+  refusals at AF-R27 to AF-R32 (U+3000
+  with the narrow no-break space U+202F;
+  tab with newline and space; the
+  vertical tab with the form feed; the
+  next-line U+0085; the figure space
+  U+2007; and the paragraph separator
+  U+2029, each refusing on both arms at
+  exit 1 with the words error, the
+  action names nothing and the record
+  standing); the ACTIONFORMS64 scoped
+  law sentence holds in substance at all
+  fourteen, as the verify bank itself
+  read it (any composition containing a
+  character outside the arms' tables
+  lands verbatim, and the wholly-table
+  compositions refuse), so the boundary
+  the sentence states stands celled at
+  that boundary in the surface's own
+  cells. CONFESSIONFORMS65 stands at 37
+  cells and COMMANDFORMS65 at 57 cells,
+  each carrying its standing cells
+  unchanged; the verify bank's
+  command-form readings (CM-R19's alone
+  form, CM-R20's followed form, and
+  CM-V1 in the bank's argv form) stand
+  as the bank's own verifications of
+  those standing cells, no new shape
+  standing in them. RECORDFORMS65 stands
+  at 45 cells: the Round 64 red team's
+  attack bank (rt_attack_record64.out in
+  ww64-reviews/rt) twenty-five shapes
+  stand celled, re-measured at this
+  round's probe (probe_recordforms65.py,
+  banked at probe_recordforms65.out,
+  every reading agreeing with the bank
+  byte for byte) before the driver was
+  extended: sixteen landings at RC-L12
+  to RC-L27 (the double-slash spelling
+  appending to the file under sub; the
+  ./sub/../ spelling and the absolute
+  spelling carrying a sub/.. detour each
+  appending at the bare name; the
+  slash-dot spelling reading the file at
+  ledger; the trailing-space name, the
+  missing name at confess, the lone dash
+  at confess with its stdin closed, and
+  the dangling symlink's target each
+  standing created holding the appended
+  claim alone, minted at position 0 with
+  its derived id claim-f00940c6246794d1;
+  the newline-bearing name and the
+  uppercase name each appending to the
+  file they name; the hard link
+  appending, the record grown under both
+  names; the 255-character segment
+  appending; the tilde name appending;
+  the path through a symlinked directory
+  appending at the record; the
+  trailing-slash spelling reading the
+  file at ledger; and the dotdot
+  identity, a confess at
+  sub/../record.jsonl standing read back
+  at ledger at the bare name among three
+  confessions), each seeded append
+  carrying the standing confession with
+  its derived id claim-0ad50142f1b7093c,
+  and nine refusals at RC-R10 to RC-R18
+  (the slash-dotdot spelling at ledger
+  in the no-such-record wording naming
+  the spelling; the missing name at
+  tally in the same wording; the dot
+  token at ledger, the dotslash token at
+  confess, and the empty token at ledger
+  each in the defects wording naming a
+  dot; the dotdot token at grade in the
+  defects wording naming the token; the
+  symlink-to-directory token at confess
+  in the defects wording naming the
+  link; the 256-character segment at
+  confess in the operating system's own
+  error wording naming the name; and the
+  directory's trailing-slash spelling at
+  ledger in the defects wording naming
+  the directory). EXTRAFORMS65 stands at
+  17 cells, the fresh surface: the
+  second positional's forms across the
+  command layer, proposed in this
+  round's progress.md before any probe
+  ran, its freshness sentence standing
+  in the scoped form (the plain tally
+  form celled as a step of WW-167's A02
+  and the after-complete-ledger form
+  celled at WW-347's CM-R18 standing as
+  the measured limbs, carried by name
+  here and not re-celled, and the census
+  behind the proposal naming every
+  standing item that measured any limb
+  of the ground: WW-167, WW-347, WW-302,
+  WW-307, WW-352, and WW-157), every
+  reading established on both arms at
+  this round's probe
+  (probe_extraform65.py, banked at
+  probe_extraform65.out, the two arms
+  agreeing byte for byte at every shape)
+  before the driver was written: XF-C1
+  cells the control, the standing
+  single-positional ledger invocation
+  landing with the standing document;
+  XF-R1 to XF-R9, XF-R12, and XF-R14 to
+  XF-R16 refuse the second positional at
+  exit 2 with the unrecognized-arguments
+  wording under the top-level usage
+  line, naming the extra token alone
+  (the record spelling handed twice at
+  ledger; a second token naming a file
+  that does not stand; the seeded record
+  standing second behind a first token
+  naming a file that does not stand, the
+  parser refusing the second token
+  before any record stands read; the
+  extra token at confess, grade, and
+  wall standing after the complete
+  options; the extra token at tally
+  standing before its --now; the extra
+  token at ledger standing among its
+  options; the record handed by its ./
+  spelling first at wall with its bare
+  spelling standing second; the extra
+  token at tally standing after its
+  completed --now; and the empty string
+  standing as the second positional at
+  ledger, named in the wording as the
+  empty name), the record standing byte
+  for byte and no file created in every
+  case, XF-R12's wording naming the
+  extras together in their standing
+  order where a foreign flag stands
+  beside the extra token; and XF-R10,
+  XF-R11, and XF-R13 cell the precedence
+  standing where a required argument
+  stands missing, the missing-required
+  refusal firing first under the
+  command's own usage line with the
+  extra token unnamed (at ledger under
+  the double-dash separator, the record,
+  the extra token, and the --now token
+  standing as three positionals, the
+  required wording naming the missing
+  --now under the ledger usage; at
+  confess with its --approval missing
+  beside the extra token, the required
+  wording naming the missing approval
+  under the confess usage; and at
+  confess under the double-dash
+  separator with the record and an extra
+  token standing after it and its
+  options absent, the required wording
+  naming all six missing options under
+  the confess usage).
