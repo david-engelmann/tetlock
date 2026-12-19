@@ -31373,7 +31373,6 @@ reviews, before the repair code).
   no file named for the dash standing
   created.
 
-
 - WW-353. Round 64's closure. The round
   stands: WW-349 (PR 124's read-back in
   the remedy's form, with the
@@ -31388,55 +31387,192 @@ reviews, before the repair code).
   WW-352 (the surfaces at 296 cells,
   with RECORDFORMS64 the fresh surface),
   and this item; the CONTRACT records 64
-  of 100. Step 0 at the slice head
-  stands banked per form in the lane's
-  scratch and stands carried in full in
-  this item's completion form. The
-  round's environmental events stand:
-  the codespace start probe's HTTP 402
+  of 100. The chain stands at three
+  commits, each carrying CONTRACT.md
+  alone: the slice (2cd73b60, tree
+  05968787, WW-349 to WW-352), the
+  closure (b1dd5499, tree 28c5219c,
+  WW-353 in its closure form), and the
+  completion (this commit, WW-352 and
+  WW-353 in their full accounts), on
+  main e6bea6a6. Step 0 at the slice
+  head stands at six polls (s1 to s6),
+  banked per form in the lane's scratch:
+  two comments stand, the Trunk note
+  (7873912181, 403 chars at its live
+  form, created 2026-12-19T20:09:38Z,
+  banked at trunk64_s1.txt and standing
+  unchanged at every later poll) and the
+  CodeRabbit shell (7873913467),
+  standing at its in-progress form at
+  5,586 chars at s1 and s2 (created
+  2026-12-19T20:09:43Z, its labeled
+  run-configuration line naming Run ID
+  183b9323-524b-455b-9cbf-6f9f13846584,
+  banked at shell64_s1.txt and its s2
+  copy), then edited to its completed
+  form at 12,745 chars at s3 (updated
+  2026-12-19T20:13:01Z, banked at
+  shell64_s3.txt), standing unchanged at
+  s4 and s5, and edited once more at s6
+  to 12,418 chars (updated
+  2026-12-19T20:18:18Z, its merge-risk
+  badge and Title check passage
+  reworded, its Run ID and its
+  no-actionable-comments statement
+  standing unchanged, banked at
+  shell64_s6.txt). The completed shell
+  states that no actionable comments
+  were generated in its review; its one
+  inconclusive pre-merge check, its
+  Title check against this pull
+  request's title, stands dismissed in
+  the lane's gate report with its
+  one-line reason, the title standing in
+  the programme's settled per-round
+  form. The shell appended its
+  release-notes summary to the body
+  before s3 (the body standing at 27,301
+  chars against its composed 26,706 at
+  creation, the append banked at
+  summary_append64_s3.txt), and the
+  slice re-patch restored the body whole
+  without it at 27,826 chars, the body
+  standing byte-equal to its re-patched
+  form at s6. Seven check runs stand at
+  the head (gate twice success, Analyze
+  (rust), (python), and (actions)
+  success, CodeQL completed success from
+  s2 on, its s1 census reading completed
+  neutral, and the CodeRabbit check run
+  in progress at s1 and s2 and completed
+  success at s5). No reviews and no
+  review comments stand at any poll at
+  the slice head. Step 0 at the closure
+  head stands at three polls (c1 to c3),
+  banked per form: two comments stand,
+  the Trunk note unchanged and the shell
+  edited for the closure cycle to 12,525
+  chars at c1 (updated
+  2026-12-19T20:23:46Z, banked at
+  shell64_c1.txt), standing unchanged at
+  c2 and c3, its labeled
+  run-configuration line still naming
+  Run ID
+  183b9323-524b-455b-9cbf-6f9f13846584.
+  The shell appended nothing to the body
+  at the closure head (the body standing
+  at its composed 32,561 chars at c1 and
+  byte-equal at c3, body reads standing
+  banked at this head's polls). The
+  shell's completed review states that
+  no actionable comments were generated
+  in it, and its Title check stands
+  inconclusive again in its new wording
+  under the same disposition. Seven
+  check runs stand at the head (gate
+  twice success, Analyze (rust),
+  (python), and (actions) success,
+  CodeQL success, and the CodeRabbit
+  check run completed neutral at this
+  head). No reviews and no review
+  comments stand at any poll at the
+  closure head. Step 0 at the final head
+  stands banked per form at every poll
+  the lane takes there (the f-polls),
+  its account standing in the body's
+  Step 0 section at that head and in the
+  lane's gate report. The round's
+  environmental events stand: the
+  codespace start probe's HTTP 402
   refusal stands in WW-351's own
-  account; chain B's first launch stood
-  queued on the shared build slot and
-  died unrun in this box's service
-  restart, and chain A lost two launches
-  the same way and at its launching
-  shell's teardown, each banked in
-  WW-350's account; chain A's third
-  launch stood killed unrun by this lane
-  after the slot's unbounded queue, and
-  chain A stands complete at its fourth
-  launch run directly under chain64a.sh
-  without the launcher's flock, the
-  deviation and its reasons banked at
-  chain64a_launch3_killed.txt and stated
-  in WW-350; and the chain B status
-  log's chainb62 echo naming stands as a
-  bank-text artifact in WW-350's
-  account. The placeholder scan
-  (scan_tokens64.py, its planted control
-  reading its brace token and its
-  marker) reads 0 tokens over this
-  round's item texts as staged, the
-  composed body, and the gate report at
-  the slice head, each of those texts
-  standing scanned in the bank the claim
-  names (tokens_slice64.out). Item 3 of
-  the storefront census stands DIVERGED
-  on tetlock, carried by name: the
-  repository description and the
+  account; this box's service restart
+  killed chain B's first launch and
+  chain A's second launch while both
+  stood queued on the shared build slot,
+  no stage of either chain having run,
+  the kills banked at
+  chains_killed_restart.txt and verified
+  at 2026-12-19T18:15:31Z; chain A's
+  first launch attempt died unrun at its
+  launch, its launching shell's process
+  group torn down as its exec session
+  closed, the launcher never standing
+  up, the event banked at
+  chain64a_launch1_dead.txt; chain A's
+  third launch stood queued on the slot
+  behind another bench's corpus build
+  past 2026-12-19T19:40Z with the queue
+  unbounded, and this lane killed it
+  unrun at 19:41Z, its driver log
+  standing empty, and ran chain A as its
+  fourth launch directly under
+  chain64a.sh without the launcher's
+  flock, the kill, the deviation, and
+  its reasons banked at
+  chain64a_launch3_killed.txt, chain A
+  standing complete at that launch (its
+  own two-probe window open at
+  2026-12-19T19:42:19Z, the
+  differential's window open at
+  19:42:43Z, exit 0 at 19:57:10Z); chain
+  B stands complete at its second launch
+  (its window open after 2 probes at
+  2026-12-19T18:21:51Z, CHAIN B DONE at
+  18:29:43Z); the chain B status log's
+  header and closing lines carry its
+  copied launch script's chainb62 echo
+  naming, standing as a bank-text
+  artifact of the copied script, no
+  figure in this round resting on those
+  lines; compose_body64.py failed at its
+  first run on its stale import of the
+  round module (from append_items63
+  import) and stands corrected before
+  any body stood composed from it;
+  scan_tokens64.py stood absent from
+  setup64.py's copy list and stands
+  copied forward by hand with the
+  round's substitutions before its first
+  use, setup64.py itself and both
+  extension scripts standing clean at
+  their first runs; and the slice push's
+  own post-push blob read-back met one
+  HTTP 401 (bad credentials) after the
+  branch stood moved, the pushed tree
+  standing verified independently by
+  verify_tree64.py, blob for blob. The
+  placeholder scan (scan_tokens64.py,
+  its planted control reading its brace
+  token and its marker) reads 0 tokens
+  over this round's item texts as
+  staged, the composed body, and the
+  gate report at every head, each head's
+  bank scanning all three of those texts
+  (the slice head's scan banked at
+  tokens_slice64.out, the closure head's
+  at tokens_closure64.out, and the final
+  head's at tokens_final64.out); the
+  whole staged CONTRACT reads exactly
+  three brace forms, each standing in
+  predecessor text (the
+  dollar-brace-WHICH templated bank-name
+  form in Rounds 51 and 52 items), none
+  in this round's items (banked at
+  contract_tokens_slice64.out,
+  contract_tokens_closure64.out, and
+  contract_tokens_final64.out). Item 3
+  of the storefront census stands
+  DIVERGED on tetlock, carried by name:
+  the repository description and the
   Cargo.toml field stand byte-equal at
   133 chars, and README line 3 reads the
   178-char sentence; WW-62 carried. No
   local gate ran, no local fallback ran,
   and no README text changed at this
-  round. This item's closure form
-  carries the round's account with the
-  slice head's step 0 standing in
-  summary; the slice, closure, and final
-  heads' step 0 accounts stand carried
-  in this item's completion form. This
-  item's claims stand scoped to the
-  banks and texts this item names, and
-  every figure in it stands verified
-  against its named bank at the lane's
-  own hand before this item shipped.
+  round. This item's claims stand scoped
+  to the banks and texts this item
+  names, and every figure in it stands
+  verified against its named bank at the
+  lane's own hand before this item
+  shipped.
