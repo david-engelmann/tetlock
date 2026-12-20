@@ -35902,44 +35902,39 @@ reviews, before the repair code).
   exit, no output, and no record byte at
   any landing.
 
-
 - WW-383. Round 70 stands at 70 of 100.
-  PR 138 stands open at the closure
-  head. This item's account stands in
-  the form this head carries: the slice
-  head's step 0 account stands in this
-  item and in the body's Step 0 section
-  at this head; the amendment head's
-  step 0 account stands in this item and
-  in the lane's gate report, the body's
-  Step 0 section carrying it at this
-  head in its deferral form; the closure
+  PR 138 stands open at the final head.
+  This item's account stands in full:
+  the slice head's, the amendment
+  head's, and the closure head's step 0
+  accounts stand in this item and in the
+  body's Step 0 section; the final
   head's step 0 account stands in the
-  lane's gate report at this head and
-  stands in this item and in the body at
-  the completion head; the final head's
-  step 0 account stands in the body's
-  Step 0 section at that head and in the
-  lane's gate report, each home stated
-  as it stands in the shipped texts. The
-  round's chain stands at four commits
-  on refine/ww-round70 from main
-  e202bf6d, every commit CONTRACT.md
-  alone: slice c50620f7 (tree
+  body's Step 0 section at that head and
+  in the lane's gate report, each home
+  stated as it stands in the shipped
+  texts. The round's chain stands at
+  four commits on refine/ww-round70 from
+  main e202bf6d, every commit
+  CONTRACT.md alone: slice c50620f7
+  (tree
   99a4b5b8d65e247570056050b30fb3fce52336fa;
   WW-379 to WW-382), amendment 33bc1f7c
   (tree
   c8c40fcd8f8fadeeff30e9cc0a3c3d9a45c11646;
-  WW-379 corrected), closure (this item
-  standing in its closure form), and
-  completion (this item standing in
-  full). Step 0 at the slice head
-  (c50620f7) stands at six polls (s1 to
-  s6), banked per form in the lane's
-  scratch (poll_step0_70.py), the census
-  output at every poll banked under
-  per-poll filenames (checks70_s1.json
-  to checks70_s6.json), the check runs
+  WW-379 corrected), closure b8905e6a
+  (tree
+  3552e082eb98e88f8487bf6f8102f5b35f09e9ce;
+  this item standing in its closure
+  form), and completion (this item
+  standing in full). Step 0 at the slice
+  head (c50620f7) stands at six polls
+  (s1 to s6), banked per form in the
+  lane's scratch (poll_step0_70.py), the
+  census output at every poll banked
+  under per-poll filenames
+  (checks70_s1.json to
+  checks70_s6.json), the check runs
   included: the body stands at 26,388
   chars at s1; two comments stand from
   s2, the Trunk note (7891885954, 403
@@ -36036,35 +36031,54 @@ reviews, before the repair code).
   success, the CodeRabbit check run
   completed neutral); no new review and
   no new review comment at any poll.
-  Step 0 at the closure head stands
-  banked per form at every poll the lane
-  takes there (the c-polls), its account
-  standing in the lane's gate report at
-  this head and in this item and in the
-  body at the completion head. The
-  placeholder scan stands at 0 tokens
-  over the three texts at the slice and
-  amendment heads (tokens_slice70.out
-  and tokens_amendment70.out, each
-  head's bank scanning all three texts
-  standing at that head: the staged
-  CONTRACT item texts, the body as
-  composed at that head, and the gate
-  report; the scan's planted control
-  standing proven on a brace token and a
-  marker token in every run), and the
-  closure head's bank stands at
-  tokens_closure70.out in the same form.
-  The round's events stand each in its
-  own clause: the gate's one start probe
-  stood refused with HTTP 402, standing
-  at WW-381; fetch_base70.py's first run
-  died on a credential surrogate
-  exchange timeout after the main ref,
-  the parentage, and the tree stood
-  verified and before the blob downloads
-  completed, its re-run standing as the
-  fetch of record
+  Step 0 at the closure head (b8905e6a)
+  stands at three polls (c1 to c3),
+  banked per form with the census output
+  at every poll (checks70_c1.json to
+  checks70_c3.json): the note unchanged
+  at its 403-char live form; the shell
+  edited for the closure cycle to 9,577
+  chars at c1 (updated
+  2026-12-20T18:31:35Z) and unchanged at
+  c2 and c3; the review and its two
+  review comments standing at their
+  addressed forms at every poll; the
+  body standing at its patched form at
+  43,866 chars at every poll, no append
+  standing at this head; seven check
+  runs all completed at every poll (six
+  success, the CodeRabbit check run
+  completed neutral); no new review and
+  no new review comment at any poll.
+  Step 0 at the final head stands banked
+  per form at every poll the lane takes
+  there (the f-polls), its account
+  standing in the body's Step 0 section
+  at that head and in the lane's gate
+  report. The placeholder scan stands at
+  0 tokens over the three texts at every
+  head (tokens_slice70.out at the slice
+  head, tokens_amendment70.out at the
+  amendment head, tokens_closure70.out
+  at the closure head, and the final
+  head's bank standing at
+  tokens_final70.out, each head's bank
+  scanning all three texts standing at
+  that head: the staged CONTRACT item
+  texts, the body as composed at that
+  head, and the gate report; the scan's
+  planted control standing proven on a
+  brace token and a marker token in
+  every run). The round's events stand
+  each in its own clause: the gate's one
+  start probe stood refused with HTTP
+  402, standing at WW-381;
+  fetch_base70.py's first run died on a
+  credential surrogate exchange timeout
+  after the main ref, the parentage, and
+  the tree stood verified and before the
+  blob downloads completed, its re-run
+  standing as the fetch of record
   (fetch_base70_run1_dead.out); the
   copied compose_body70.py and
   stage_completion70.py carried the
@@ -36171,8 +36185,12 @@ reviews, before the repair code).
   of its banks landed, its re-run
   standing as the poll of record, no
   remote effect standing from the killed
-  call; and the chain B status log's
-  opening echo reads chainb62 launch, a
+  call; the first closure-head c2 poll
+  call died on a credential surrogate
+  exchange timeout, its re-run standing
+  as the poll of record (poll70_c2.out);
+  and the chain B status log's opening
+  echo reads chainb62 launch, a
   bank-text artifact of the copied
   launcher standing as text only. Item 3
   of the storefront census stands
@@ -36184,11 +36202,9 @@ reviews, before the repair code).
   at this hand in fetch_base70.py's
   banks. WW-62 stands carried. This item
   scopes its step 0 account as its
-  second sentence states; the
-  post-completion events (the completion
-  head's polls, the final re-patch, the
-  merge comment, the queue's polls, and
-  the post-landing hand) stand ahead of
-  this item and stand recorded in the
-  gate report and in the owner's
-  completion record.
+  second sentence states; the events
+  standing after this item's composition
+  (the merge comment, the queue's polls,
+  and the post-landing hand) stand
+  recorded in the gate report and in the
+  owner's completion record.
