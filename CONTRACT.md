@@ -32820,3 +32820,77 @@ reviews, before the repair code).
   spellings the arms agree at the pinned
   texts; and the variable's reach stops
   at the help and usage texts.
+
+
+- WW-363. Round 66's closure. The round
+  stands: WW-359 (PR 128's read-back in
+  the remedy's form, with the three
+  verdicts standing in it at one line
+  each, spec fidelity APPROVE with no
+  findings, standards APPROVE with no
+  findings, and red team APPROVE with no
+  findings), WW-360 (the standing
+  regression at 754 cells with chain A
+  apart at 98 cases and 591 steps),
+  WW-361 (the gate as one codespace
+  start probe refused with HTTP 402),
+  WW-362 (the surfaces at 392 cells,
+  with EXTRAFORMS66 celling the Round 65
+  red team's eighteen shapes and
+  WIDTHFORMS66 the fresh surface), and
+  this item; the CONTRACT records 66 of
+  100. Step 0 at the slice head stands
+  banked per form in the lane's scratch
+  and stands carried in full in this
+  item's completion form; the poll
+  scripts' census output, the check runs
+  included, stands banked at every poll
+  of this round under per-poll filenames
+  in the lane's scratch. The round's
+  environmental events stand: the
+  codespace start probe's HTTP 402
+  refusal stands in WW-361's own
+  account; a service restart on
+  2026-12-20 killed chain B's first
+  launch after its window opened and the
+  gated chain's first launch after nine
+  stages stood complete, the events
+  banked at chainb66_launch1_dead.txt
+  and gated66_launch1_dead.txt and
+  stated in WW-360, and the gated
+  chain's second launch stands stopped
+  at this lane's hand after its battery2
+  stage exited 1 on the first launch's
+  debris in its standing work directory,
+  the event banked at
+  gated66_launch2_dead.txt and stated in
+  WW-360; chain B stands complete at its
+  second launch, the gated chain at its
+  third launch on fresh trees, and chain
+  A at its first launch. The placeholder
+  scan (scan_tokens66.py, its planted
+  control reading its brace token and
+  its marker) reads 0 tokens over this
+  round's item texts as staged, the
+  composed body, and the gate report at
+  the slice head, the scan banked at
+  tokens_slice66.out. Item 3 of the
+  storefront census stands DIVERGED on
+  tetlock, carried by name: the
+  repository description and the
+  Cargo.toml field stand byte-equal at
+  133 chars, and README line 3 reads the
+  178-char sentence; WW-62 carried. No
+  local gate ran, no local fallback ran,
+  and no README text changed at this
+  round. This item's closure form
+  carries the round's account with the
+  slice head's step 0 standing in
+  summary; the slice, closure, and final
+  heads' step 0 accounts stand carried
+  in this item's completion form. This
+  item's claims stand scoped to the
+  banks and texts this item names, and
+  every figure in it stands verified
+  against its named bank at the lane's
+  own hand before this item shipped.
