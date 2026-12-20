@@ -35308,7 +35308,7 @@ reviews, before the repair code).
 
 - WW-379. Round 69 stands discharged. PR
   136 stands created at
-  2026-12-20T12:56:54Z, open, its base
+  2026-12-20T13:13:52Z, open, its base
   main at 56e2eac5, the slice head
   6c4c16fd standing first, and it stands
   merged at 2026-12-20T13:50:59Z as
@@ -35343,87 +35343,104 @@ reviews, before the repair code).
   every poll under per-poll filenames in
   the checks69 banks, and every figure
   below stands re-read from its bank at
-  this hand. At the slice head's eight
-  polls (s1 at 2026-12-20T12:58:00Z, s2,
-  s3, s4, s5 at 13:35:31Z, s6, and the
-  two landing polls of the read-back):
-  the Trunk note 7879582733 stands
-  created at 13:13:56Z at its 403-char
-  live form and stands at that form
-  through the head; the CodeRabbit shell
-  7879583908 stands created at 13:14:02Z
-  at 5,586 chars in progress at s1,
-  stands in progress at s2 with one
-  hosted run in progress, and at s2 the
-  body carries CodeRabbit's summary
-  append (the body standing at 25,253
-  chars against the composed 24,815, the
-  append banked at
-  summary_append69_s2.txt at 438 bytes),
-  the append standing removed by the
-  re-patch whole at s3 with the body
-  standing at 24,815 chars; at s3 the
-  shell stands in progress at 12,694
-  chars with seven runs standing, six
-  completed (five success, the
-  CodeRabbit run neutral) and one in
-  progress; at s4 the shell stands
-  completed at 13,254 chars under Run ID
-  886178f1 with seven runs all completed
-  (six success, the CodeRabbit run
-  neutral); s5 and s6 stand identical to
-  s4 in every figure. At the closure
-  head's three polls (c1 at 13:36:29Z,
-  c2, c3): the shell stands edited to
-  15,503 chars carrying Run ID 7e23cae4
-  on its labeled run-configuration line
-  as it stands, at c1 with seven runs
-  standing, six completed success and
-  the CodeRabbit run in progress, at c2
-  the CodeRabbit run completed neutral
-  and the CodeQL run standing completed
-  neutral in that poll's census, and at
-  c3 the shell stands completed success
-  at 15,503 chars with seven runs all
-  completed. At the final head's three
-  polls and the read-back (f1 at
-  13:41:23Z, f2, f3 at 13:42:21Z, r1):
-  the shell stands edited to 15,606
-  chars under Run ID f821c7c3, at f1
-  with seven runs standing, six
-  completed (five success, the
-  CodeRabbit run neutral) and the gate
-  run in progress, f2 standing identical
-  in every figure, at f3 the shell
-  stands completed success at 15,606
-  chars with seven runs all completed
-  (six success, the CodeRabbit run
-  neutral), and at r1 the body stands
-  read back byte-equal at 35,964 chars
-  with the final head's step 0 account
-  standing in full in its Step 0
-  section, the note at its 403-char live
-  form, and the shell at 15,606 chars
-  completed. The merge comment
-  7887777450 (12 chars, the bare /trunk
-  merge) stands posted at
-  2026-12-20T13:43:42Z by
-  post_merge69.py, its script censusing
-  first and asserting the pull request
-  live at the final head before its one
-  POST. At the queue's four polls (q1 at
-  13:44:03Z, q2, q3, q4 at 13:51:31Z):
-  the note stands at its 403-char live
-  form at q1 with the queue run
-  156235509059 standing queued, stands
-  at its 138-char WAITING form at q2 and
-  q3 with no in-progress form standing
-  at any poll, and stands at its
-  228-char merged form at q4 with the
-  queue run completed success. The
+  this hand. At the slice head's four
+  polls (s1 to s4): the Trunk note
+  7887345350 stands created at
+  2026-12-20T13:13:56Z at its 403-char
+  live form and stands unchanged at
+  every poll; the CodeRabbit shell
+  7887346991 stands created at
+  2026-12-20T13:14:02Z at 5,586 chars in
+  progress at s1, stands unchanged at
+  s2, then stands edited to its
+  completed form at 13,253 chars at s3
+  (updated 2026-12-20T13:19:19Z),
+  standing unchanged at s4, its labeled
+  run-configuration line carrying Run ID
+  c71df9fd-d251-418a-b1d0-6e7e5aa99d19
+  at every form; the shell's summary
+  append standing before s2 (the body at
+  25,253 chars against its composed
+  24,815 at creation, banked at
+  summary_append69_s2.txt) and standing
+  on the body at this head's last poll,
+  removed by the re-patch at the closure
+  head; six check runs standing at s1
+  (gate twice success, Analyze (rust),
+  (python), and (actions) in progress,
+  and the CodeRabbit check run in
+  progress) and seven from s2 on (CodeQL
+  completed success from its first
+  standing at s2, the CodeRabbit check
+  run in progress at s2 and completed
+  success at s3), every poll's census
+  banked at that poll; no review and no
+  review comment at any poll, the
+  shell's completed form stating no
+  actionable comments were generated. At
+  the closure head's two polls (c1 to
+  c2): the note unchanged, the shell
+  edited for the closure cycle to 12,733
+  chars at c1 (updated
+  2026-12-20T13:25:37Z) and unchanged at
+  c2, its labeled run-configuration line
+  carrying the same Run ID
+  c71df9fd-d251-418a-b1d0-6e7e5aa99d19
+  as it stands; no append standing at
+  this head (the body at its re-patched
+  form at 31,949 chars at c1 and
+  byte-equal at c2, body reads standing
+  banked at this head's polls); seven
+  check runs standing, at c1 six
+  completed (gate twice success, Analyze
+  (python) and (actions) success, CodeQL
+  completed neutral in that poll's
+  census, and the CodeRabbit check run
+  completed neutral) with Analyze (rust)
+  in progress, and at c2 all completed
+  (CodeQL completed success, the
+  CodeRabbit check run completed
+  neutral), every poll's census banked
+  at that poll; no review and no review
+  comment at any poll, the shell's form
+  stating no actionable comments were
+  generated. At the final head's three
+  polls and the read-back (f1 to f3,
+  r1): the shell stands edited to 12,794
+  chars (updated 2026-12-20T13:36:15Z)
+  and unchanged through r1, its labeled
+  run-configuration line carrying the
+  same Run ID as it stands; the body
+  stands at 35,054 chars at f1 to f3 and
+  stands re-patched whole to 35,964
+  chars with the final head's step 0
+  account standing in full in its Step 0
+  section, read back byte-equal at r1;
+  seven check runs all completed at
+  every poll (six success, the
+  CodeRabbit check run completed
+  neutral). The merge comment 7887777450
+  (12 chars, the bare /trunk merge)
+  stands posted at 2026-12-20T13:43:42Z
+  by post_merge69.py, its script
+  censusing first and asserting the pull
+  request live at the final head before
+  its one POST. At the queue's four
+  polls (q1 to q4): the note stands at
+  its 138-char WAITING form at q1
+  (updated 2026-12-20T13:43:55Z) with
+  the queue run 156235509059 standing
+  queued, stands at that form through q3
+  with no in-progress form standing at
+  any poll, and stands at its 228-char
+  merged form at q4 (updated
+  2026-12-20T13:51:00Z) with the queue
+  run completed success; the shell
+  stands at 12,883 chars from q1 on
+  (updated 2026-12-20T13:42:21Z). The
   post-landing hand stands banked per
   form: the note at its 228-char merged
-  form, the shell at 12,870 chars, and
+  form, the shell at 12,883 chars, and
   eight hosted runs all completed, the
   eighth standing as the queue's own.
   The Trunk note stands at its 228-char
@@ -35436,7 +35453,8 @@ reviews, before the repair code).
   at every poll of every head; the shell
   stands at 12,883 chars at this hand,
   byte-equal to shell69_merged.txt, its
-  labeled Run ID line carrying Run ID
+  labeled run-configuration line
+  carrying Run ID
   c71df9fd-d251-418a-b1d0-6e7e5aa99d19.
   No CodeRabbit review and no review
   comment stands at any poll of any
@@ -35482,7 +35500,30 @@ reviews, before the repair code).
   Cargo.toml description byte-equal at
   133 chars, README line 3 at 178 chars,
   carried by name in WW-378, not
-  repaired, not claimed passing.
+  repaired, not claimed passing. This
+  item's step 0 account stands corrected
+  at this hand against the round's banks
+  in the amendment standing between the
+  slice and closure commits: the account
+  as first staged carried the
+  predecessor round's comment
+  identifiers, shell lengths, Run IDs,
+  and poll instants, transcribed at
+  drafting from Round 69's gate report,
+  whose step 0 section carries that
+  predecessor account, against this
+  lane's own read-back banks
+  (fetch136.py) and Round 69's poll
+  banks, which agree with WW-378's
+  landed account in every figure;
+  CodeRabbit's two Minor findings at the
+  slice head (review 6431739057; review
+  comments 4994339652 and 4994339657)
+  charged the fault, each premise
+  verified valid at this hand, and the
+  repair stands confined to this item's
+  own text, the event standing in
+  WW-383.
 
 - WW-380. The standing regression stands
   green whole on the standing binary
