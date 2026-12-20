@@ -33097,15 +33097,15 @@ reviews, before the repair code).
   single parent 39cbc12a, at tree
   c9c20e12715a43809b8634250bf5a9ae93a1a20c
   identical to the reviewed final head
-  ffb752af0b51be2ab9cdcb50f7f33c84bfa7f02.
+  ffb752af569f48c0c99c032e23375d157d376f14.
   The chain stands at three commits on
   refine/ww-round66 from main 39cbc12a,
   every commit CONTRACT.md alone: slice
   540bcb53 (tree
-  bc58e6697ab8bd5dbf6c0b5aa7ef6f8f40d0e36c,
+  bc58e669b8f64451c75c6bea4de86f360b9ee199,
   WW-359 to WW-362), closure 726868c9
   (tree
-  074ab7cb80a1db4a7d8e2c9c6fdc2e90d0a9c51d,
+  074ab7cb56067f664f20cd888866f66f947a59fb,
   WW-363 standing in its closure form),
   and completion ffb752af (tree
   c9c20e12715a43809b8634250bf5a9ae93a1a20c,
