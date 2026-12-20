@@ -34407,3 +34407,133 @@ reviews, before the repair code).
   misspelled, empty, or unset move no
   exit, no output, and no record byte at
   any landing.
+
+
+- WW-373. Round 68 stands at 68 of 100.
+  The CONTRACT standing as the
+  programme's record, this item closes
+  the round in its closure form at the
+  closure head, its full account
+  standing at the completion. This
+  item's account stands scoped to the
+  slice head's step 0, to the chain
+  standing at this head, and to the
+  events standing at this head; the
+  closure head's and the final head's
+  step 0 accounts stand deferred to this
+  item's full account and to the body's
+  Step 0 section in their standing
+  forms, each account's homes stated as
+  they stand in the shipped texts at the
+  completion. The round's chain stands
+  at two commits on refine/ww-round68
+  from main 571e1ed3 as this item stands
+  in its closure form: slice bec7323c
+  (tree
+  959759423e4027c21c15d9fd3791df0c3196a69e;
+  WW-369 to WW-372) and the closure
+  commit carrying this item, its
+  completion standing ahead in the
+  chain's standing form of three
+  commits, every commit CONTRACT.md
+  alone. Step 0 at the slice head
+  (bec7323c) stands at four polls (s1 to
+  s4), banked per form in the lane's
+  scratch (poll_step0_68.py), the census
+  output at every poll banked under
+  per-poll filenames (checks68_s1.json
+  to checks68_s4.json), the check runs
+  included: two comments stand, the
+  Trunk note (7884970590, 403 chars at
+  its live form, created
+  2026-12-20T10:25:29Z, banked at
+  trunk68_s1.txt and standing unchanged
+  at every later poll) and the
+  CodeRabbit shell (7884972802),
+  standing at its in-progress form at
+  5,586 chars at s1 (created
+  2026-12-20T10:25:40Z, banked at
+  shell68_s1.txt), then edited to its
+  completed form at 12,210 chars at s2
+  (updated 2026-12-20T10:29:20Z),
+  standing unchanged at s3 and s4, its
+  labeled run-configuration line
+  carrying Run ID
+  78918a12-9168-4a13-b70c-aa59ad8657c0;
+  the shell's summary append standing
+  before s2 (the body at 26,471 chars
+  against its composed 25,977 at
+  creation, banked at
+  summary_append68_s2.txt) and standing
+  on the body at this head's last poll,
+  the re-patch standing at the closure
+  head; seven check runs standing at the
+  head (gate twice success, Analyze
+  (rust), (python), and (actions)
+  success, CodeQL completed success at
+  every poll, and the CodeRabbit check
+  run in progress at s1 and completed
+  success from s2 on), every poll's
+  census banked at that poll; no review
+  and no review comment at any poll, the
+  shell's completed form stating no
+  actionable comments were generated.
+  The shell's one inconclusive pre-merge
+  check, its Title check against the
+  pull request's title, stands dismissed
+  in the lane's gate report with its
+  one-line reason, the title standing in
+  the programme's settled per-round
+  form, verified against the shipped
+  title68.txt. The placeholder scan
+  stands at 0 tokens over the three
+  texts at the slice head
+  (tokens_slice68.out, its planted
+  control standing proven on a brace
+  token and a marker token, the three
+  texts standing as the staged CONTRACT
+  item texts at
+  items_slice68_staged.txt, the body as
+  composed at pr_body68.md, and the gate
+  report). The round's events stand each
+  in its own clause: the gate's one
+  start probe stood refused with HTTP
+  402, standing at WW-371; the gated
+  chain's first launch attempt at
+  2026-12-20T09:32Z left no instant
+  bank, no stage bank, and no standing
+  process, its launcher dying with its
+  exec session's teardown, its outer log
+  standing at 51 bytes unread when the
+  counted launch's redirect replaced it,
+  the event standing in WW-370 and in
+  the gate report; the copied
+  compose_body68.py and
+  stage_completion68.py carried the
+  standing import artifact (from
+  append_items67 import) at their copy,
+  both standing corrected to
+  append_items68 at this hand before
+  either first ran; stage68.py's first
+  run appended the slice items and
+  stopped at its closure append on this
+  item not yet drafted, the slice
+  staging standing complete; and the
+  owner's Round 68 charge text states
+  the Round 67 lane's gate report at
+  18,366 bytes, the file standing on
+  disk at 18,356 bytes, a ten-byte
+  difference in the charge text's
+  figure, no figure of this round
+  resting on it, the event standing in
+  the gate report. Item 3 of the
+  storefront census stands DIVERGED on
+  tetlock, carried by name and not
+  repaired (the repository description
+  and the Cargo.toml description
+  byte-equal at 133 chars; README line 3
+  at 178 chars), verified at this hand
+  in fetch_base68.py's banks. WW-62
+  carried. No local gate or fallback
+  ran, and no README text changed at
+  this round. The lane does not merge.
