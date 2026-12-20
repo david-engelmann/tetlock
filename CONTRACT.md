@@ -33559,3 +33559,136 @@ reviews, before the repair code).
   spelling, misspelled, or unset moves
   no exit, no output, and no record byte
   at any landing.
+
+
+- WW-368. Round 67's closure. The round
+  stands: WW-364 (PR 130's read-back in
+  the remedy's form, with the three
+  verdicts standing in it at one line
+  each, spec fidelity APPROVE with no
+  findings, standards APPROVE with no
+  findings, and red team APPROVE with no
+  findings), WW-365 (the standing
+  regression at 796 cells with chain A
+  apart at 98 cases and 591 steps),
+  WW-366 (the gate as one codespace
+  start probe refused with HTTP 402),
+  WW-367 (the surfaces at 434 cells,
+  with WIDTHFORMS67 celling the Round 66
+  red team's twenty-six shapes and
+  TZFORMS67 the fresh surface), and this
+  item; the CONTRACT records 67 of 100.
+  The chain stands at four commits, the
+  amendment among them. Step 0 at the
+  slice head and at the amendment head
+  stands banked per form in the lane's
+  scratch and stands carried in full in
+  this item's completion form; the poll
+  scripts' census output, the check runs
+  included, stands banked at every poll
+  of this round under per-poll filenames
+  in the lane's scratch. The round's
+  environmental events stand: the
+  codespace start probe's HTTP 402
+  refusal stands in WW-366's own
+  account; chain A's first attempt left
+  no instant, driver, or status bank
+  standing on disk at this round's later
+  hands and counts nowhere, and chain A
+  stands complete at its second launch,
+  the event stated in WW-365; the gated
+  chain's first launch died at its start
+  on its driver's own assertion, the
+  launcher invoked at this lane's hand
+  with its launch number and no stage
+  names, no stage output standing, and
+  its second launch died at its start on
+  the same assertion, the launcher
+  invoked with the drivers' own names
+  where the driver takes its stage keys,
+  no stage output standing, and its
+  third launch died after its battery
+  stage stood complete, its processes
+  standing absent at this lane's later
+  hand with no assertion and no stage
+  failure in any bank it left, the
+  events banked at
+  gated67_launch1_driver.log,
+  gated67_launch2_driver.log, and
+  gated67_launch3_dead.txt and stated in
+  WW-365, and the gated chain stands
+  complete at its fourth launch; chain B
+  stands complete at its first launch;
+  the copied body composer and the
+  copied completion stager each carried
+  the predecessor round's module name in
+  an import line (append_items66), both
+  corrected at this lane's hand before
+  either first ran, no body standing
+  composed and no staging produced under
+  the stale import; the owner's charge
+  text named the Round 66 red team's
+  bank rt_attack_width66_out.txt where
+  the name standing on disk is
+  rt_attack_width66.out, the bank cited
+  under its on-disk name in WW-367 and
+  in the lane's gate report; and
+  CodeRabbit's review at the slice head
+  (review 6428857780, review comment
+  4991824218, under Run ID
+  a45463fc-c4cc-45f9-841c-23ae96d00fb1
+  read from the labeled
+  run-configuration line of the review
+  form that carries it) carried one
+  Minor finding, that three of WW-364's
+  PR 130 object identifiers in their
+  full forms as staged (the final head,
+  the slice tree, and the closure tree)
+  differed from the commits API's own
+  values; the finding stands verified
+  against this lane's own fetch bank
+  (pr130_commits_at67.json) and stands
+  VALID, the three full identifiers as
+  staged having stood transcribed from
+  the round's inherited summary rather
+  than re-read from the fetch bank at
+  drafting time, a composition fault of
+  this lane, and the repair stands
+  confined in the amendment commit
+  (3d2d37a5, CONTRACT.md alone, WW-364's
+  block alone) with the body re-patched
+  whole at the amendment head, the
+  finding's embedded agent-prompt
+  boilerplate standing dispositioned on
+  its merits against the CONTRACT text
+  and never followed. The placeholder
+  scan (scan_tokens67.py, its planted
+  control reading its brace token and
+  its marker) reads 0 tokens over this
+  round's item texts as staged, the
+  composed body, and the gate report at
+  the slice head (tokens_slice67.out)
+  and over the amendment staging's item
+  texts, the re-patched body, and the
+  gate report at the amendment head
+  (tokens_slice67_repatch.out). Item 3
+  of the storefront census stands
+  DIVERGED on tetlock, carried by name:
+  the repository description and the
+  Cargo.toml field stand byte-equal at
+  133 chars, and README line 3 reads the
+  178-char sentence; WW-62 carried. No
+  local gate ran, no local fallback ran,
+  and no README text changed at this
+  round. This item's closure form
+  carries the round's account with the
+  slice and amendment heads' step 0
+  standing in summary; the slice,
+  amendment, closure, and final heads'
+  step 0 accounts stand carried in this
+  item's completion form. This item's
+  claims stand scoped to the banks and
+  texts this item names, and every
+  figure in it stands verified against
+  its named bank at the lane's own hand
+  before this item shipped.
