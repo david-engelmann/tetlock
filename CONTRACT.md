@@ -33815,3 +33815,760 @@ reviews, before the repair code).
   verified against its named bank at the
   lane's own hand before this item
   shipped.
+
+
+- WW-369. Round 68's read-back of PR
+  132, Round 67's pull request, stands
+  discharged in the remedy's form, each
+  predecessor claim below standing
+  re-read at this round's hand against
+  banks verified on disk, the readings
+  banked under this round's fetch banks
+  (fetch132.py's banks: pr132_at68.json,
+  pr132_body_at68.txt,
+  pr132_comments_at68.json with its
+  per-form comment banks
+  pr132_comment_7882263436_at68.txt,
+  pr132_comment_7882264665_at68.txt,
+  pr132_comment_7882647608_at68.txt, and
+  pr132_comment_7883947528_at68.txt,
+  pr132_reviews_at68.json,
+  pr132_review_comments_at68.json,
+  pr132_review_6428857780_at68.txt,
+  pr132_reviewcomment_4991824218_at68.txt,
+  pr132_commits_at68.json,
+  pr132_checks_final_at68.json,
+  pr132_codeql_finalhead_at68.json,
+  pr132_merge_commit_at68.json,
+  main_at68.json, and repo_at68.json).
+  The Trunk note 7882263436 stands at
+  its 228-char merged form (created
+  2026-12-20T06:59:19Z, updated
+  2026-12-20T07:37:53Z), byte-equal at
+  this hand to the Round 67 lane's
+  post-landing bank trunk67_merged.txt
+  in ww67-scratch and to its red team's
+  bank rt_pr132_issue_comments.json in
+  ww67-reviews/rt, that bank carrying
+  the note in its merged form. The shell
+  7882264665 stands at 9,314 chars in
+  its standing post-landing form
+  (created 2026-12-20T06:59:26Z, updated
+  2026-12-20T07:25:16Z), byte-equal at
+  this hand to the Round 67 lane's
+  post-landing bank shell67_merged.txt,
+  its runs link carrying the slice
+  cycle's Run ID
+  a45463fc-c4cc-45f9-841c-23ae96d00fb1,
+  that ID standing once in the shell's
+  text, stated as it stands. Merge
+  comment 7882647608, the words /trunk
+  merge at 12 chars, stands posted
+  2026-12-20T07:30:38Z by the Round 67
+  lane's census-first script. PR 132
+  stands merged 2026-12-20T07:37:51Z by
+  trunk-io[bot] as squash
+  571e1ed3970822e6e8ed02a30e905488fdc2f966,
+  single parent e76e0927, at tree
+  12b0d2532d89b0de519c235a697053c8e769ba65
+  identical to the reviewed final head
+  1e101a61dc598fac8e24cafb4dfbd69ca5375c8b.
+  The chain stands at four commits on
+  refine/ww-round67 from main e76e0927,
+  every commit CONTRACT.md alone: slice
+  1944ed47 (tree
+  5c1463113713415e8a590ff7b7b36fa74c4ca75a,
+  WW-364 to WW-367), amendment 3d2d37a5
+  (tree
+  79fa55d932bd33499af5b63c5d725c20dc6270ae,
+  WW-364's three PR 130 object
+  identifiers corrected), closure
+  4ddac611 (tree
+  9c0cfd1ad636d81877689d15651114a3243b201c,
+  WW-368 standing in its closure form),
+  and completion 1e101a61 (tree
+  12b0d2532d89b0de519c235a697053c8e769ba65,
+  WW-368 standing in full). The body
+  stands at 50,585 chars with the
+  owner's completion record appended
+  after the landing, read back at this
+  hand, its first 40,459 chars standing
+  byte-equal to the Round 67 lane's
+  final body bank; the owner's landing
+  comment 7883947528 (2,353 chars,
+  posted 2026-12-20T09:08:08Z) carries
+  this round's charges. The body's
+  opening summary and its Review
+  readiness Summary state the chain at
+  four commits as a count, and its
+  readiness Verified names all four
+  pushed trees in full with the exact
+  commands. Step 0 at the slice head
+  stands at four polls (s1 to s4): the
+  Trunk note at 403 chars in its live
+  form unchanged throughout; the shell
+  in progress at 5,586 chars at s1 and
+  s2 (created 2026-12-20T06:59:26Z),
+  edited to its completed form at 9,853
+  chars at s3 (updated
+  2026-12-20T07:03:07Z), and unchanged
+  at s4; the shell's summary append
+  standing before s2 (the body at 25,351
+  chars against its composed 24,803 at
+  creation, banked at
+  summary_append67_s2.txt) and standing
+  on the body at this head's last poll,
+  the head moving to the amendment
+  before any re-patch at this head, the
+  re-patch standing at the amendment
+  head; seven check runs standing at the
+  head (gate twice success, Analyze
+  (rust), (python), and (actions)
+  success, CodeQL completed neutral at
+  s1 and completed success from s2 on,
+  and the CodeRabbit check run in
+  progress at s1 and s2 and completed
+  success at s3), every poll's census
+  banked at that poll (checks67_s1.json
+  to checks67_s4.json); one review and
+  one review comment standing at s3 and
+  s4: CodeRabbit's review 6428857780
+  under Run ID
+  a45463fc-c4cc-45f9-841c-23ae96d00fb1,
+  read from the labeled
+  run-configuration line of the review
+  form that carries it, its review
+  comment 4991824218 carrying one Minor
+  finding, that three of WW-364's PR 130
+  object identifiers in their full forms
+  as staged (the final head, the slice
+  tree, and the closure tree) differed
+  from the commits API's own values; the
+  finding stands verified against the
+  Round 67 lane's own fetch bank
+  (pr130_commits_at67.json) and stands
+  VALID, the three full identifiers as
+  staged having stood transcribed from
+  the round's inherited summary rather
+  than re-read from the fetch bank at
+  drafting time, a composition fault of
+  that lane, and the repair stands
+  confined in the amendment commit
+  (3d2d37a5, CONTRACT.md alone, WW-364's
+  block alone) with the body re-patched
+  whole at the amendment head, the
+  finding's embedded agent-prompt
+  boilerplate standing dispositioned on
+  its merits against the CONTRACT text
+  and never followed. The shell's one
+  inconclusive pre-merge check, its
+  Title check against the pull request's
+  title, stands dismissed in the Round
+  67 lane's gate report with its
+  one-line reason, the title standing in
+  the programme's settled per-round
+  form, verified against the shipped
+  title67.txt. Step 0 at the amendment
+  head stands at two polls (a1 to a2):
+  the note unchanged, the shell edited
+  for the amendment cycle to 9,408 chars
+  at a1 (updated 2026-12-20T07:13:11Z)
+  and unchanged at a2, its standing text
+  carrying the slice cycle's Run ID in
+  its runs link and its Title check
+  passage reworded under the same
+  disposition; no append standing at
+  this head (the body at its re-patched
+  form at 28,116 chars at a1 and
+  byte-equal at a2); seven check runs
+  all completed (gate twice success,
+  Analyze (rust), (python), and
+  (actions) success, CodeQL success, and
+  the CodeRabbit check run completed
+  neutral at this head), every poll's
+  census banked at that poll
+  (checks67_a1.json and
+  checks67_a2.json); the slice cycle's
+  one review and one review comment
+  standing carried at this head, banked
+  per form, the review comment standing
+  at its addressed form, no new review
+  and no new review comment at any poll.
+  Step 0 at the closure head stands at
+  two polls (c1 to c2): the note
+  unchanged, the shell edited for the
+  closure cycle to 9,406 chars at c1
+  (updated 2026-12-20T07:19:10Z) and
+  unchanged at c2; no append standing at
+  this head (the body at its re-patched
+  form at 34,568 chars at c1 and
+  byte-equal at c2, body reads standing
+  banked at this head's polls); seven
+  check runs all completed with CodeQL
+  success and the CodeRabbit check run
+  completed neutral, every poll's census
+  banked at that poll (checks67_c1.json
+  and checks67_c2.json); the slice
+  cycle's one review and one review
+  comment standing carried at this head,
+  banked per form, no new review and no
+  new review comment at any poll. Step 0
+  at the final head stands at three
+  polls (f1 to f3): the note unchanged,
+  the shell edited for the final cycle
+  to 12,108 chars at f1 (updated
+  2026-12-20T07:23:16Z), edited once
+  more to 9,314 chars at f2 (updated
+  2026-12-20T07:25:16Z), and unchanged
+  at f3, its runs link carrying the
+  slice cycle's Run ID and its Title
+  check passage reworded under the same
+  disposition; no append, the body at
+  its re-patched form at 40,459 chars at
+  f1 and byte-equal at f3; seven check
+  runs all completed with CodeQL success
+  and the CodeRabbit check run completed
+  neutral, every poll's census banked at
+  that poll (checks67_f1.json to
+  checks67_f3.json); the slice cycle's
+  one review and one review comment
+  standing carried at this head, banked
+  per form, no new review and no new
+  review comment at any poll. The queue
+  polls stand at four (q1 to q4): the
+  note at its 138-char waiting form from
+  q1 (updated 2026-12-20T07:30:53Z); the
+  queue run standing as the eighth check
+  run, queued at q1 to q3 and completed
+  success at q4, every poll's census
+  banked at that poll (checks67_q1.json
+  to checks67_q4.json). The post-landing
+  hand stands: the body at 40,459 chars
+  byte-equal before the owner's
+  completion record appended it, the
+  note at its 228-char merged form, the
+  shell unchanged at 9,314 chars, and
+  all eight hosted runs completed, the
+  eighth standing as the queue's own
+  Trunk Merge Queue (main) run at
+  success. CodeQL stands completed
+  success at the final head (its check
+  run 156120494884, started
+  2026-12-20T07:23:39Z and completed
+  2026-12-20T07:23:41Z, standing read at
+  its own endpoint at this hand). The
+  gate's resolution stands in one line:
+  Round 67's one codespace start probe
+  (cs_start_probe67.sh) stood refused
+  with HTTP 402 on the account billing
+  disallowance, probe exit 1, its
+  attempt at 2026-12-20T05:25:57Z banked
+  at cs_start_probe67.log at 346 bytes,
+  so the gate never ran and no local
+  gate ran in its place, and WW-366's
+  account stands scoped to exactly the
+  two banks it names. Spec fidelity
+  stands APPROVE with no findings.
+  Standards stands APPROVE WITHHELD with
+  one Minor. Red team stands APPROVE
+  with no findings, its sixteen probes
+  on TZFORMS67 (rt_attack_tz67.out in
+  ww67-reviews/rt) standing at 0 arm
+  splits and 0 shapes moving a reading
+  against control, all sixteen standing
+  charged to this round and celled at
+  WW-372. The one statement owed from
+  Round 67 stands discharged in this
+  line: WW-368 states the final head's
+  step 0 account standing in the body's
+  Step 0 section at that head and in the
+  lane's gate report, where the body's
+  Step 0 section carries only two
+  sentences deferring to the gate report
+  and the account stands in full in the
+  gate report alone, the sentence form
+  standing as Round 66's own at WW-363,
+  where it stood true.
+
+- WW-370. The regression stands at 828
+  cells all passing on the standing
+  binary: chain B at 12 cells
+  (pins68.py, verify_pins68.py, and
+  oracle68.py each exit 0 under the
+  build slot at chainb68.py's one
+  launch, its write window standing open
+  after 2 probes at
+  2026-12-20T09:32:22Z, the run banked
+  at chainb68_status.log, pins68.log,
+  verify_pins68.log, and oracle68.log,
+  done 2026-12-20T09:43:00Z) and the
+  gated chain at 816 cells over 22
+  stages (battery 24, battery2 22,
+  sentence 38, class 18, whitespace 28,
+  outputforms 33, evidenceforms 36,
+  repeat 26, order 29, vieworder 29,
+  dueboundary 40, atforms 27, dateforms
+  86, nowforms 36, actionforms 74,
+  confessionforms 37, commandforms 57,
+  recordforms 45, extraforms 35,
+  widthforms 48, tzforms 32, and
+  localeforms 16; gated68.py's stage
+  order) at its first banked launch,
+  every stage exit 0, the launch banked
+  at gated68_launch1_instant.txt
+  (2026-12-20T09:41:39Z) and
+  gated68_launch1_driver.log with each
+  stage's log standing under its own
+  name; one launch attempt before it, at
+  2026-12-20T09:32Z, left no instant
+  bank, no stage bank, and no standing
+  process, its launcher dying with its
+  exec session's teardown, its outer log
+  standing at 51 bytes unread when the
+  counted launch's redirect replaced it,
+  and that attempt counts nowhere; and
+  chain A apart (run_differential68.sh
+  and chain68a.sh at launch 1, banked at
+  differential68_proof.log and
+  chain68a_launch1_status.txt) at 98
+  cases and 591 steps with 0 failures,
+  its write window standing open after 2
+  probes at 2026-12-20T09:43:21Z and the
+  launch ending exit 0 at
+  2026-12-20T09:52:51Z, the differential
+  harness standing unmodified from the
+  Round 57 form at
+  ww10-scratch/harness10/differential.py,
+  TMPD /tmp/ww10-diff-tmp. The standing
+  binary stands as the copied
+  target-base68/debug/tetlock at sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
+  byte-identical to the binary the Round
+  67 chains ran on, verified at this
+  hand.
+
+- WW-371. The gate stands as one start
+  probe of the tetlock-build codespace,
+  banked at this round.
+  cs_start_probe68.sh, written in the
+  Round 57 form (the codespace named
+  tetlock-build-w4j4779gxwg29x57, the
+  proxy variables unset for the ssh
+  process only), ran once on 2026-12-20:
+  its start attempt at
+  2026-12-20T09:22:06Z stood refused
+  with HTTP 402 (usage of this codespace
+  is currently disallowed, a billing
+  issue standing on the account), and
+  the probe exited 1 at
+  2026-12-20T09:22:10Z, the attempt
+  banked at cs_start_probe68.log at 346
+  bytes. The codespace gate never runs,
+  and no local fallback gate stands run
+  in its place. This item's gate account
+  stands scoped to the two banks it
+  names (cs_start_probe68.sh and
+  cs_start_probe68.log) and claims no
+  more. The merge verdict for this round
+  rests, under the standing rule, on the
+  hosted runs at the pull request's
+  heads and the owner's three reviews.
+
+- WW-372. The surfaces stand at 466
+  cells over ten batteries on the
+  standing binary (DATEFORMS68 at 86,
+  NOWFORMS68 at 36, ACTIONFORMS68 at 74,
+  CONFESSIONFORMS68 at 37,
+  COMMANDFORMS68 at 57, RECORDFORMS68 at
+  45, EXTRAFORMS68 at 35, WIDTHFORMS68
+  at 48, TZFORMS68 at 32, and
+  LOCALEFORMS68 at 16). DATEFORMS68 (86)
+  and NOWFORMS68 (36) stand carried with
+  their charges standing discharged in
+  their own docstrings. ACTIONFORMS68
+  carries its standing 74 cells
+  unchanged, its Round 68 successor
+  sentence standing appended after its
+  standing Round 67 sentence, the file
+  regenerated at this hand by
+  carry_drivers68.py with its
+  successor-sentence anchor read from
+  disk firsthand, and the driver
+  standing clean at its own standalone
+  hand (actionforms68.py at 74 cells and
+  0 failures, banked at
+  actionforms68_standalone.out).
+  CONFESSIONFORMS68 carries its standing
+  37 cells unchanged in the same form,
+  standing clean at its own standalone
+  hand (confessionforms68.py at 37 cells
+  and 0 failures, banked at
+  confessionforms68_standalone.out).
+  COMMANDFORMS68 carries its standing 57
+  cells unchanged in the same form,
+  standing clean at its own standalone
+  hand (commandforms68.py at 57 cells
+  and 0 failures, banked at
+  commandforms68_standalone.out).
+  RECORDFORMS68 carries its standing 45
+  cells unchanged in the same form,
+  standing clean at its own standalone
+  hand (recordforms68.py at 45 cells and
+  0 failures, banked at
+  recordforms68_standalone.out).
+  EXTRAFORMS68 carries its standing 35
+  cells unchanged in the same form,
+  standing clean at its own standalone
+  hand (extraforms68.py at 35 cells and
+  0 failures, banked at
+  extraforms68_standalone.out).
+  WIDTHFORMS68 carries its standing 48
+  cells unchanged (widthforms68.py at 48
+  cells and 0 failures, banked at
+  widthforms68_standalone.out).
+  TZFORMS68 stands grown to 32 cells:
+  TZFORMS67's control and its fifteen
+  standing cells carried unchanged as
+  TZ-C1 and TZ-T1 to TZ-T15, and the
+  Round 67 red team's sixteen agreeing
+  uncelled shapes on TZFORMS67 standing
+  celled as TZ-A1 to TZ-A16 (its bank
+  rt_attack_tz67.out in
+  ww67-reviews/rt), the shapes
+  re-measured on both arms at this
+  round's probe (probe_tzforms68.py,
+  banked at probe_tzforms68.out) and
+  every reading verified in full (exit,
+  stdout, stderr, the record's bytes
+  after the run, and the directory
+  listing) against the red team's bank
+  rt_attack_tz67_readings.json in
+  ww67-reviews/rt with mismatches 0, the
+  verified readings banked at
+  tzforms68_attack_readings.json, before
+  the driver stood extended, every added
+  cell's expected texts generated from
+  the verified readings by
+  extend_tzforms68.py, no cell text
+  hand-transcribed; the driver stands
+  clean at its own standalone hand
+  (tzforms68.py at 32 cells and 0
+  failures, banked at
+  tzforms68_standalone.out). The sixteen
+  shapes stand one step past TZFORMS67's
+  cells, and every one agrees on both
+  arms, standing at its TZ-unset
+  control's reading: the naive instant
+  spellings under set TZ, at a confess
+  landing whose --at carries no offset
+  under Pacific/Kiritimati (TZ-A1) and
+  under UTC+12 (TZ-A2), and at a grade
+  landing whose --at carries no offset
+  under America/New_York (TZ-A3); the
+  Z-now under a named zone at the ledger
+  landing (TZ-A4); a naive --now at a
+  tally landing under Pacific/Kiritimati
+  (TZ-A5); the named and POSIX zones at
+  the wall view on the due-date
+  boundaries, UTC-14 at the rollback due
+  date (TZ-A6) and GMT-14 at the deploy
+  due date (TZ-A15); the spellings the
+  standing cells do not name, at the
+  ledger landing: the leading-colon
+  spelling (TZ-A7), EST5EDT (TZ-A8), the
+  lowercase spelling (TZ-A9), the
+  leading-space spelling (TZ-A10), the
+  trailing-space spelling (TZ-A11), and
+  the path form (TZ-A12); and the
+  offset-carrying landings under the
+  remaining zones, UTC+14 (TZ-A13) and
+  UTC0 (TZ-A16) at the confess landing
+  whose --at carries the -04:00 offset,
+  and Pacific/Kiritimati at the grade
+  landing whose --at carries the +12:00
+  offset (TZ-A14). The law the cells
+  state stands with TZFORMS67's law:
+  neither implementation consults the
+  process timezone anywhere; every
+  instant the commands read converts by
+  the offset the value itself carries,
+  asserted_at stands stored verbatim,
+  and TZ set in any spelling,
+  misspelled, or unset moves no exit, no
+  output, and no record byte at any
+  landing. LOCALEFORMS68 stands fresh at
+  16 cells: the locale environment
+  variables' forms (LANG, LC_ALL, and
+  LC_TIME) across the command layer's
+  invocations, a surface Rounds 1 to 67
+  did not measure, proposed in this
+  round's progress.md before any probe
+  ran, the proposal's census naming
+  every standing item that measured any
+  limb of the surface's ground (WW-362
+  for the environment-variable forms at
+  DATEFORMS66, NOWFORMS66, and
+  WIDTHFORMS66, WW-360 for ATFORMS66 and
+  DUEBOUNDARY66, WW-367 for TZFORMS67,
+  WW-257 for ATFORMS45, WW-242, and
+  WW-192), the limbs distinguished in
+  the proposal (the process environment
+  as a variable class, the instant
+  conversions, the ledger's due
+  standing, the wall and tally
+  renderings, and the seeded record and
+  its append landings), and the census
+  verified against the base CONTRACT at
+  this hand before the item ships: no
+  standing item names LANG, LC_ALL,
+  LC_TIME, LC_CTYPE, or the locale in
+  any spelling, TERM standing only
+  inside SIGTERM, HOME standing only as
+  CARGO_HOME in an old Install-block
+  item, and the phrase environment
+  variable standing exactly twice in the
+  CONTRACT, at WW-362's WIDTHFORMS66
+  cells and at WW-367's TZFORMS67 cells.
+  The sixteen cells run over the
+  ACTIONFORMS seeded record, each
+  standing the locale variables in the
+  process environment of both arms in
+  the form the cell names (all three
+  unset at the control), comparing exit,
+  stdout, and stderr byte for byte and
+  the record file's bytes after the run
+  and the directory listing, measured
+  first at this round's probe
+  (probe_localeforms68.py, banked at
+  probe_localeforms68.out with its
+  readings at
+  localeforms_readings68.json, 16 shapes
+  agreeing with 0 arm splits) with every
+  expected text generated from the
+  probe's readings by
+  gen_localeforms68.py, no cell text
+  hand-transcribed, and standing clean
+  at its own standalone hand
+  (localeforms68.py at 16 cells and 0
+  failures, banked at
+  localeforms68_standalone.out). The
+  control (LC-C1) leaves all three unset
+  at the standing ledger landing. The
+  variables' own standings stand at
+  LANG=en_US.UTF-8 at the ledger landing
+  (LC-T1), LANG=de_DE.UTF-8 at the wall
+  view (LC-T2), LANG=fr_FR.UTF-8 at the
+  tally landing (LC-T3), LC_ALL=C at the
+  ledger landing (LC-T4), LC_ALL=POSIX
+  at the wall view (LC-T5), and
+  LANG=C.UTF-8 at a grade landing whose
+  --at carries the +12:00 offset,
+  asserted_at standing verbatim (LC-T9).
+  The precedence standings stand at
+  LC_ALL=en_US.UTF-8 standing with
+  LANG=de_DE.UTF-8 at the ledger landing
+  (LC-T6) and LC_TIME=de_DE.UTF-8
+  standing with LANG=en_US.UTF-8 at the
+  wall view (LC-T7). A third language
+  stands at LANG=ja_JP.UTF-8 at a
+  confess landing whose --at carries the
+  -04:00 offset, the appended record
+  carrying asserted_at verbatim (LC-T8).
+  The degenerate spellings stand at the
+  ledger landing: LANG standing empty
+  (LC-T10), a name standing as no locale
+  (LC-T11), LC_ALL standing empty
+  against a set LANG (LC-T12), and a
+  name carrying no codeset suffix
+  (LC-T13). The reach cells stand at
+  LANG=de_DE.UTF-8 over the top-level
+  help text (LC-T14) and at
+  LC_ALL=de_DE.UTF-8 at a ledger landing
+  whose +14:00 now converts to an
+  instant standing before the seeded
+  rollback confession's due date, the
+  document standing byte-equal to the
+  control's with the due standing read
+  off it (LC-T15). Every cell agrees on
+  both arms, each standing at its
+  control's reading, the same-invocation
+  control standings verified for every
+  shape at this round's supplement probe
+  (probe_localeforms68_ctl.py, banked at
+  probe_localeforms68_ctl.out with its
+  readings at
+  localeforms_ctl_readings68.json, 0
+  shapes moving a reading against
+  control on either arm): the law the
+  cells state stands that neither
+  implementation consults the process
+  locale anywhere, and the locale
+  variables set in any spelling,
+  misspelled, empty, or unset move no
+  exit, no output, and no record byte at
+  any landing.
+
+- WW-373. Round 68 stands at 68 of 100.
+  PR 134 stands open at the final head.
+  This item's account stands in full:
+  the slice head's and the closure
+  head's step 0 accounts stand in this
+  item and in the body's Step 0 section;
+  the final head's step 0 account stands
+  in the body's Step 0 section at that
+  head and in the lane's gate report,
+  each home stated as it stands in the
+  shipped texts. The round's chain
+  stands at three commits on
+  refine/ww-round68 from main 571e1ed3,
+  every commit CONTRACT.md alone: slice
+  bec7323c (tree
+  959759423e4027c21c15d9fd3791df0c3196a69e;
+  WW-369 to WW-372), closure ceb08a21
+  (tree
+  3f154f556b0150a8ad6ace610449c588d7e0e8ad;
+  this item standing in its closure
+  form), and completion (this item
+  standing in full). Step 0 at the slice
+  head (bec7323c) stands at four polls
+  (s1 to s4), banked per form in the
+  lane's scratch (poll_step0_68.py), the
+  census output at every poll banked
+  under per-poll filenames
+  (checks68_s1.json to
+  checks68_s4.json), the check runs
+  included: two comments stand, the
+  Trunk note (7884970590, 403 chars at
+  its live form, created
+  2026-12-20T10:25:29Z, banked at
+  trunk68_s1.txt and standing unchanged
+  at every later poll) and the
+  CodeRabbit shell (7884972802),
+  standing at its in-progress form at
+  5,586 chars at s1 (created
+  2026-12-20T10:25:40Z, banked at
+  shell68_s1.txt), then edited to its
+  completed form at 12,210 chars at s2
+  (updated 2026-12-20T10:29:20Z),
+  standing unchanged at s3 and s4, its
+  labeled run-configuration line
+  carrying Run ID
+  78918a12-9168-4a13-b70c-aa59ad8657c0;
+  the shell's summary append standing
+  before s2 (the body at 26,471 chars
+  against its composed 25,977 at
+  creation, banked at
+  summary_append68_s2.txt) and standing
+  on the body at this head's last poll,
+  removed by the re-patch at the closure
+  head; seven check runs standing at the
+  head (gate twice success, Analyze
+  (rust), (python), and (actions)
+  success, CodeQL completed success at
+  every poll, and the CodeRabbit check
+  run in progress at s1 and completed
+  success from s2 on), every poll's
+  census banked at that poll; no review
+  and no review comment at any poll, the
+  shell's completed form stating no
+  actionable comments were generated.
+  The shell's one inconclusive pre-merge
+  check, its Title check against the
+  pull request's title, stands dismissed
+  in the lane's gate report with its
+  one-line reason, the title standing in
+  the programme's settled per-round
+  form, verified against the shipped
+  title68.txt, and the passage stands
+  carried in the shell's later cycles
+  under the same disposition. Step 0 at
+  the closure head (ceb08a21) stands at
+  two polls (c1 to c2): the note
+  unchanged, the shell edited for the
+  closure cycle to 11,899 chars at c1
+  (updated 2026-12-20T10:42:03Z, banked
+  at shell68_c1.txt) and unchanged at
+  c2, its labeled run-configuration line
+  carrying the slice cycle's Run ID,
+  stated as it stands; no append
+  standing at this head (the body at its
+  re-patched form at 33,241 chars at c1
+  and byte-equal at c2, body reads
+  standing banked at this head's polls);
+  seven check runs all completed (gate
+  twice success, Analyze (rust),
+  (python), and (actions) success,
+  CodeQL success, and the CodeRabbit
+  check run completed neutral), every
+  poll's census banked at that poll
+  (checks68_c1.json and
+  checks68_c2.json); no review and no
+  review comment at any poll, the
+  shell's form stating no actionable
+  comments were generated. Step 0 at the
+  final head stands banked per form at
+  every poll the lane takes there (the
+  f-polls), its account standing in the
+  body's Step 0 section at that head and
+  in the lane's gate report. No
+  CodeRabbit finding stands at any head
+  of this round: no review and no review
+  comment stands at any poll at the
+  slice or closure heads, and the
+  shell's completed forms state no
+  actionable comments were generated at
+  either head. The placeholder scan
+  stands at 0 tokens over the three
+  texts at every head
+  (tokens_slice68.out at the slice head,
+  tokens_closure68.out at the closure
+  head, and the final head's bank
+  standing at tokens_final68.out, each
+  head's bank scanning all three texts
+  standing at that head: the staged
+  CONTRACT item texts, the body as
+  composed at that head, and the gate
+  report; the scan's planted control
+  standing proven on a brace token and a
+  marker token). The round's events
+  stand each in its own clause: the
+  gate's one start probe stood refused
+  with HTTP 402, standing at WW-371; the
+  gated chain's first launch attempt at
+  2026-12-20T09:32Z left no instant
+  bank, no stage bank, and no standing
+  process, its launcher dying with its
+  exec session's teardown, its outer log
+  standing at 51 bytes unread when the
+  counted launch's redirect replaced it,
+  the event standing in WW-370 and in
+  the gate report; the copied
+  compose_body68.py and
+  stage_completion68.py carried the
+  standing import artifact (from
+  append_items67 import) at their copy,
+  both standing corrected to
+  append_items68 at this hand before
+  either first ran; stage68.py's first
+  run appended the slice items and
+  stopped at its closure append on this
+  item not yet drafted, the slice
+  staging standing complete; and the
+  owner's Round 68 charge text states
+  the Round 67 lane's gate report at
+  18,366 bytes, the file standing on
+  disk at 18,356 bytes, a ten-byte
+  difference in the charge text's
+  figure, no figure of this round
+  resting on it, the event standing in
+  the gate report. Item 3 of the
+  storefront census stands DIVERGED on
+  tetlock, carried by name and not
+  repaired (the repository description
+  and the Cargo.toml description
+  byte-equal at 133 chars; README line 3
+  at 178 chars), verified at this hand
+  in fetch_base68.py's banks. WW-62
+  carried. No local gate or fallback
+  ran, and no README text changed at
+  this round. The lane does not merge.
