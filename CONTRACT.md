@@ -35137,41 +35137,35 @@ reviews, before the repair code).
   exit, no output, and no record byte at
   any landing.
 
-
 - WW-378. Round 69 stands at 69 of 100.
-  The CONTRACT standing as the
-  programme's record, this item closes
-  the round in its closure form at the
-  closure head, its full account
-  standing at the completion. This
-  item's account stands scoped to the
-  slice head's step 0, to the chain
-  standing at this head, and to the
-  events standing at this head; the
-  closure head's and the final head's
-  step 0 accounts stand deferred to this
-  item's full account and to the body's
-  Step 0 section in their standing
-  forms, each account's homes stated as
-  they stand in the shipped texts at the
-  completion. The round's chain stands
-  at two commits on refine/ww-round69
-  from main 56e2eac5 as this item stands
-  in its closure form: slice 6c4c16fd
-  (tree
+  PR 136 stands open at the final head.
+  This item's account stands in full:
+  the slice head's and the closure
+  head's step 0 accounts stand in this
+  item and in the body's Step 0 section;
+  the final head's step 0 account stands
+  in the body's Step 0 section at that
+  head and in the lane's gate report,
+  each home stated as it stands in the
+  shipped texts. The round's chain
+  stands at three commits on
+  refine/ww-round69 from main 56e2eac5,
+  every commit CONTRACT.md alone: slice
+  6c4c16fd (tree
   794dda357b0e59c4ed87c48a95124e4310303a43;
-  WW-374 to WW-377) and the closure
-  commit carrying this item, its
-  completion standing ahead in the
-  chain's standing form of three
-  commits, every commit CONTRACT.md
-  alone. Step 0 at the slice head
-  (6c4c16fd) stands at four polls (s1 to
-  s4), banked per form in the lane's
-  scratch (poll_step0_69.py), the census
-  output at every poll banked under
-  per-poll filenames (checks69_s1.json
-  to checks69_s4.json), the check runs
+  WW-374 to WW-377), closure 3b9fc665
+  (tree
+  ab69f963ce9139e5108c9d8cd892b2171fcade2b;
+  this item standing in its closure
+  form), and completion (this item
+  standing in full). Step 0 at the slice
+  head (6c4c16fd) stands at four polls
+  (s1 to s4), banked per form in the
+  lane's scratch (poll_step0_69.py), the
+  census output at every poll banked
+  under per-poll filenames
+  (checks69_s1.json to
+  checks69_s4.json), the check runs
   included: two comments stand, the
   Trunk note (7887345350, 403 chars at
   its live form, created
@@ -35195,7 +35189,7 @@ reviews, before the repair code).
   creation, banked at
   summary_append69_s2.txt) and standing
   on the body at this head's last poll,
-  the re-patch standing at the closure
+  removed by the re-patch at the closure
   head; six check runs standing at s1
   and seven from s2 on (gate twice
   success, Analyze (rust), (python), and
@@ -35215,21 +35209,63 @@ reviews, before the repair code).
   one-line reason, the title standing in
   the programme's settled per-round
   form, verified against the shipped
-  title69.txt. The placeholder scan
+  title69.txt, and the passage stands
+  carried in the shell's later cycles
+  under the same disposition. Step 0 at
+  the closure head (3b9fc665) stands at
+  two polls (c1 to c2): the note
+  unchanged, the shell edited for the
+  closure cycle to 12,733 chars at c1
+  (updated 2026-12-20T13:25:37Z, banked
+  at shell69_c1.txt) and unchanged at
+  c2, its labeled run-configuration line
+  carrying the slice cycle's Run ID,
+  stated as it stands; no append
+  standing at this head (the body at its
+  re-patched form at 31,949 chars at c1
+  and byte-equal at c2, body reads
+  standing banked at this head's polls);
+  seven check runs all completed (gate
+  twice success, Analyze (rust),
+  (python), and (actions) success,
+  CodeQL completed success with its c1
+  census reading completed neutral, and
+  the CodeRabbit check run completed
+  neutral), every poll's census banked
+  at that poll (checks69_c1.json and
+  checks69_c2.json); no review and no
+  review comment at any poll, the
+  shell's form stating no actionable
+  comments were generated. Step 0 at the
+  final head stands banked per form at
+  every poll the lane takes there (the
+  f-polls), its account standing in the
+  body's Step 0 section at that head and
+  in the lane's gate report. No
+  CodeRabbit finding stands at any head
+  of this round: no review and no review
+  comment stands at any poll at the
+  slice or closure heads, and the
+  shell's completed forms state no
+  actionable comments were generated at
+  either head. The placeholder scan
   stands at 0 tokens over the three
-  texts at the slice head
-  (tokens_slice69.out, its planted
-  control standing proven on a brace
-  token and a marker token, the three
-  texts standing as the staged CONTRACT
-  item texts at
-  items_slice69_staged.txt, the body as
-  composed at pr_body69.md, and the gate
-  report). The round's events stand each
-  in its own clause: the gate's one
-  start probe stood refused with HTTP
-  402, standing at WW-376; the first
-  compound launch command at
+  texts at every head
+  (tokens_slice69.out at the slice head,
+  tokens_closure69.out at the closure
+  head, and the final head's bank
+  standing at tokens_final69.out, each
+  head's bank scanning all three texts
+  standing at that head: the staged
+  CONTRACT item texts, the body as
+  composed at that head, and the gate
+  report; the scan's planted control
+  standing proven on a brace token and a
+  marker token). The round's events
+  stand each in its own clause: the
+  gate's one start probe stood refused
+  with HTTP 402, standing at WW-376; the
+  first compound launch command at
   2026-12-20T12:32Z left the gated and
   chain A launchers unstarted, each
   failing at once with its script not
