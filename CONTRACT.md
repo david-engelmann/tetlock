@@ -37502,3 +37502,197 @@ reviews, before the repair code).
   banked at probe_clicolor72_ctl.out,
   every shape standing at its bracketing
   controls on both arms).
+
+
+- WW-393. Round 72 stands at 72 of 100.
+  PR 142 stands open at the closure
+  head. This item's account stands in
+  the form this head carries: the slice
+  head's step 0 account stands in this
+  item and in the body's Step 0 section
+  at this head; the closure head's step
+  0 account stands in the lane's gate
+  report at this head and stands in this
+  item and in the body at the completion
+  head; the final head's step 0 account
+  stands in the body's Step 0 section at
+  that head and in the lane's gate
+  report, each home stated as it stands
+  in the shipped texts. The round's
+  chain stands at three commits on
+  refine/ww-round72 from main 1946b7ac,
+  every commit CONTRACT.md alone: slice
+  81e5ee33 (tree
+  7a2e2429095ab638c839c6a31dc3a6914c748f1b;
+  WW-389 to WW-392), closure (this item
+  standing in its closure form), and
+  completion (this item standing in
+  full). No amendment commit stands in
+  this round's chain at this head: no
+  CodeRabbit review and no review
+  comment stands at any poll of the
+  slice head, and the shell's settled
+  form's three claims stand
+  dispositioned in the lane's gate
+  report (the standalone claim cured at
+  the evidence by two standalone runs
+  banked after the slice head's polls,
+  the missing-event reference discharged
+  by this item's own append, the
+  edit-history claim dismissed with its
+  premise verified against the shipped
+  texts), no repair standing charged
+  against any item. Step 0 at the slice
+  head (81e5ee33) stands at five polls
+  (s1 to s5), banked per form in the
+  lane's scratch (poll_step0_72.py), the
+  census output at every poll banked
+  under per-poll filenames
+  (checks72_s1.json to checks72_s5.json
+  and poll72_s1.out to poll72_s5.out),
+  the check runs included: the body
+  stands at 23,290 chars at s1; the
+  Trunk note (7985724873, 403 chars at
+  its live form, created
+  2026-12-23T08:36:09Z, banked at
+  trunk72_s1.txt and standing unchanged
+  at every later poll) stands from s1;
+  the CodeRabbit shell (7985729008)
+  stands from s2 at 5,667 chars (created
+  2026-12-23T08:36:17Z, banked at
+  shell72_s2.txt), standing unchanged at
+  s3 and s4, then edited to its settled
+  form at 9,656 chars at s5 (updated
+  2026-12-23T08:40:03Z, Merge Risk Low,
+  its settled form carrying no labeled
+  run-configuration line, its autopilot
+  block carrying checkboxId
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3);
+  the release-notes append standing at
+  s2 (the body at 23,860 chars against
+  the composed 23,290, the append banked
+  at summary_append72_s2.txt at 570
+  chars; its text reads the round as
+  records for Rounds 69 to 72 and stands
+  banked whole as it stands) and
+  standing on the body at this head's
+  last poll, removed by the re-patch at
+  the closure head; six check runs
+  standing at s1 (gate twice, one
+  completed success and one queued;
+  Analyze (rust) and Analyze (actions)
+  in progress; Analyze (python) queued;
+  and the CodeRabbit check run in
+  progress) and seven from s2 on (gate
+  twice completed success, Analyze
+  (python) and Analyze (actions)
+  completed success, CodeQL completed
+  neutral at s2 and completed success
+  from s3, Analyze (rust) in progress at
+  s2 and completed success from s3, and
+  the CodeRabbit check run in progress
+  at s2 to s4 and completed success at
+  s5), seven all completed at s5, every
+  poll's census banked at that poll; no
+  review and no review comment at any
+  poll. The shell's one inconclusive
+  pre-merge check, its Title check
+  against the pull request's title,
+  stands dismissed in the lane's gate
+  report with its one-line reason, the
+  title standing in the programme's
+  settled per-round form, verified
+  against the shipped title72.txt. Step
+  0 at the closure head stands banked
+  per form at every poll the lane takes
+  there (the c-polls), its account
+  standing in the lane's gate report at
+  this head and in this item and in the
+  body at the completion head. The
+  placeholder scan stands at 0 tokens
+  over the three texts at the slice head
+  (tokens_slice72.out, the bank scanning
+  all three texts standing at that head:
+  the staged CONTRACT item texts, the
+  body as composed at that head, and the
+  gate report; the scan's planted
+  control standing proven on a brace
+  token and a marker token in the run),
+  and the closure head's bank stands at
+  tokens_closure72.out in the same form.
+  The round's events stand each in its
+  own clause: the gate's one start probe
+  stood refused with HTTP 402, standing
+  at WW-391; the copied
+  compose_body72.py and
+  stage_completion72.py carried the
+  standing append_items71 import
+  artifact, both standing corrected to
+  append_items72 by hand after the copy
+  and before either first ran; the
+  copied run_standalones72.sh's driver
+  list stands at the predecessor names
+  its copy's substitutions do not reach,
+  its run producing four
+  cannot-open-file banks
+  (commandforms68_standalone.out,
+  recordforms68_standalone.out,
+  extraforms68_standalone.out, and
+  widthforms68_standalone.out) and a
+  status log recording exit 2 four times
+  (standalones72_status.log), the ten
+  standalones then standing run directly
+  under their Round 72 names at exit 0
+  each, and the two remaining surface
+  drivers (dateforms72.py and
+  nowforms72.py) standing run standalone
+  at exit 0 after the slice head's polls
+  (banked at dateforms72_standalone.out
+  and nowforms72_standalone.out); the
+  celling probe's first forms stand
+  corrected (probe_lines72.py first
+  ending at its import, the copied
+  linesforms71 module's body running its
+  cells and ending in sys.exit before
+  any probe output stood, and its first
+  shape table carrying four argv forms
+  from memory, Z07, Z08, Z17, and Z18,
+  which the readings comparison caught
+  at 16 mismatches against the red
+  team's banked readings, the table then
+  standing corrected to the attack
+  script's own forms and the corrected
+  run standing at mismatches 0, the
+  probe and its output standing in their
+  corrected forms at probe_lines72.py
+  and probe_lines72.out);
+  create_pr72.py's first invocation
+  ended on its missing title-file
+  argument with no remote effect, the
+  creation standing by its second
+  invocation with title72.txt named;
+  stage72.py's first run appended the
+  slice items and stopped at its closure
+  append on this item not yet drafted,
+  the slice staging standing complete at
+  1,380,114 bytes; and the chain B
+  status log's opening echo reads
+  chainb62 launch, a bank-text artifact
+  of the copied launcher standing as
+  text only. Item 3 of the storefront
+  census stands DIVERGED on tetlock,
+  carried by name and not repaired (the
+  repository description and the
+  Cargo.toml description byte-equal at
+  133 chars; README line 3 at 178
+  chars), verified at this hand in
+  fetch_base72.py's banks. WW-62 stands
+  carried. This item scopes its step 0
+  account as its second sentence states;
+  the post-completion events (the
+  completion head's polls, the final
+  re-patch, the merge comment, the
+  queue's polls, and the post-landing
+  hand) stand ahead of this item and
+  stand recorded in the gate report and
+  in the owner's completion record.
