@@ -37094,13 +37094,15 @@ reviews, before the repair code).
   byte-equal at this hand to its bank at
   the Round 71 lane's post-landing hand
   (shell71_merged.txt) and to its bank
-  at the red team's hand, never edited
-  across its forms (5,586 chars at s2,
+  at the red team's hand, its forms
+  standing edited by its author across
+  the round's polls (5,586 chars at s2,
   11,468 chars at s3 to s5, 11,111 chars
   at the closure head, 13,813 chars at
-  f1, 10,553 chars at f2 to r1, 11,214
-  after the landing), its labeled
-  run-configuration line naming Run ID
+  f1, 10,553 chars at f2 to r1, and
+  11,214 chars after the landing), its
+  labeled run-configuration line naming
+  Run ID
   4cd522e7-ece5-45be-b291-7ebae6753271,
   its autopilot block carrying
   checkboxId
@@ -37285,6 +37287,8 @@ reviews, before the repair code).
   standing fresh at 22 cells. Each
   surface's driver also stands run
   standalone at exit 0 (the banks
+  dateforms72_standalone.out,
+  nowforms72_standalone.out,
   actionforms72_standalone.out,
   confessionforms72_standalone.out,
   commandforms72_standalone.out,
@@ -37502,7 +37506,6 @@ reviews, before the repair code).
   banked at probe_clicolor72_ctl.out,
   every shape standing at its bracketing
   controls on both arms).
-
 
 - WW-393. Round 72 stands at 72 of 100.
   PR 142 stands open at the closure
