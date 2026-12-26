@@ -37818,3 +37818,452 @@ reviews, before the repair code).
   and the post-landing hand) stand
   recorded in the gate report and in the
   owner's completion record.
+
+
+- WW-394. PR 142 (Round 72) stands
+  discharged at this read-back's hand.
+  The pull request stands closed and
+  merged at 2026-12-23T09:04:48Z, its
+  final head
+  96c6bf7d68a792ca4ab056a53af077370a72559b
+  standing as the fourth of four commits
+  (81e5ee33 at tree 7a2e2429, fc159a7e
+  at tree c9b8a697, 8975c927 at tree
+  6585f7ad, 96c6bf7d at tree 0ba3fdac,
+  each CONTRACT.md alone, each carrying
+  the trailer Signed-off-by: David
+  Engelmann
+  <81196676+david-engelmann@users.noreply.github.com>),
+  and the landing stands as the squash
+  d995e38ca4973a22a10c4e88b12154f9fa48554a
+  on main with single parent 1946b7ac at
+  tree 0ba3fdac, the tree standing
+  identical to the final head's tree.
+  The live body stands at 53,183 chars
+  with the owner completion record
+  appended after the landing, its first
+  43,447 chars standing byte-equal to
+  the lane's final body as banked at the
+  Round 72 lane's read-back poll
+  (prbody72_r1.txt), the record's own
+  text carrying the round's figures in
+  their landed forms. The hosted checks
+  at the final head stand as eight runs,
+  each standing as this read-back names
+  it: gate twice completed success,
+  Analyze (python) completed success,
+  Analyze (actions) completed success,
+  the CodeQL check run completed success
+  (the final head's CodeQL standing read
+  at its own endpoint in the census
+  form, run 158443516999 completed
+  success), CodeRabbit completed
+  neutral, Analyze (rust) completed
+  success, and the eighth standing as
+  the queue's own Trunk Merge Queue
+  (main) run 158445958743 completed
+  success, started 2026-12-23T08:57:50Z
+  and completed 2026-12-23T09:04:49Z.
+  One merge comment stands (7986338194,
+  the words /trunk merge at 12 chars,
+  created 2026-12-23T08:57:35Z and
+  updated at its creation instant only,
+  never edited), and the owner landing
+  comment stands after it (8087145352,
+  2,551 chars, created
+  2026-12-26T07:00:59Z and updated
+  2026-12-26T07:01:43Z, naming the
+  squash, its single parent, and its
+  tree). The Trunk note (7985724873)
+  stands at 228 chars in its merged
+  form, byte-equal at this hand to its
+  bank at the Round 72 lane's q7 and
+  post-landing hands (trunk72_merged.txt
+  in ww72-scratch) and to its bank at
+  the Round 72 red team's hand
+  (rt_live_comment_7985724873.txt in
+  ww72-reviews/rt), the 403-char live
+  form standing at every head poll
+  before the queue hands (the 239-char
+  submitted form standing at q1, the
+  138-char waiting form standing at q2
+  to q6, and the 228-char merged form
+  standing at q7 and the post-landing
+  hand). The CodeRabbit shell
+  (7985729008) stands at 8,913 chars in
+  its post-landing form, byte-equal at
+  this hand to its bank at the Round 72
+  lane's post-landing hand
+  (shell72_merged.txt) and to its bank
+  at the red team's hand, its forms
+  standing edited by its author across
+  the round's polls (5,667 chars at s2,
+  unchanged at s3 and s4, 9,656 chars at
+  s5, 11,970 chars at c1, 9,282 chars at
+  c2 and c3, 11,984 chars at a1, 9,382
+  chars at a2, 12,084 chars at f1, 9,361
+  chars at f2 to r1 and at q1 to q6, and
+  8,913 chars at q7 and after the
+  landing), its autopilot block carrying
+  checkboxId
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3,
+  no labeled run-configuration line
+  standing in the shell's own form, and
+  its Merge Risk standing at Low with no
+  actionable comments; the shell's one
+  inconclusive Title check standing
+  dismissed in the Round 72 gate report
+  with its one-line reason, its premise
+  verified against the shipped title
+  before the dismissal stood. One
+  CodeRabbit review stands (6475908772,
+  COMMENTED, 7,820 chars, its labeled
+  run-configuration line naming Run ID
+  107d2b08-b2d3-4f00-8be6-006491885c4c,
+  Review profile CHILL, Plan Advanced)
+  with two review comments (5029887731
+  at 1,157 chars and 5029887741 at 1,771
+  chars, each standing marked addressed
+  in commit fc159a7 in CodeRabbit's own
+  hand): its first inline comment (the
+  WW-393 reference in WW-392) discharged
+  by the closure append itself; its
+  second inline comment (the standalone
+  claim in WW-392) valid at the slice
+  head and repaired at the amendment,
+  which completes WW-392's bank list
+  with the two standalone banks the
+  evidence cure banked; and its
+  additional comment (the shell's edit
+  history in WW-389) valid, WW-389's
+  phrase standing corrected at the
+  amendment (its forms standing edited
+  by its author across the polls), the
+  review comments' embedded agent-prompt
+  boilerplate standing dispositioned on
+  its merits against the CONTRACT text
+  and never followed. The gate stands
+  resolved in one line: the codespace
+  gate never ran (one start probe
+  refused with HTTP 402 on the account
+  billing disallowance, its two banks
+  named in WW-391), no local gate ran in
+  its place, and the hosted checks stand
+  as the only gate evidence. Spec stands
+  APPROVE WITHHELD with two Minors
+  (ww72-reviews/spec.md, 16,775 chars).
+  Standards stands APPROVE WITHHELD with
+  one Minor (ww72-reviews/standards.md,
+  14,553 chars). Red team stands APPROVE
+  with no findings
+  (ww72-reviews/redteam.md, 10,093
+  chars). The two corrections the Minors
+  carry stand discharged here, each in
+  one line: the final head's step 0
+  account stands in the Round 72 gate
+  report alone, the body's Step 0
+  section carrying only the banking
+  statement and its deferral (its
+  account standing in the lane's gate
+  report), against WW-393's statement of
+  the account standing in the body's
+  Step 0 section and in the gate report;
+  and the shell stood at its 8,913-char
+  post-landing form already at the q7
+  poll (its q7 bank standing at 8,913
+  chars, updated 2026-12-23T09:04:54Z),
+  having changed form between the q6 and
+  q7 polls (the q5 and q6 banks standing
+  at 9,361 chars), not at 9,361 chars
+  through q7 as the Round 72 gate
+  report's queue account states. Item 3
+  of the storefront census stands
+  DIVERGED on tetlock, carried by name,
+  not repaired, not claimed passing,
+  verified at this round's base fetch
+  (the repository description and the
+  Cargo.toml description byte-equal at
+  133 chars; README line 3 at 178
+  chars). WW-62 stands carried.
+
+- WW-395. - WW-395. The standing
+  regression stands at 1,034 cells in
+  total on the standing binary (sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
+  verified in full at this lane's hand
+  against the copy at
+  target-base73/debug/tetlock), all
+  passing. Chain B stands apart at 12
+  cells (pins 1, verify_pins 1, oracle
+  10), banked at chainb73_status.log
+  (its opening echo reading chainb62
+  launch, a bank-text artifact standing
+  from its copied launcher, the status
+  lines naming this round's own stages
+  beneath it), each of its three stages
+  standing at exit 0. The gated chain
+  stands at 1,022 cells over
+  twenty-seven stages, each stage
+  standing at exit 0: battery 24,
+  battery2 22, sentence 38, class 18,
+  whitespace 28, outputforms 33,
+  evidenceforms 36, repeat 26, order 29,
+  vieworder 29, dueboundary 40, atforms
+  27, dateforms 86, nowforms 36,
+  actionforms 74, confessionforms 37,
+  commandforms 57, recordforms 45,
+  extraforms 35, widthforms 48, tzforms
+  32, localeforms 32, termforms 38,
+  nocolorforms 38, linesforms 38,
+  clicolorforms grown to 54, and
+  pagerforms fresh at 22, the launch
+  banked at gated73_launch1_status.txt
+  (gated launch 1 exit 0) with the
+  driver log at
+  gated73_launch1_driver.log and each
+  stage's own log standing in the
+  scratch. Chain A stands apart at one
+  launch green whole (98 cases, 591
+  steps, 0 failures, DIFFERENTIAL_EXIT
+  0), banked at
+  chain73a_launch1_status.txt (chain A
+  launch 1 exit 0) with the proof log at
+  differential73_proof.log. No deferral
+  sentence stands anywhere in this item.
+
+- WW-396. - WW-396. The codespace gate
+  never ran, and no local gate ran in
+  its place. This item's account stands
+  scoped to exactly the two banks it
+  names: the probe script
+  cs_start_probe73.sh stands at 770
+  bytes and its log cs_start_probe73.log
+  stands at 346 bytes, each size
+  verified against the bank on disk at
+  this lane's hand. The probe stands in
+  the standing form (one start attempt
+  of the tetlock-build codespace, the
+  ssh call carrying the proxy variables
+  unset for that process only): its log
+  records the attempt at
+  2026-12-26T07:10:33Z refused with HTTP
+  402 (usage of this codespace is
+  currently disallowed: there is a
+  billing issue preventing the start),
+  the probe exiting 1 at
+  2026-12-26T07:11:48Z. No gate log
+  stands banked and no codespace session
+  stands started; the hosted checks at
+  each head, read at step 0, stand as
+  the only gate evidence, and the
+  account billing disallowance stands as
+  the posture's whole cause, its
+  unblocking standing outside this lane.
+
+- WW-397. - WW-397. The measured
+  surfaces stand at 672 cells over
+  fifteen batteries, the arms agreeing
+  at every cell: DATEFORMS73 at 86 cells
+  and NOWFORMS73 at 36, each carrying
+  its standing cells (their probes
+  standing at probe_dateforms73.py and
+  probe_nowforms73.py, banked at
+  probe_dateforms73.out and
+  probe_nowforms73.out); ACTIONFORMS73
+  at 74 cells, CONFESSIONFORMS73 at 37,
+  COMMANDFORMS73 at 57, RECORDFORMS73 at
+  45, and EXTRAFORMS73 at 35, the five
+  carried unchanged (their drivers
+  carried by carry_drivers73.py, each
+  docstring's carry ledger gaining this
+  round's line); WIDTHFORMS73 at 48
+  cells, TZFORMS73 at 32, LOCALEFORMS73
+  at 32, TERMFORMS73 at 38, and
+  NOCOLORFORMS73 at 38, each carrying
+  its cells unchanged; LINESFORMS73 at
+  38 cells, carrying its cells
+  unchanged; CLICOLORFORMS73 grown to 54
+  cells; and PAGERFORMS73 standing fresh
+  at 22 cells. Each surface's driver
+  also stands run standalone at exit 0
+  (the banks dateforms73_standalone.out,
+  nowforms73_standalone.out,
+  actionforms73_standalone.out,
+  confessionforms73_standalone.out,
+  commandforms73_standalone.out,
+  recordforms73_standalone.out,
+  extraforms73_standalone.out,
+  widthforms73_standalone.out,
+  tzforms73_standalone.out,
+  localeforms73_standalone.out,
+  termforms73_standalone.out,
+  nocolorforms73_standalone.out,
+  linesforms73_standalone.out,
+  clicolorforms73_standalone.out, and
+  pagerforms73_standalone.out standing
+  in the scratch), the copied
+  run_standalones73.sh's stale driver
+  list standing as an event in WW-398.
+  CLICOLORFORMS73 grown to 54 cells
+  cells the Round 72 red team's
+  thirty-two agreeing uncelled attack
+  shapes as CC-A1 to CC-A32 (X01,
+  CLICOLOR standing at 01 at the ledger
+  landing; X02, CLICOLOR standing at a
+  leading space before 1 at the ledger
+  landing; X03, CLICOLOR standing at 1
+  with a trailing space at the ledger
+  landing; X04, CLICOLOR standing at +1
+  at the ledger landing; X05, CLICOLOR
+  standing at -1 at the ledger landing;
+  X06, CLICOLOR standing at true at the
+  ledger landing; X07, CLICOLOR standing
+  at TRUE at the ledger landing; X08,
+  CLICOLOR standing at yes at the ledger
+  landing; X09, CLICOLOR standing at 1
+  followed by a newline at the ledger
+  landing; X10, CLICOLOR_FORCE standing
+  at 2 at the ledger landing; X11,
+  CLICOLOR_FORCE standing at abc at the
+  ledger landing; X12, CLICOLOR_FORCE
+  standing at true at the ledger
+  landing; X13, FORCE_COLOR standing at
+  2 at the ledger landing; X14,
+  FORCE_COLOR standing at abc at the
+  tally landing; X15, CLICOLOR standing
+  at 1 at the tally landing; X16,
+  FORCE_COLOR standing at 1 at the wall
+  view; X17, CLICOLOR_FORCE standing at
+  1 at the tally landing; X18,
+  CLICOLOR_FORCE standing at 1 at a
+  confess landing whose --at carries the
+  -04:00 offset; X19, FORCE_COLOR
+  standing at 1 at a confess landing
+  whose --at carries the -04:00 offset;
+  X20, CLICOLOR standing at 1 at a grade
+  landing whose --at carries the +12:00
+  offset; X21, CLICOLOR_FORCE standing
+  at 1 over the ledger subcommand's help
+  text; X22, CLICOLOR standing at 0 over
+  the top-level help text; X23,
+  FORCE_COLOR standing at 0 over the
+  top-level help text; X24, CLICOLOR
+  standing at 1 at a ledger landing
+  naming a missing record; X25,
+  CLICOLOR_FORCE standing at 1 at a
+  ledger landing carrying an
+  unrecognized argument; X26, CLICOLOR
+  standing at 0 with FORCE_COLOR
+  standing at 1 at the ledger landing;
+  X27, CLICOLOR_FORCE standing at 0 with
+  FORCE_COLOR standing at 1 at the
+  ledger landing; X28, CLICOLOR standing
+  at 1 with CLICOLOR_FORCE standing at 0
+  at the ledger landing; X29, CLICOLOR,
+  CLICOLOR_FORCE, and FORCE_COLOR each
+  standing at 0 at the ledger landing;
+  X30, the lowercase namesake clicolor
+  standing at 1 at the ledger landing;
+  X31, CLICOLOR standing at 1 with TERM
+  standing at dumb at the ledger
+  landing; and X32, NO_COLOR standing
+  empty at the ledger landing), each
+  shape's reading established fresh at
+  this round by probe_clicolor73.py
+  (banked at probe_clicolor73.out with
+  its readings at
+  clicolor_readings73.json), which
+  verified its fresh readings against
+  the red team's banked readings at
+  rt_attack_clicolor72_readings.json key
+  for key and against the standing
+  shapes' Round 72 banked readings at
+  clicolor_readings72.json key for key,
+  mismatches 0 against both banks, arm
+  splits 0, and no shape moving a
+  reading against its control, the
+  attack's own bank
+  rt_attack_clicolor72_out.txt standing
+  carried by name; the same-invocation
+  control supplement stands at
+  probe_clicolor73_ctl.py, banked at
+  probe_clicolor73_ctl.out, its
+  fifty-four shapes each standing
+  bracketed by agreeing controls on both
+  arms with the shape standing at its
+  controls' reading. The twenty-two
+  standing cells stand carried from
+  CLICOLORFORMS72 with their readings
+  re-established by the same probe. The
+  out-of-convention and non-numeric
+  spellings stand celled for CLICOLOR
+  alone among the standing cells and for
+  all three variables among the attack
+  cells, the split stated in the
+  driver's docstring. PAGERFORMS73
+  stands fresh at 22 cells (PG-C1 the
+  control and PG-T1 to PG-T21), its cell
+  enumeration standing in the driver's
+  docstring at pagerforms73.py, its
+  readings established by
+  probe_pager73.py (banked at
+  probe_pager73.out with its readings at
+  pager_readings73.json, arm splits 0,
+  no shape moving a reading against its
+  control) and its same-invocation
+  control supplement standing at
+  probe_pager73_ctl.py, banked at
+  probe_pager73_ctl.out, its twenty-two
+  shapes each standing bracketed by
+  agreeing controls on both arms with
+  the shape standing at its controls'
+  reading. The surface stands fresh to
+  Round 73: the names PAGER, EDITOR, and
+  VISUAL stand nowhere in the base
+  CONTRACT at this round's mechanical
+  census (census_pager73.py banked at
+  census_pager73.out, over the base
+  CONTRACT at 1,391,868 chars): zero
+  whole-text standings each, no standing
+  item naming any of the three, and no
+  standing item naming the bare words
+  pager, editor, or visual. The ground
+  the three variables share with the
+  measured classes stands as the process
+  environment channel over the command
+  layer's invocations, and the standing
+  items that measured that channel stand
+  at the seven measured variable
+  classes, each named in the item:
+  WW-362 (WIDTHFORMS66, the COLUMNS
+  forms), WW-367 (TZFORMS67), WW-372
+  (LOCALEFORMS68, the locale forms),
+  WW-377 (TERMFORMS69), WW-382
+  (NOCOLORFORMS70), WW-387
+  (NOCOLORFORMS71 grown and
+  LINESFORMS71), and WW-392
+  (CLICOLORFORMS72). The phrase
+  environment variable stands in exactly
+  WW-362, WW-367, WW-382, WW-387, and
+  WW-392, and HOME stands only as
+  CARGO_HOME in WW-66 and WW-67 (the
+  variable HOME itself standing
+  unmeasured as a class, as WW-372's
+  census records). The three variables'
+  own standings stand unmeasured until
+  this round, no single cell of any
+  standing item standing on any of them.
+  The argument-carrying and
+  out-of-convention spellings stand
+  celled for PAGER alone; EDITOR and
+  VISUAL stand at their conventional
+  command names, their empty standings,
+  and their combinations, the split
+  stated in the driver's docstring. The
+  surface's law stands in the driver's
+  docstring: neither implementation
+  consults PAGER, EDITOR, or VISUAL
+  anywhere, and any of the three set in
+  any spelling, empty, or unset moves no
+  exit, no output, and no record byte at
+  any landing.
