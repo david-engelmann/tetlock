@@ -37986,9 +37986,9 @@ reviews, before the repair code).
   133 chars; README line 3 at 178
   chars). WW-62 stands carried.
 
-- WW-395. - WW-395. The standing
-  regression stands at 1,034 cells in
-  total on the standing binary (sha256
+- WW-395. The standing regression stands
+  at 1,034 cells in total on the
+  standing binary (sha256
   11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769,
   verified in full at this lane's hand
   against the copy at
@@ -38031,21 +38031,20 @@ reviews, before the repair code).
   differential73_proof.log. No deferral
   sentence stands anywhere in this item.
 
-- WW-396. - WW-396. The codespace gate
-  never ran, and no local gate ran in
-  its place. This item's account stands
-  scoped to exactly the two banks it
-  names: the probe script
-  cs_start_probe73.sh stands at 770
-  bytes and its log cs_start_probe73.log
-  stands at 346 bytes, each size
-  verified against the bank on disk at
-  this lane's hand. The probe stands in
-  the standing form (one start attempt
-  of the tetlock-build codespace, the
-  ssh call carrying the proxy variables
-  unset for that process only): its log
-  records the attempt at
+- WW-396. The codespace gate never ran,
+  and no local gate ran in its place.
+  This item's account stands scoped to
+  exactly the two banks it names: the
+  probe script cs_start_probe73.sh
+  stands at 770 bytes and its log
+  cs_start_probe73.log stands at 346
+  bytes, each size verified against the
+  bank on disk at this lane's hand. The
+  probe stands in the standing form (one
+  start attempt of the tetlock-build
+  codespace, the ssh call carrying the
+  proxy variables unset for that process
+  only): its log records the attempt at
   2026-12-26T07:10:33Z refused with HTTP
   402 (usage of this codespace is
   currently disallowed: there is a
@@ -38060,13 +38059,13 @@ reviews, before the repair code).
   the posture's whole cause, its
   unblocking standing outside this lane.
 
-- WW-397. - WW-397. The measured
-  surfaces stand at 672 cells over
-  fifteen batteries, the arms agreeing
-  at every cell: DATEFORMS73 at 86 cells
-  and NOWFORMS73 at 36, each carrying
-  its standing cells (their probes
-  standing at probe_dateforms73.py and
+- WW-397. The measured surfaces stand at
+  672 cells over fifteen batteries, the
+  arms agreeing at every cell:
+  DATEFORMS73 at 86 cells and NOWFORMS73
+  at 36, each carrying its standing
+  cells (their probes standing at
+  probe_dateforms73.py and
   probe_nowforms73.py, banked at
   probe_dateforms73.out and
   probe_nowforms73.out); ACTIONFORMS73
@@ -38268,69 +38267,66 @@ reviews, before the repair code).
   exit, no output, and no record byte at
   any landing.
 
-
-- WW-398. - WW-398. Round 73 stands at
-  73 of 100. PR 144 stands open at the
-  slice head as this item's closure form
-  stands composed. This item's account
-  stands in full at its completion: the
-  slice head's step 0 account stands in
-  this item and in the body's Step 0
-  section; the closure head's and the
-  final head's step 0 accounts stand in
-  this item's completion form, in the
-  body's Step 0 section as it stands at
-  the final head, and in the lane's gate
-  report, each home stated as it stands
-  in the shipped texts. The round's
-  chain stands at two commits on
-  refine/ww-round73 from main d995e38c
-  as this form stands composed, every
-  commit CONTRACT.md alone: slice
+- WW-398. Round 73 stands at 73 of 100.
+  PR 144 stands open at the final head.
+  This item's account stands in full:
+  the slice head's and the closure
+  head's step 0 accounts stand in this
+  item and in the body's Step 0 section;
+  the final head's step 0 account stands
+  in the body's Step 0 section at that
+  head and in the lane's gate report,
+  each home stated as it stands in the
+  shipped texts. The round's chain
+  stands at three commits on
+  refine/ww-round73 from main d995e38c,
+  every commit CONTRACT.md alone: slice
   87aa344b (tree
   1553c1a2230b1865095df7a2947f1459fc30edfd;
-  WW-394 to WW-397), and closure (this
-  item standing in its closure form). No
-  amendment commit stands in this
-  round's chain as this form stands
-  composed: no CodeRabbit review and no
-  review comment stands at the slice
-  head, and the shell generated no
-  actionable comments there. Step 0 at
-  the slice head (87aa344b) stands at
-  four polls (s1 to s4), banked per form
-  in the lane's scratch
-  (poll_step0_73.py), the census output
-  at every poll banked under per-poll
-  filenames (checks73_s1.json to
-  checks73_s4.json and census73_s1.out
-  to census73_s4.out), the check runs
-  included: the body stands at 21,633
-  chars at s1; the CodeRabbit
-  release-notes summary append stands
-  between the s1 and s2 polls (439
-  chars, the body at 22,072 chars at s2,
-  s3, and s4, the append reading the
-  round as records for PR 142's merge
-  and review outcomes, the Round 73
-  regression results, the gate status,
-  and the two measured surfaces) and
-  stands on the body at this head's last
-  poll, its removal standing charged to
-  the re-patch at the closure head; the
-  Trunk note (8088588246, 403 chars at
-  its live form, created
-  2026-12-26T08:23:47Z, banked at
-  trunk73_s1.txt and standing unchanged
-  at every later poll) stands from s1;
-  the CodeRabbit shell (8088590728)
-  stands from s1 at 5,667 chars (created
-  2026-12-26T08:23:55Z, banked at
-  shell73_s1.txt), standing unchanged at
-  s2, then edited to 13,743 chars at s3
-  and s4 (updated 2026-12-26T08:26:41Z,
-  Merge Risk Minimal, its labeled
-  run-configuration line naming Run ID
+  WW-394 to WW-397), closure 877181d2
+  (tree
+  1c602ba047a612a1ba534545287d26652fe4dbf0;
+  this item standing in its closure
+  form), and completion (this item
+  standing in full). No amendment commit
+  stands in this round's chain: no
+  CodeRabbit review and no review
+  comment stands at any head, and the
+  shell generated no actionable comments
+  at any head. Step 0 at the slice head
+  (87aa344b) stands at four polls (s1 to
+  s4), banked per form in the lane's
+  scratch (poll_step0_73.py), the census
+  output at every poll banked under
+  per-poll filenames (checks73_s1.json
+  to checks73_s4.json and
+  census73_s1.out to census73_s4.out),
+  the check runs included: the body
+  stands at 21,633 chars at s1; the
+  CodeRabbit release-notes summary
+  append stands between the s1 and s2
+  polls (439 chars, the body at 22,072
+  chars at s2, s3, and s4, the append
+  reading the round as records for PR
+  142's merge and review outcomes, the
+  Round 73 regression results, the gate
+  status, and the two measured surfaces)
+  and stands on the body at this head's
+  last poll, removed by the re-patch at
+  the closure head; the Trunk note
+  (8088588246, 403 chars at its live
+  form, created 2026-12-26T08:23:47Z,
+  banked at trunk73_s1.txt and standing
+  unchanged at every later poll) stands
+  from s1; the CodeRabbit shell
+  (8088590728) stands from s1 at 5,667
+  chars (created 2026-12-26T08:23:55Z,
+  banked at shell73_s1.txt), standing
+  unchanged at s2, then edited to 13,743
+  chars at s3 and s4 (updated
+  2026-12-26T08:26:41Z, Merge Risk
+  Minimal, its labeled run-configuration
+  line naming Run ID
   b32a2675-52ab-44c2-9cc8-a35a755183fc,
   Review profile CHILL, Plan Advanced,
   its autopilot block carrying
@@ -38369,25 +38365,71 @@ reviews, before the repair code).
   standing as WW-394, WW-395, WW-396,
   and WW-397 state them) and stand
   undisputed, no finding standing
-  charged against them. The placeholder
-  scan stands at 0 tokens over the three
-  texts at the slice head
-  (tokens_slice73.out) and at the
-  closure head (tokens_closure73.out),
-  each head's bank scanning all three
-  texts standing at that head: the
-  staged CONTRACT item texts, the body
-  as composed at that head, and the gate
-  report; the scan's planted control
-  standing proven on a brace token and a
-  marker token in every run; the final
-  head's bank stands at
-  tokens_final73.out under this item's
-  completion form. The round's events
-  stand each in its own clause: the
-  gate's one start probe stood refused
-  with HTTP 402, standing at WW-396; the
-  copied compose_body73.py and
+  charged against them. Step 0 at the
+  closure head (877181d2) stands at two
+  polls (c1 and c2), banked per form
+  with the census output at every poll
+  (checks73_c1.json, checks73_c2.json,
+  census73_c1.out, and census73_c2.out):
+  the body stands at 33,119 chars at
+  every poll, no append standing at this
+  head; the Trunk note stands unchanged
+  at its 403-char live form; the
+  CodeRabbit shell stands edited to
+  16,037 chars at c1 (updated
+  2026-12-26T08:46:30Z, Merge Risk
+  Minimal, its labeled run-configuration
+  line naming Run ID
+  c1737760-b63a-4f1b-bbd2-0f78966657c0,
+  Review profile CHILL, Plan Advanced,
+  its autopilot block carrying
+  checkboxId
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3,
+  and no actionable comments generated
+  in its review) and to 13,228 chars at
+  c2 (updated 2026-12-26T08:48:40Z,
+  Merge Risk Minimal, its labeled
+  run-configuration line standing at the
+  slice run's line, naming Run ID
+  b32a2675-52ab-44c2-9cc8-a35a755183fc,
+  Review profile CHILL, Plan Advanced);
+  seven check runs stand at the head,
+  six completed at c1 (gate twice
+  completed success, Analyze (python)
+  and Analyze (actions) completed
+  success, CodeQL completed success,
+  CodeRabbit completed neutral) with
+  Analyze (rust) in progress, and seven
+  all completed at c2 (gate twice at
+  160536905168 and 160536920946, Analyze
+  (actions) 160536910673, Analyze
+  (python) 160536910910, Analyze (rust)
+  160536911061, CodeRabbit 160536945886
+  completed neutral, and CodeQL
+  160537098093, each standing as named);
+  no review and no review comment at any
+  poll. Step 0 at the final head stands
+  banked per form at every poll the lane
+  takes there (the f-polls), its account
+  standing in the body's Step 0 section
+  at that head and in the lane's gate
+  report. The placeholder scan stands at
+  0 tokens over the three texts at every
+  head (tokens_slice73.out at the slice
+  head, tokens_closure73.out at the
+  closure head, and tokens_final73.out
+  at the final head, each head's bank
+  scanning all three texts standing at
+  that head: the staged CONTRACT item
+  texts, the body as composed at that
+  head, and the gate report; the scan's
+  planted control standing proven on a
+  brace token and a marker token in
+  every run). The round's events stand
+  each in its own clause: the gate's one
+  start probe stood refused with HTTP
+  402, standing at WW-396; the copied
+  compose_body73.py and
   stage_completion73.py carried the
   standing append_items72 import
   artifact, both standing corrected to
@@ -38419,13 +38461,28 @@ reviews, before the repair code).
   at the parent, the branch state
   standing verified at d995e38c before
   its retry, which pushed the slice
-  whole; the placeholder scan's first
-  invocation at this lane covered the
-  whole staged CONTRACT and found three
-  standing brace tokens naming WHICH at
-  lines 22954, 23216, and 23861 of the
-  staged slice CONTRACT, each standing
-  in a historical item and none in this
+  whole; patch_body73.py's first
+  invocation at the closure head ended
+  on its missing expected-head argument
+  with no remote effect, the patch
+  standing by its second invocation; the
+  staged WW-395, WW-396, WW-397, and
+  WW-398 blocks standing with their item
+  prefixes doubled at the slice and
+  closure heads (the draft sections
+  carrying the prefix the renderer also
+  supplies, WW-394's section standing
+  without it), the doubling standing
+  repaired at the completion, whose
+  blocks carry each item in its
+  single-prefix form; the placeholder
+  scan's first invocation at this lane
+  covered the whole staged CONTRACT and
+  found three standing brace tokens
+  naming WHICH at lines 22954, 23216,
+  and 23861 of the staged slice
+  CONTRACT, each standing in a
+  historical item and none in this
   round's texts, the scan then standing
   in its standing form over the item
   texts; and the chain B status log's
@@ -38443,8 +38500,7 @@ reviews, before the repair code).
   scopes its step 0 account as its
   second sentence states; the events
   standing after this item's composition
-  (the closure head's polls, the merge
-  comment, the queue's polls, and the
-  post-landing hand) stand recorded in
-  this item's completion form and in the
-  gate report.
+  (the merge comment, the queue's polls,
+  and the post-landing hand) stand
+  recorded in the gate report and in the
+  owner's completion record.
