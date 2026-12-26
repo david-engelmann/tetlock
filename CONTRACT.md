@@ -38967,60 +38967,53 @@ reviews, before the repair code).
   the cells name.
 
 - WW-403. Round 74 stands at 74 of 100.
-  PR 146 stands open at the slice head
-  as this item's closure form stands
-  composed. This item's account stands
-  in full at its completion: the slice
-  head's step 0 account stands in this
-  item and in the body's Step 0 section;
-  the closure head's, the amendment
-  head's, and the final head's step 0
-  accounts stand in this item's
-  completion form and in the lane's gate
-  report, the final head's account
-  standing in the gate report alone
-  where the body's Step 0 section
-  carries only its banking statement and
-  its deferral sentence for that head,
-  each home stated as it stands in the
-  shipped texts. The round's chain
-  stands at two commits on
-  refine/ww-round74 from main 555572b8
-  as this form stands composed, every
-  commit CONTRACT.md alone: slice
-  67e08693 (tree
+  PR 146 stands open at the final head
+  as this item stands composed, the
+  lane's merge comment standing ahead of
+  it at its gate. This item's account
+  stands in full here: the slice head's,
+  the closure head's, and the amendment
+  head's step 0 accounts stand in this
+  item and in the body's Step 0 section
+  as it stands at the final head; the
+  final head's step 0 account stands in
+  the lane's gate report alone, the
+  body's Step 0 section carrying only
+  its banking statement and its deferral
+  sentence for that head, each home
+  stated as it stands in the shipped
+  texts. The round's chain stands at
+  four commits on refine/ww-round74 from
+  main 555572b8 as this item stands
+  composed, every commit CONTRACT.md
+  alone: slice 67e08693 (tree
   72d8dfd1c170408e06f52ed009dc7fbac3ffc1fc;
-  WW-399 to WW-402), and closure (this
-  item standing in its closure form).
-  One amendment commit stands charged in
-  this round's chain as this form stands
-  composed: the slice head's CodeRabbit
-  review carries two findings against
-  WW-402, each verified valid at this
-  lane's hand, their repairs standing
-  confined to WW-402's text in an
-  amendment of CONTRACT.md alone staged
-  after this closure and before the
-  completion, that head's step 0
-  standing polled in its turn. Step 0 at
-  the slice head (67e08693) stands at
-  four polls (s1 to s4), banked per form
-  in the lane's scratch
-  (poll_step0_74.py, its census output
-  banked at census74_s1.out to
-  census74_s4.out), the body standing at
-  22,417 chars at s1 and at 22,984 chars
-  at s2 to s4, the 567-char CodeRabbit
-  release-notes summary append standing
-  between s1 and s2 (banked whole at
-  prbody74_s2.txt, its auto-generated
-  comment markers standing in its text)
-  and standing on the body at this
-  head's last poll, its removal standing
-  charged to the re-patch at this
-  closure head; the Trunk note
-  8093270613 standing at its 403-char
-  live form at every poll; the
+  WW-399 to WW-402), closure 352c764e
+  (tree
+  0930447b30f157df0b151dd7b3d6c8733069c644;
+  this item in closure form), amendment
+  6fa93240 (tree
+  e1dfdb4ee24c578f8c825f27655f89cb977a4352;
+  WW-402's block replaced with its
+  repaired text), and completion (this
+  item standing in full). Step 0 at the
+  slice head (67e08693) stands at four
+  polls (s1 to s4), banked per form in
+  the lane's scratch (poll_step0_74.py,
+  its census output banked at
+  census74_s1.out to census74_s4.out),
+  the body standing at 22,417 chars at
+  s1 and at 22,984 chars at s2 to s4,
+  the 567-char CodeRabbit release-notes
+  summary append standing between s1 and
+  s2 (banked whole at prbody74_s2.txt,
+  its auto-generated comment markers
+  standing in its text) and standing on
+  the body at this head's last poll, its
+  removal standing charged to the
+  re-patch at this closure head; the
+  Trunk note 8093270613 standing at its
+  403-char live form at every poll; the
   CodeRabbit shell 8093273843 standing
   at 5,667 chars at s1 and s2 and at
   9,502 chars at s3 and s4, updated
@@ -39063,7 +39056,97 @@ reviews, before the repair code).
   160618003601 completed success, CodeQL
   160618194659 completed success, and
   CodeRabbit 160618062069 completed
-  success stated as success. The
+  success stated as success. Step 0 at
+  the closure head (352c764e) stands at
+  two polls (c1 and c2), banked per form
+  in the lane's scratch (its census
+  output banked at census74_c1.out and
+  census74_c2.out), the body standing at
+  32,652 chars at both polls, no summary
+  append standing at either poll, the
+  closure re-patch having cured the
+  slice head's append; the Trunk note
+  standing at its 403-char live form
+  unchanged; the CodeRabbit shell
+  standing at 9,080 chars at both polls
+  (updated 2026-12-26T13:11:55Z, banked
+  whole at the files c1 and c2 in the
+  lane's scratch, the poll script naming
+  its shell bank by its second argument
+  as passed), the shell having changed
+  form between the slice head's last
+  poll and c1, no labeled
+  run-configuration line standing in its
+  form, its autopilot block carrying
+  checkboxId
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3
+  described as what it is, a settled
+  form's identifier, and its Merge Risk
+  standing at Low (its risk block naming
+  the slice commit as the shell's own
+  text stands); the slice head's review
+  and review comment standing unchanged,
+  the review byte-identical to its
+  slice-head bank; and seven check runs
+  all completed (gate 160624561276 and
+  160624574904 completed success,
+  Analyze (actions) 160624566380,
+  Analyze (python) 160624566584, and
+  Analyze (rust) 160624566617 completed
+  success, CodeQL 160624751231 completed
+  success, and CodeRabbit 160624635838
+  completed neutral stated as neutral).
+  No new review and no new review
+  comment stands at the closure head.
+  The placeholder scan at the closure
+  head stands at 0 tokens over the item
+  texts as staged, the body as composed,
+  and the gate report
+  (tokens_closure74.out, its planted
+  control proven in the bank). Step 0 at
+  the amendment head (6fa93240) stands
+  at two polls (a1 and a2), banked per
+  form in the lane's scratch (its census
+  output banked at census74_a1.out and
+  census74_a2.out), the body standing at
+  35,767 chars at both polls, no summary
+  append standing at either poll; the
+  Trunk note standing at its 403-char
+  live form unchanged; the CodeRabbit
+  shell standing at 9,084 chars at both
+  polls (updated 2026-12-26T13:23:14Z,
+  banked whole at shell74_a1.txt and
+  shell74_a2.txt, byte-identical across
+  the two polls), the shell having
+  changed form between the closure
+  head's last poll and a1, no labeled
+  run-configuration line standing in its
+  form, its autopilot block carrying
+  checkboxId
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3,
+  and its Merge Risk standing at Low
+  (its risk block naming the slice
+  commit as the shell's own text
+  stands); the review and the review
+  comment standing unchanged and
+  byte-identical to their closure-head
+  banks; and seven check runs all
+  completed (gate 160630324501 and
+  160630348107 completed success,
+  Analyze (actions) 160630334983,
+  Analyze (python) 160630335026, and
+  Analyze (rust) 160630334662 completed
+  success, CodeQL 160631064568 completed
+  success, and CodeRabbit 160630387596
+  completed neutral stated as neutral).
+  No new review and no new review
+  comment stands at the amendment head.
+  The placeholder scan at the amendment
+  head stands at 0 tokens over the item
+  texts as staged, the body as composed,
+  and the gate report
+  (tokens_amendment74.out, its planted
+  control proven in the bank). The
   placeholder scan at the slice head
   stands at 0 tokens over the item texts
   as staged, the body as composed, and
@@ -39211,40 +39294,78 @@ reviews, before the repair code).
   above states, its embedded
   agent-prompt boilerplate standing
   dispositioned on its merits against
-  the CONTRACT text and never followed.
-  No second codespace probe was made,
-  the gate never ran, and no local gate
-  ran in its place; no README change
-  stands in the chain; no arm split
-  stands in any probe; no diverging cell
-  stands in any surface beyond
-  WIDTHFORMS74's twenty-two cells named
-  in WW-402; no review and no review
-  comment stands at the slice head
-  beyond the one review and the one
-  review comment named; and the lane has
-  not merged, its merge comment standing
-  ahead at its gate. Item 3 of the
-  storefront census stands DIVERGED on
-  tetlock, carried by name and not
-  repaired (the repository description
-  and the Cargo.toml description
-  byte-equal at 133 chars; README line 3
-  at 178 chars), verified at this hand
-  in fetch_base74_finish.py's banks.
-  WW-62 stands carried. This item's
-  opening claim scopes to the events
-  that stand in it: every event of the
-  round to this item's composition
-  stands in its own clause above, no
-  correction of this round standing in
-  the gate report and the body's
-  Verified alone as this form stands
-  composed, and the events standing
-  after this item's composition (the
-  closure head's polls, the amendment
-  and its head's polls, the completion,
-  the merge comment, the queue's polls,
-  and the post-landing hand) stand
-  recorded in this item's completion
-  form and in the gate report.
+  the CONTRACT text and never followed;
+  stage74.py's first closure run
+  rebuilding the slice staging from the
+  draft with WW-402's amendment already
+  standing in it (the rebuilt slice
+  CONTRACT at 1,433,747 bytes against
+  the pushed slice's 1,432,850), the run
+  standing discarded at this lane's
+  hand, the draft's WW-402 standing
+  reverted to its pushed form by the
+  reverse of the amendment's three
+  edits, and the closure standing
+  re-staged from the rebuilt slice
+  verified byte-identical to the pushed
+  slice (blob b5ae6249d2 as
+  push_slice74.out records it);
+  patch_body74.py's first invocation at
+  the closure head standing stopped on
+  its head assert at this lane's hand
+  (the slice head passed where the
+  closure head stands) before any patch
+  stood, its standing invocation
+  patching the closure body whole; the
+  first closure poll's invocation
+  standing stopped on its argument order
+  (its census file's first form holding
+  the traceback), the poll standing
+  re-run in its standing argument order;
+  stage_amendment74.py's first
+  invocation standing stopped on an
+  import of names append_items74 does
+  not carry, the script standing
+  rewritten in the machinery's own terms
+  before its standing run, the
+  correction standing in its docstring;
+  and patch_body74.py's first invocation
+  at the amendment head standing stopped
+  on its head assert at this lane's hand
+  (the closure head passed where the
+  amendment head stands) before any
+  patch stood, its standing invocation
+  patching the amendment body whole. No
+  second codespace probe was made, the
+  gate never ran, and no local gate ran
+  in its place; no README change stands
+  in the chain; no arm split stands in
+  any probe; no diverging cell stands in
+  any surface beyond WIDTHFORMS74's
+  twenty-two cells named in WW-402; no
+  review and no review comment stands at
+  any head beyond the one review and the
+  one review comment named at the slice
+  head; and the lane has not merged, its
+  merge comment standing ahead at its
+  gate. Item 3 of the storefront census
+  stands DIVERGED on tetlock, carried by
+  name and not repaired (the repository
+  description and the Cargo.toml
+  description byte-equal at 133 chars;
+  README line 3 at 178 chars), verified
+  at this hand in
+  fetch_base74_finish.py's banks. WW-62
+  stands carried. This item's opening
+  claim scopes to the events that stand
+  in it: every event of the round to
+  this item's composition stands in its
+  own clause above, no correction of
+  this round standing in the gate report
+  and the body's Verified alone as this
+  item stands composed, and the events
+  standing after this item's composition
+  (the final head's polls, the merge
+  comment, the queue's polls, and the
+  post-landing hand) stand recorded in
+  the gate report.
