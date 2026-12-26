@@ -38798,9 +38798,23 @@ reviews, before the repair code).
 
 - WW-402. The surfaces stand at 719
   cells over sixteen batteries, the arms
-  agreeing at every cell and no cell
-  diverging: DATEFORMS74 86, NOWFORMS74
-  36, ACTIONFORMS74 74,
+  agreeing at every cell of fifteen
+  batteries and at twenty-six of
+  WIDTHFORMS74's forty-eight cells,
+  WIDTHFORMS74's remaining twenty-two
+  cells standing split between the arms,
+  each passing on both arms against its
+  own arm's banked reading (the twelve
+  standing cells WF-W3, WF-W5, WF-W6,
+  WF-W7, WF-W8, WF-W9, WF-W10, WF-W11,
+  WF-W12, WF-W13, WF-W14, and WF-W15,
+  and the ten attack cells WF-A6, WF-A7,
+  WF-A9, WF-A10, WF-A13, WF-A14, WF-A15,
+  WF-A16, WF-A17, and WF-A18, the split
+  standing as the surface's own law
+  states it at WW-362 and in the
+  driver's docstring): DATEFORMS74 86,
+  NOWFORMS74 36, ACTIONFORMS74 74,
   CONFESSIONFORMS74 37, COMMANDFORMS74
   57, RECORDFORMS74 45, EXTRAFORMS74 35,
   WIDTHFORMS74 48, TZFORMS74 32,
@@ -38909,10 +38923,13 @@ reviews, before the repair code).
   in exactly WW-362, WW-367, WW-382,
   WW-387, WW-392, and WW-397, and the
   bare word home standing in seventeen
-  further items, each standing in a bank
-  path under /home/hatch or in the step
-  0 homes prose of WW-373 and WW-398,
-  none naming the variable; the
+  further items (in bank paths under
+  /home/hatch, in home-directory prose
+  at WW-298, WW-375, and WW-378, in
+  WW-289's neither-home prose, and in
+  the step 0 homes prose of WW-373,
+  WW-378, WW-383, WW-388, WW-393, and
+  WW-398), none naming the variable; the
   twenty-two cells were established by
   probe_home74.py (banked at
   probe_home74.out with its readings at
@@ -38939,10 +38956,15 @@ reviews, before the repair code).
   here. The law the sixteen batteries
   state stands that no measured variable
   class moves any reading on either arm,
-  HOME standing read by neither
-  implementation in any spelling the
-  cells name.
-
+  COLUMNS standing as the one exception
+  the width cells state (the Python arm
+  wraps its help and usage texts to
+  COLUMNS' standing and the Rust arm
+  stands pinned, the arms splitting
+  exactly where the wrap differs from
+  the pin), and HOME standing read by
+  neither implementation in any spelling
+  the cells name.
 
 - WW-403. Round 74 stands at 74 of 100.
   PR 146 stands open at the slice head
