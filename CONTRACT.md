@@ -40637,59 +40637,76 @@ reviews, before the repair code).
   cells name.
 
 
-- WW-413. Round 76 stands at 76 of 100.
-  PR 150 stands open at the slice head
-  as this item's closure form stands
-  composed. This item's account stands
-  in full at its completion: the slice
-  head's step 0 account stands in this
-  item and in the body's Step 0 section;
-  the closure head's and the final
-  head's step 0 accounts stand in this
-  item's completion form and in the
-  lane's gate report, the final head's
-  account standing in the gate report
-  alone where the body's Step 0 section
-  carries only its banking statement and
-  its deferral sentence for that head,
-  each home stated as it stands in the
-  shipped texts. The round's chain
-  stands at two commits on
-  refine/ww-round76 from main c7452070
-  as this form stands composed, every
-  commit CONTRACT.md alone: slice
-  fb81f581 (tree
+- WW-413. Round 76 stands closed in
+  closure form at the closure commit
+  (7911ec9d, tree c0994df7) and in full
+  at this item's own commit. The
+  CONTRACT records 76 of 100. PR 150
+  stands open at the final head as this
+  item's full form stands composed, its
+  chain standing at three commits in
+  all: slice fb81f581 (tree
   71f7414e1ecbbdcca0d881223ebbaece718e0b5f;
-  WW-409 to WW-412), and closure (this
-  item standing in its closure form). No
-  amendment commit stands charged in
-  this round's chain as this form stands
-  composed: no CodeRabbit review stands
-  at the slice head at any of its polls
-  and no finding stands against the
-  slice head as this form stands
-  composed. Step 0 at the slice head
-  (fb81f581) stands at three polls (s1
-  to s3), banked per form in the lane's
-  scratch (poll_step0_76.py, its census
-  output banked at census76_s1.out to
-  census76_s3.out): the body standing at
-  22,122 chars at s1 and at 22,531 chars
-  at s2 and s3, the 409-char CodeRabbit
-  release-notes summary append standing
-  on the body from s2 (22,122 + 409 =
-  22,531, banked whole at
-  pr150_append_s2.txt) and standing on
-  the body at the head's last poll, its
-  removal standing effected by the
-  closure head's re-patch; the Trunk
-  note 8107070911 standing at its
-  403-char live form at every poll; the
-  CodeRabbit shell 8107073241 standing
-  at 5,667 chars at s1 and s2 and
-  settled at 13,285 chars at s3 (updated
-  2026-12-27T00:08:46Z), its labeled
-  run-configuration line carrying Run ID
+  WW-409 to WW-412), closure 7911ec9d
+  (tree
+  c0994df7d0c1debe1bee080ed5c31ebd037349ec;
+  WW-413 in closure form), and
+  completion (this item standing in its
+  full form). WW-409 discharges Round 75
+  (PR 148 closed and merged, its squash
+  standing on main as this round's base)
+  in the standing form, its gate's
+  resolution in one line and its three
+  verdicts one line each, with the two
+  one-line statements owed from Round
+  75. WW-410 stands as the round's
+  regression in the CONTRACT's form:
+  1,160 cells on the standing binary,
+  chain B apart at twelve cells, the
+  gated chain at 1,148 cells over thirty
+  stages, chain A apart at one run green
+  whole at its first launch, and no
+  deferral sentence anywhere in the
+  round's texts. WW-411 stands as the
+  round's gate item: one start probe
+  refused with HTTP 402 on the account
+  billing disallowance, no second probe
+  made, the gate never ran, no local
+  gate in its place, its account scoping
+  to exactly the two banks it names.
+  WW-412 stands as the round's surfaces
+  item: 798 cells over eighteen
+  batteries with the arms agreeing at
+  776, WIDTHFORMS76's twenty-two split
+  cells named, the Round 75 red team's
+  fifteen TMPDIRFORMS75 attack shapes
+  celled in TMPDIRFORMS76 at the attack
+  bank's exact bytes, and
+  XDGCONFIGFORMS76 standing fresh at
+  twenty-two cells as the eleventh
+  measured variable class. Step 0 at the
+  slice head (fb81f581) stands at three
+  polls (s1 to s3), banked per form in
+  the lane's scratch (poll_step0_76.py,
+  its census output banked at
+  census76_s1.out to census76_s3.out):
+  the body standing at 22,122 chars at
+  s1 and at 22,531 chars at s2 and s3,
+  the 409-char CodeRabbit release-notes
+  summary append standing on the body
+  from s2 (22,122 + 409 = 22,531, banked
+  whole at pr150_append_s2.txt) and
+  standing on the body at the head's
+  last poll, its removal standing
+  effected by the closure head's
+  re-patch; the Trunk note 8107070911
+  standing at its 403-char live form at
+  every poll; the CodeRabbit shell
+  8107073241 standing at 5,667 chars at
+  s1 and s2 and settled at 13,285 chars
+  at s3 (updated 2026-12-27T00:08:46Z),
+  its labeled run-configuration line
+  carrying Run ID
   0194316e-309d-4348-851f-4d2a7b74a5d1
   at every poll as the shell's own text
   stands, and its Merge Risk standing at
@@ -40720,22 +40737,71 @@ reviews, before the repair code).
   160871294079 completed success, CodeQL
   160871475492 completed success, and
   CodeRabbit 160871344598 completed
-  success stated as success. The
-  placeholder scan stands at 0 tokens
-  over the item texts as staged, the
-  body as composed, and the gate report
-  at the slice head
-  (tokens_slice76.out), its planted
-  control proven in the run; and the
-  dash codepoint scan stands at 0 em
-  dashes and 0 en dashes over the item
-  draft, the body, the gate report, and
-  progress.md (dash_scan76.out, its
-  planted control holding both dashes
-  proven). The round's events stand each
-  in its own clause: the codespace start
-  probe's refusal (HTTP 402 on the
-  account billing disallowance,
+  success stated as success. Step 0 at
+  the closure head (7911ec9d) stands at
+  two polls (c1 and c2), banked per form
+  in the lane's scratch (its census
+  output banked at census76_c1.out and
+  census76_c2.out): the body standing
+  patched whole at the head
+  (patch_body76.py, read back byte-equal
+  at 35,506 chars, the re-patch removing
+  the slice head's summary append whole)
+  and standing at 35,506 chars at both
+  polls; the Trunk note 8107070911
+  standing at its 403-char live form at
+  both polls; the CodeRabbit shell
+  8107073241 standing settled at 12,766
+  chars at both polls, byte-identical at
+  the two polls (updated
+  2026-12-27T00:17:40Z), its labeled
+  run-configuration line carrying Run ID
+  0194316e-309d-4348-851f-4d2a7b74a5d1,
+  and its Merge Risk standing at
+  Minimal, its risk block naming the
+  slice commit fb81f as the shell's own
+  text stands; no review and no review
+  comments standing at either poll; and
+  seven check runs standing at the head
+  (checks76_c1.json and
+  checks76_c2.json), all seven completed
+  at both polls: gate twice completed
+  success (160874435866 and
+  160874446930), Analyze (actions)
+  160874439543 completed success,
+  Analyze (python) 160874439758
+  completed success, Analyze (rust)
+  160874439803 completed success, CodeQL
+  160874649935 completed success, and
+  CodeRabbit 160874479854 completed
+  neutral stated as neutral. Step 0 at
+  the final head stands in the gate
+  report alone (gate_report76.md in the
+  lane's scratch), the body's Step 0
+  section carrying only its banking
+  statement and its deferral sentence
+  for that head at the final head's
+  re-patch. The placeholder scan stands
+  at 0 tokens over the item texts as
+  staged, the body as composed, and the
+  gate report at the slice head
+  (tokens_slice76.out), at the closure
+  head (tokens_closure76.out), and at
+  the final head (tokens_final76.out,
+  its run standing over this item's full
+  form as drafted, the body as composed
+  for the final head, and the gate
+  report), its planted control proven in
+  every run; and the dash codepoint scan
+  stands at 0 em dashes and 0 en dashes
+  over the item draft, the body, the
+  gate report, and progress.md
+  (dash_scan76.out, its planted control
+  holding both dashes proven). The
+  round's events stand each in its own
+  clause: the codespace start probe's
+  refusal (HTTP 402 on the account
+  billing disallowance,
   cs_start_probe76.log), no second probe
   made and no local gate run;
   setup76.py's first run stopping on a
@@ -40882,7 +40948,7 @@ reviews, before the repair code).
   result standing stated in this item
   itself; and the lane has not merged,
   its merge comment standing ahead at
-  its gate. Item 3 of the storefront
+  its gate.Item 3 of the storefront
   census stands DIVERGED on tetlock,
   carried by name and not repaired (the
   repository description and the
@@ -40899,9 +40965,7 @@ reviews, before the repair code).
   body's Verified alone as this form
   stands composed, and the events
   standing after this item's composition
-  (the closure head's polls, the
-  completion, the merge comment, the
-  queue's polls, and the post-landing
-  hand) stand recorded in this item's
-  completion form and in the gate
-  report.
+  (the final head's polls, the merge
+  comment, the queue's polls, and the
+  post-landing hand) stand recorded in
+  the gate report.
