@@ -40969,3 +40969,494 @@ reviews, before the repair code).
   comment, the queue's polls, and the
   post-landing hand) stand recorded in
   the gate report.
+
+
+- WW-414. - WW-414. Round 76 read back
+  whole, its landing and its reviews
+  discharged in the standing form of
+  WW-317. PR 150 stands closed and
+  merged: its chain stood at three
+  commits, each CONTRACT.md alone in
+  content and in mode, slice
+  fb81f581a0db840702555caa190de65ad8501cbe
+  at tree
+  71f7414e1ecbbdcca0d881223ebbaece718e0b5f
+  carrying WW-409 to WW-412 with the
+  CONTRACT at 1,494,687 bytes, closure
+  7911ec9d67ab01f6b7db731e398f86772c823a81
+  at tree
+  c0994df7d0c1debe1bee080ed5c31ebd037349ec
+  carrying WW-413 in closure form with
+  the CONTRACT at 1,504,555 bytes, and
+  completion
+  aaf079af31e038b78b9a0f615c7cdff121e85c5a
+  at tree
+  f2a2c46c5516c4363a3645521044bc4ef1d7857f
+  carrying WW-413 in full form with the
+  CONTRACT at 1,506,925 bytes, the body
+  standing at 40,655 chars at the final
+  head, its Items section carrying the
+  five items in their final landed
+  forms. The landing stands as squash
+  3d744ea7689d982543409b60a6b7027044bb9fe9,
+  single parent c7452070, its tree
+  identical to the completion head's,
+  and the owner completion record stands
+  appended to the body at 46,482 chars
+  with the owner's landing comment
+  8109971407 standing at 699 chars,
+  byte-equal to the owner's banked
+  comment text (comment76.txt in the
+  owner's dir) with its tree token
+  substituted, its MERGESHORT token
+  standing literal in the posted text as
+  it stands. Step 0 stood complete at
+  every poll of PR 150 with per-form
+  banking complete including the poll
+  scripts' census output (slice s1 to
+  s3, closure c1 and c2, final f1 and
+  f2, queue q1 to q4, post-landing r1):
+  the Trunk note 8107070911 at 403 chars
+  in its live form at the heads, 138
+  chars in its queued form at q1 to q3,
+  and 228 chars in its merged form at q4
+  and r1, its merged form recording the
+  submission at 2026-12-27 00:29:44 UTC
+  and the merge at 2026-12-27 00:36:54
+  UTC; the CodeRabbit shell 8107073241
+  at 5,667 chars at s1 and s2, settled
+  at 13,285 chars at s3 with Run ID
+  0194316e-309d-4348-851f-4d2a7b74a5d1
+  standing on its labeled
+  run-configuration line and its Merge
+  Risk Minimal naming fb81f, settled at
+  12,766 chars at the closure head,
+  15,468 chars at f1, and 12,626 chars
+  at f2 and through q3, re-rendered at
+  12,178 chars post-landing at q4 and
+  byte-identical at r1, the Run ID line
+  and the Merge Risk Minimal line naming
+  fb81f standing in the post-landing
+  form as the read-back's bank holds
+  them; the slice head's 409-char
+  CodeRabbit summary append standing on
+  the body from s2, banked whole at
+  pr150_append_s2.txt in the Round 76
+  scratch and cured by the closure
+  re-patch, the body standing at 35,506
+  chars at the closure head; the merge
+  comment 8107523431 at 12 chars posted
+  2026-12-27T00:29:42Z by a script that
+  censused first and asserted the target
+  PR live before its POST, exactly one
+  merge comment standing on the PR, no
+  lane merging at any hand, the Trunk
+  queue landing the PR on its own act
+  with its queue run 160879553029
+  standing queued and then completed
+  success as the eighth run at the final
+  head beside the seven standing runs,
+  the runs standing as each poll's
+  census records them, CodeQL completed
+  neutral at s2 and the CodeRabbit run
+  completed neutral at the closure and
+  final heads, each stated as neutral;
+  no CodeRabbit review and no review
+  comment stood on the PR at any poll of
+  any head, so no finding stands
+  dispositioned and no dismissal stands
+  for Round 76, the shell's summary
+  append misstating the round it
+  summarizes standing as the append's
+  own text only. The gate stood unrun:
+  the round's one start probe of
+  tetlock-build refused HTTP 402 on the
+  account billing disallowance
+  (cs_start_probe76.sh at 770 bytes, its
+  log at 346 bytes, both verified on
+  disk in the Round 76 scratch at this
+  read-back's hand), no second probe, no
+  local gate in its place, WW-411
+  scoping to exactly those two banks.
+  The owner's three reviews of PR 150
+  stand: the spec fidelity axis APPROVE
+  with no findings (its report at 13,393
+  chars in ww76-reviews); the standards
+  axis APPROVE WITHHELD with one Minor
+  (its report at 10,509 chars); the red
+  team axis APPROVE WITHHELD with one
+  Minor (its report at 17,264 chars).
+  Round 76's stage76.py first run
+  stopping at its closure half and
+  push_commit76.py's first slice
+  invocation stopping on its missing
+  file list stand in WW-413 and in PR
+  150's Known deviations alone, in no
+  clause of the Round 76 gate report,
+  whose Negatives sentence states the
+  lane's faults as standing in its
+  events section above. Round 76's
+  termforms76_standalone.out in the
+  build lane's scratch stands rewritten
+  by the Round 76 red team's misdirected
+  standalone launch, its content
+  byte-identical to the lane's original
+  628 bytes and its provenance the
+  review lane's, as the Round 76 red
+  team report's process account records.
+  Storefront item 3 stands DIVERGED (the
+  repository description and the
+  Cargo.toml description byte-equal at
+  133 chars, README line 3 at 178
+  chars), verified at this read-back's
+  hand at the Round 77 base and carried
+  by name, not repaired, not claimed
+  passing; WW-62 stands carried by name.
+  The read-back stands banked at
+  fetch150.out with its per-form banks
+  in the Round 77 scratch
+  (pr150_at77.json, pr150_body_at77.txt,
+  the four comment banks,
+  pr150_checks_final_at77.json,
+  pr150_codeql_finalhead_at77.json,
+  pr150_merge_commit_at77.json,
+  main_at77.json), every identifier in
+  this item re-read from its bank at
+  this lane's hand.
+
+- WW-415. - WW-415. The regression
+  stands whole on the standing binary
+  (the base binary at
+  target-base77/debug/tetlock, sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769
+  in full at 2,016,192 bytes, copied
+  from Round 76's standing target-base76
+  and verified at this hand after the
+  copy; its source identity stands on
+  the base fetch's manifest, the binary
+  built from main 2700b531's tree, every
+  code file identical at each later
+  main, the Round 77 base fetch
+  recomputing every blob's identity over
+  the tree's 26 files and finding the
+  paths differing from main c7452070's
+  tree standing at CONTRACT.md alone).
+  The regression stands at 1,200 cells
+  in all. Chain B apart stands at 12, at
+  two launches: the first launch stopped
+  at its pins stage after the stage's
+  five flighttape cells read true, the
+  stage dying on a credential-surrogate
+  timeout (TimeoutError in the
+  surrogate's credential fetch) while
+  fetching the second repo's manifest, a
+  transient infrastructure timeout and
+  no measurement failure, its banks
+  preserved at
+  chainb77_launch1_status.log and
+  pins77_attempt1.log; launch 2 ran
+  whole, pins exit 0 with its ten cells
+  true (five for flighttape at 50 blobs,
+  five for onrecord at 20), the
+  independent second capture matching
+  the bank at verify_pins exit 0, and
+  the oracle re-verification exit 0 with
+  the renamed total at 8 changed lines
+  (chainb77_status.log). The gated chain
+  stands at 1,188 cells over thirty-one
+  stages, each stage exit 0, at three
+  launches (gated77_launch1_driver.log,
+  gated77_launch2_driver.log,
+  gated77_launch3_driver.log, and the
+  thirty-one stage logs): launch 1 died
+  in a service restart after battery
+  (24), battery2 (22), and sentence
+  (38), each exit 0, with the class
+  stage cut mid-run at its second cell;
+  launch 2 ran the thirty-one stages
+  whole with battery2 alone at exit 1 on
+  a relaunch collision of this lane's
+  making, launch 1's battery2 run having
+  populated the stage's work directory
+  and the driver's chain builder meeting
+  its own launch 1 symlink already
+  standing (FileExistsError at the
+  chains-01 cell), no measurement
+  standing behind the failure, the
+  stage's log holding the runs in order;
+  launch 3 ran battery2 alone clean
+  after its stale work directory stood
+  removed, 22 of 22 at exit 0. The
+  thirty-one stages stand: battery 24,
+  battery2 22, sentence 38, class 18,
+  whitespace 28, outputforms 33,
+  evidenceforms 36, repeatforms 26,
+  orderforms 29, vieworder 29,
+  dueboundary 40, atforms 27, dateforms
+  86, nowforms 36, actionforms 74,
+  confessionforms 37, commandforms 57,
+  recordforms 45, extraforms 35,
+  widthforms 48, tzforms 32, localeforms
+  32, termforms 38, nocolorforms 38,
+  linesforms 38, clicolorforms 54,
+  pagerforms 47, homeforms 42,
+  tmpdirforms 37, xdgconfigforms 40, and
+  colortermforms 22, the gated chain run
+  under gated77.py's write-window probe
+  gate (two consecutive verified write
+  probes before the first stage, one
+  before each later stage). Chain A
+  apart stands green whole at its first
+  launch (chain77a_launch1_status.txt,
+  differential77_proof.log): 98 cases,
+  591 steps, 0 failures,
+  DIFFERENTIAL_EXIT 0. No deferral
+  sentence stands anywhere in this
+  round's texts.
+
+- WW-416. - WW-416. The gate stands
+  unrun, its account scoping to exactly
+  the two banks this item names:
+  cs_start_probe77.sh at 770 bytes and
+  cs_start_probe77.log at 346 bytes,
+  both standing in the Round 77 scratch
+  and verified on disk at this lane's
+  hand. The round's one start probe of
+  the tetlock-build codespace
+  (cs_start_probe77.sh, the standing
+  recipe at standardLinux32gb with the
+  proxy variables unset for that process
+  only) ran at 2026-12-27T02:51:21Z and
+  stands refused in its log: GitHub
+  reports that account billing stands as
+  the disallowance (HTTP 402) and no
+  codespace start stands permitted, the
+  probe exiting 1 at
+  2026-12-27T02:51:47Z. Under the
+  standing rule no second probe was
+  made, the gate never ran, and no local
+  gate ran in its place; the billing
+  resolution stands as the account
+  owner's act alone, and the block holds
+  no part of this round's verdict, which
+  stands on hosted-green on the exact
+  head plus the three reviews.
+
+- WW-417. - WW-417. The surfaces stand
+  at 838 cells over nineteen batteries,
+  the arms agreeing at 816, the gated
+  output standing byte-identical to the
+  standalone output for each of the
+  nineteen drivers
+  (compare_standalones77.out, 19 of 19
+  identical, the standalones each exit 0
+  at their first launch,
+  standalones_direct77_status.log). The
+  five carried surfaces stand unchanged:
+  ACTIONFORMS at 74, RECORDFORMS at 45,
+  CONFESSIONFORMS at 37, COMMANDFORMS at
+  57, and EXTRAFORMS at 35, each carried
+  by carry_drivers77.py with its carry
+  ledger line appended. The standing
+  surfaces stand re-measured whole in
+  their standing forms: the grading
+  battery at 24, battery2 at 22,
+  SENTENCE at 38, CLASS at 18,
+  WHITESPACE at 28, OUTPUTFORMS at 33,
+  EVIDENCEFORMS at 36, REPEATFORM at 26,
+  ORDERFORMS at 29, VIEWORDER at 29,
+  DUEBOUNDARY at 40, ATFORMS at 27,
+  DATEFORMS at 86, NOWFORMS at 36,
+  WIDTHFORMS at 48, TZFORMS at 32,
+  LOCALEFORMS at 32, TERMFORMS at 38,
+  NOCOLORFORMS at 38, and LINESFORMS at
+  38, their laws standing as WW-362,
+  WW-367, WW-372, WW-377, WW-382, and
+  WW-387 state them; WIDTHFORMS'
+  twenty-two split cells stand as they
+  stood (the standing set WF-W3 and
+  WF-W5 to WF-W15, the attack set WF-A6,
+  WF-A7, WF-A9, WF-A10, and WF-A13 to
+  WF-A18), the surface's driver standing
+  copied forward with its docstring's
+  provenance lines restored at this
+  lane's normalized diff audit after the
+  copy's substitutions advanced them
+  past their truth, the restoration
+  changing no cell or reading, the same
+  restoration standing applied to
+  tzforms77.py, localeforms77.py,
+  termforms77.py, nocolorforms77.py, and
+  linesforms77.py. The generated
+  surfaces stand generated from their
+  probes' banked rust-arm readings,
+  never hand-typed: CLICOLORFORMS77 at
+  54 (probe_clicolor77.py, 54 shapes,
+  arm splits 0, mismatches 0 against
+  clicolor_readings76.json, its control
+  supplement at probe_clicolor77_ctl.out
+  with bad 0), PAGERFORMS77 at 47
+  (probe_pager77.py, 47 shapes,
+  mismatches 0 against
+  pager_readings76.json and the Round 73
+  red team's bank, its supplement bad
+  0), HOMEFORMS77 at 42
+  (probe_home77.py, 42 shapes,
+  mismatches 0 against
+  home_readings76.json and the Round 75
+  red team's banked readings, its
+  supplement bad 0), TMPDIRFORMS77 at 37
+  (probe_tmpdir77.py, 37 shapes,
+  mismatches 0 against
+  tmpdir_readings76.json, its supplement
+  covering the thirty-six string-valued
+  shapes with bad 0 and TD-A15's control
+  comparison standing in the probe
+  itself), XDGCONFIGFORMS77 grown to 40,
+  and COLORTERMFORMS77 fresh at 22.
+  XDGCONFIGFORMS77: XD-C1 and XD-T1 to
+  XD-T21 stand carried and re-probed
+  whole (probe_xdg77.py, banked at
+  probe_xdg77.out with its readings at
+  xdg_readings77.json, the fresh
+  readings verified against
+  xdg_readings76.json key for key,
+  mismatches 0), and XD-A1 to XD-A18
+  cell the Round 76 red team's eighteen
+  XDGCONFIGFORMS76 attack shapes at the
+  attack bank's exact bytes, padding
+  included (rt_attack_xdg76_out.txt and
+  rt_attack_xdg76_readings.json standing
+  in ww76-reviews/rt/), the fresh
+  readings verified against the attack's
+  banked readings key for key,
+  mismatches 0, the eighteen agreeing
+  between the arms with arm splits 0 and
+  none moving a reading against control:
+  XD-A1 the current directory, XD-A2 the
+  parent directory, XD-A3 the existing
+  directory with a doubled trailing
+  separator, XD-A4 the system temporary
+  directory by its own path, XD-A5 an
+  existing directory with a space in its
+  name, XD-A6 the existing directory
+  with a dot segment appended, XD-A7 a
+  tilde with a user name, XD-A8 the
+  doubled root separator, XD-A9 the
+  system temporary path with a trailing
+  newline, XD-A10 the absent path over
+  the wall invocation, XD-A11 the
+  existing directory over the offset
+  grade invocation, XD-A12 the lowercase
+  name xdg_config_home holding the
+  existing directory, XD-A13 the
+  mixed-case name Xdg_Config_Home
+  holding the existing directory, XD-A14
+  XDG_CONFIG_HOME and HOME both standing
+  at the existing directory, XD-A15 an
+  existing directory holding the
+  attack's three garbage configuration
+  files, XD-A16 the absent path over the
+  offset confess invocation with its
+  path verified still absent after the
+  runs, XD-A17 the empty string over the
+  wall invocation, and XD-A18
+  XDG_CONFIG_HOME standing in the
+  process environment as raw bytes
+  through the attack's own one_bytes
+  construction with its control in the
+  same bytes form, its value built from
+  bytes([0xff]) in the generated cell
+  and never from a raw non-ASCII byte in
+  the generated literal; the
+  same-invocation control supplement
+  stands at probe_xdg77_ctl.py (banked
+  at probe_xdg77_ctl.out, the
+  thirty-nine string-valued shapes, bad
+  0, XD-A18's control comparison
+  standing in the probe itself); the
+  surface's law stands: XDG_CONFIG_HOME
+  stands read by neither implementation
+  in any spelling the forty cells name.
+  COLORTERMFORMS77 stands fresh: the
+  COLORTERM environment variable's forms
+  across the command layer's
+  invocations, the twelfth measured
+  variable class, proposed in
+  progress.md before any probe ran, its
+  freshness verified by
+  census_colorterm77.py over the base
+  CONTRACT (banked at
+  census_colorterm77.out): the tokens
+  COLORTERM, color capability,
+  truecolor, and 24bit stand at zero
+  hits in every standing item, the
+  phrase environment variable stands in
+  WW-362, WW-367, WW-382, WW-387,
+  WW-392, WW-397, WW-402, and WW-412,
+  and the eleven measured classes stand
+  at WW-362 (WIDTHFORMS66, COLUMNS),
+  WW-367 (TZFORMS67, TZ), WW-372
+  (LOCALEFORMS68, the locale forms),
+  WW-377 (TERMFORMS69, TERM), WW-382
+  (NOCOLORFORMS70, NO_COLOR), WW-387
+  (NOCOLORFORMS71 grown and
+  LINESFORMS71, LINES), WW-392
+  (CLICOLORFORMS72, CLICOLOR with
+  CLICOLOR_FORCE and FORCE_COLOR
+  standing as its neighbor class),
+  WW-397 (PAGERFORMS73, PAGER with
+  EDITOR and VISUAL standing as its
+  neighbor class), WW-402 (HOMEFORMS74,
+  HOME), WW-407 (TMPDIRFORMS75, TMPDIR),
+  and WW-412 (XDGCONFIGFORMS76,
+  XDG_CONFIG_HOME), no standing item
+  measuring COLORTERM or any limb of the
+  color-depth ground; the split stands
+  stated in progress.md, in the driver's
+  docstring, and here: the color-wanting
+  ground (whether color stands wanted at
+  all) stands measured at WW-382 and
+  WW-392 by NO_COLOR and CLICOLOR,
+  COLORTERM declares not whether color
+  stands wanted but how much color the
+  terminal can show, a boundary no
+  standing item's cells stand on, and
+  its spellings stand celled for
+  COLORTERM alone. Its twenty-two cells
+  stand established by
+  probe_colorterm77.py (banked at
+  probe_colorterm77.out with its
+  readings at colorterm_readings77.json,
+  arm splits 0, no shape moving a
+  reading against control; the
+  same-invocation control supplement at
+  probe_colorterm77_ctl.py, banked at
+  probe_colorterm77_ctl.out, bad 0), the
+  driver generated by gen_colorterm77.py
+  from the probe's banked rust-arm
+  readings: CT-C1 COLORTERM unset, CT-T1
+  truecolor, CT-T2 24bit, CT-T3 the
+  empty string, CT-T4 yes, CT-T5
+  truecolor at wall, CT-T6 24bit at
+  tally, CT-T7 truecolor over top-level
+  help, CT-T8 the value 0, CT-T9 the
+  value 1, CT-T10 TRUECOLOR in capitals,
+  CT-T11 truecolor with a trailing
+  space, CT-T12 always, CT-T13 a
+  200-character value, CT-T14 truecolor
+  with NO_COLOR standing set, CT-T15
+  truecolor at offset confess, CT-T16
+  24bit at offset grade, CT-T17 the
+  empty string over confess help, CT-T18
+  truecolor at the missing-record ledger
+  invocation, CT-T19 24bit at the
+  unrecognized-argument ledger
+  invocation, CT-T20 the empty string at
+  tally, and CT-T21 truecolor at tally,
+  the neighboring measured variables
+  standing unset at every cell except
+  where a cell names one itself; the
+  surface's law stands: COLORTERM stands
+  read by neither implementation in any
+  spelling the twenty-two cells name.
