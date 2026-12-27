@@ -43443,3 +43443,184 @@ reviews, before the repair code).
   XDG_CACHE_HOME stands read by neither
   implementation in any spelling the
   twenty-two cells name.
+
+- WW-428. Round 79 closes on the tetlock
+  repository's CONTRACT at 79 of 100,
+  this round's items standing as WW-424
+  to WW-428. This item's account scopes
+  to the events that stand in it: the
+  chain's commits as they stand at this
+  closure head, step 0 at the slice head
+  in full, the gate posture, the
+  CodeRabbit review at the slice head
+  with its findings' dispositions, the
+  placeholder scans at the heads this
+  item covers, the storefront census,
+  the first build lane's death and the
+  first completion lane's hand and death
+  with the second completion lane's
+  hand, and the four standalone re-runs
+  at the second completion lane's hand
+  with the comparison standing completed
+  at twenty-one of twenty-one; the
+  amendment push with its repairs and
+  its step 0, this closure head's step 0
+  in full beyond its banking statement
+  in the body, the completion head's
+  step 0, the merge comment, and the
+  post-landing hand stand deferred to
+  this item's completion form, each
+  named there. The chain stands at two
+  commits at this head, each CONTRACT.md
+  alone in content and in mode: the
+  slice
+  3f78971d916ccf2d24ceaed2fa6de74a95b39a37
+  at tree
+  a7957134ceaa59d565877225c689565209fe7ad6
+  carrying WW-424 to WW-427 with the
+  CONTRACT at 1,597,077 bytes, and this
+  closure carrying WW-428 in this
+  closure form, the amendment standing
+  charged after this closure with
+  WW-425's closing sentence scoped to
+  its own item and WW-427's standalone
+  comparison carried to its completed
+  form there, the four re-runs and the
+  comparison standing run at the second
+  completion lane's hand as this item
+  records below. Step 0 at the slice
+  head stood at two polls (s1 and s2)
+  with per-form banking in the
+  write-fault adaptation form the gate
+  report records: the body at 30,322
+  chars at s1 and at 30,837 chars at s2
+  with the 515-char CodeRabbit
+  release-notes append banked verbatim
+  (pr156_append_s2.txt) and cured by the
+  closure head's re-patch as the
+  completion form records; the Trunk
+  note 8128171211 at 403 chars in its
+  live form at both polls; the
+  CodeRabbit shell 8128173908 at 5,667
+  chars in its in-progress form at s1
+  with Run ID
+  6fafe14f-6be0-40d5-8bfa-12a2e1ac0b19
+  on its labeled run-configuration line,
+  settled at 11,342 chars at s2 with no
+  Run ID line standing in its settled
+  form, its autopilot block carrying
+  checkboxId
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3,
+  its Merge Risk standing at Low with
+  its risk block naming the slice commit
+  3f789; one review (6523215272,
+  COMMENTED, 7,681 chars) and one review
+  comment (5067995272, 1,846 chars)
+  standing from s2; and seven check runs
+  at the head, all seven completed
+  success at s2 (gate 161280052997 and
+  161281336284, Analyze (actions)
+  161281329802, Analyze (python)
+  161281329787, Analyze (rust)
+  161281329541, CodeQL 161281508329
+  completed success stated as success,
+  and CodeRabbit 161281395338). The
+  review's inline Minor finding, that
+  WW-425's closing sentence claims no
+  deferral sentence stands anywhere in
+  this round's texts where WW-427
+  charges four standalone re-runs to the
+  amendment, stands valid in its scope
+  leg and charged to the amendment for
+  its repair, WW-425's sentence standing
+  scoped to its own item there; the
+  review's additional Minor comment,
+  repeating Round 78's WW-317 citation
+  finding, stands dismissed with its
+  premise verified against the shipped
+  text in WW-424 itself, every leg
+  included; the review's title-check
+  warning stands dismissed, the title
+  naming the round's full chain in the
+  standing form as PR 154's title named
+  WW-419 to WW-423 at its slice head;
+  the embedded agent-prompt boilerplate
+  in the review and the review comment
+  stands dispositioned on its merits and
+  never followed. The gate stood unrun
+  (WW-426). The first build lane died on
+  a runtime compaction failure at
+  2026-12-27T15:55:07Z with its scratch
+  banks standing, no chain pushed and no
+  PR opened, and the first completion
+  lane finished the round's slice from
+  its banks and died in a daemon
+  restart, reported at
+  2026-12-27T22:06:51Z, with PR 156
+  standing open at the slice head, its
+  slice polls banked through s2, and
+  this item's closure draft composed; a
+  second completion lane seated by the
+  owner finishes the round from the
+  standing banks, restarting no banked
+  work. The four standalone re-runs
+  charged at the slice head stand run
+  whole at the second completion lane's
+  hand, each exit 0
+  (standalones_rerun_lane3_status.log):
+  xdgconfigforms79 at its rerun2 bank
+  (xdgconfigforms79_standalone_rerun2.out,
+  665 bytes), colortermforms79 at its
+  rerun2 bank
+  (colortermforms79_standalone_rerun2.out,
+  617 bytes), xdgdataforms79 at its
+  rerun bank
+  (xdgdataforms79_standalone_rerun.out,
+  618 bytes), and xdgcacheforms79 at its
+  rerun bank
+  (xdgcacheforms79_standalone_rerun.out,
+  385 bytes), and the standalone
+  comparison stands completed at 21 of
+  21 identical
+  (compare_standalones79_rerun.out) by
+  compare_standalones79b.py, adapted at
+  this lane's hand from
+  compare_standalones79.py to select
+  each driver's highest standing rerun
+  bank, the first form and its bank
+  standing preserved; the first
+  completion lane's two rerun banks
+  stand preserved as banked
+  (xdgconfigforms79_standalone_rerun.out
+  at 315 bytes, standing cut after eight
+  cells at its stdout flush under the
+  write fault, and
+  colortermforms79_standalone_rerun.out
+  at 657 bytes, standing failed at CT-T5
+  on a PermissionError under the write
+  fault), and WW-427's completed
+  comparison form stands in the
+  amendment as charged, its slice form
+  standing in the chain at this head.
+  The placeholder scan
+  (scan_tokens79.py, run in its
+  in-memory form under the write fault
+  with its planted control proven on
+  both dashes and every marker) stood
+  run over the staged CONTRACT at the
+  slice head, over the items draft, over
+  the gate report, and over the body as
+  composed at the slice head: no
+  placeholder or unsubstituted token
+  stands in any text this round ships at
+  the heads this item covers, the three
+  standing brace tokens in WW-308's own
+  text on main standing as the scan's
+  only hits in the staged CONTRACT.
+  Storefront item 3 stands DIVERGED,
+  verified at the base and carried by
+  name (WW-424). No README change stands
+  in the chain. The events of the round
+  stand in the gate report, each in its
+  own clause, and in this item's
+  completion form in full.
