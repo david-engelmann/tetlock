@@ -40635,3 +40635,273 @@ reviews, before the repair code).
   standing read by neither
   implementation in any spelling the
   cells name.
+
+
+- WW-413. Round 76 stands at 76 of 100.
+  PR 150 stands open at the slice head
+  as this item's closure form stands
+  composed. This item's account stands
+  in full at its completion: the slice
+  head's step 0 account stands in this
+  item and in the body's Step 0 section;
+  the closure head's and the final
+  head's step 0 accounts stand in this
+  item's completion form and in the
+  lane's gate report, the final head's
+  account standing in the gate report
+  alone where the body's Step 0 section
+  carries only its banking statement and
+  its deferral sentence for that head,
+  each home stated as it stands in the
+  shipped texts. The round's chain
+  stands at two commits on
+  refine/ww-round76 from main c7452070
+  as this form stands composed, every
+  commit CONTRACT.md alone: slice
+  fb81f581 (tree
+  71f7414e1ecbbdcca0d881223ebbaece718e0b5f;
+  WW-409 to WW-412), and closure (this
+  item standing in its closure form). No
+  amendment commit stands charged in
+  this round's chain as this form stands
+  composed: no CodeRabbit review stands
+  at the slice head at any of its polls
+  and no finding stands against the
+  slice head as this form stands
+  composed. Step 0 at the slice head
+  (fb81f581) stands at three polls (s1
+  to s3), banked per form in the lane's
+  scratch (poll_step0_76.py, its census
+  output banked at census76_s1.out to
+  census76_s3.out): the body standing at
+  22,122 chars at s1 and at 22,531 chars
+  at s2 and s3, the 409-char CodeRabbit
+  release-notes summary append standing
+  on the body from s2 (22,122 + 409 =
+  22,531, banked whole at
+  pr150_append_s2.txt) and standing on
+  the body at the head's last poll, its
+  removal standing effected by the
+  closure head's re-patch; the Trunk
+  note 8107070911 standing at its
+  403-char live form at every poll; the
+  CodeRabbit shell 8107073241 standing
+  at 5,667 chars at s1 and s2 and
+  settled at 13,285 chars at s3 (updated
+  2026-12-27T00:08:46Z), its labeled
+  run-configuration line carrying Run ID
+  0194316e-309d-4348-851f-4d2a7b74a5d1
+  at every poll as the shell's own text
+  stands, and its Merge Risk standing at
+  Minimal at s3 (its risk block naming
+  the slice commit fb81f as the shell's
+  own text stands); no review and no
+  review comments standing at any poll;
+  and seven check runs standing at the
+  head (checks76_s1.json to
+  checks76_s3.json), six standing at s1
+  (gate 160869133017 completed success,
+  and gate 160871293794, Analyze (rust)
+  160871294079, Analyze (python)
+  160871294317, Analyze (actions)
+  160871294321, and CodeRabbit
+  160871344598 standing in progress
+  there), seven standing at s2 with
+  CodeQL 160871475492 standing completed
+  neutral stated as neutral and
+  CodeRabbit and Analyze (rust) standing
+  in progress there, and all seven
+  completed at s3: gate twice completed
+  success (160869133017 and
+  160871293794), Analyze (actions)
+  160871294321 completed success,
+  Analyze (python) 160871294317
+  completed success, Analyze (rust)
+  160871294079 completed success, CodeQL
+  160871475492 completed success, and
+  CodeRabbit 160871344598 completed
+  success stated as success. The
+  placeholder scan stands at 0 tokens
+  over the item texts as staged, the
+  body as composed, and the gate report
+  at the slice head
+  (tokens_slice76.out), its planted
+  control proven in the run; and the
+  dash codepoint scan stands at 0 em
+  dashes and 0 en dashes over the item
+  draft, the body, the gate report, and
+  progress.md (dash_scan76.out, its
+  planted control holding both dashes
+  proven). The round's events stand each
+  in its own clause: the codespace start
+  probe's refusal (HTTP 402 on the
+  account billing disallowance,
+  cs_start_probe76.log), no second probe
+  made and no local gate run;
+  setup76.py's first run stopping on a
+  missing source file
+  (run_standalones75.sh standing in no
+  Round 75 scratch, the direct form
+  alone standing there) after
+  forty-eight copies and its second run
+  stopping on the
+  run_standalones_direct76.sh
+  driver-list insertion (no pair
+  reaching the bare forms75 suffix the
+  list is written in) after forty-eight
+  copies, the copies standing removed
+  after each stop, the script standing
+  corrected in its own docstring, and
+  its third run standing clean at
+  forty-nine copies with the
+  xdgconfigforms stage standing in
+  gated76.py; the copied
+  run_standalones_direct76.sh's driver
+  list standing corrected by hand (each
+  numeral advanced, the fresh
+  xdgconfigforms76 driver added, the
+  standalone temporary directory
+  advanced) and the copied
+  compose_body76.py's import of
+  append_items75 standing corrected by
+  hand to append_items76, the standing
+  artifact of the copy; adapt76.py's
+  nine adapted probe and generator
+  scripts' stale references standing
+  corrected by hand after its pass (the
+  predecessor imports, workroots, and
+  done lines, the pager probe's Y10
+  provenance paragraph restated at its
+  true rounds with the correction
+  standing at Round 75 under the Round
+  74 red team's charge, and the home
+  probe's red-team readings path
+  restored to the Round 74 attack bank
+  it verifies against at
+  ww74-reviews/rt/rt_attack_home74_readings.json,
+  the substitutions having advanced it
+  to a Round 75 path standing nowhere);
+  carry_drivers76.py's run printing its
+  predecessor's done line (CARRY
+  DRIVERS75 DONE) as the copied script's
+  bank text only; census_xdg76.py's
+  first run splitting the CONTRACT on a
+  heading form standing nowhere in it
+  and reading zero hits on every token,
+  its split standing corrected to the
+  items' list-entry heads and its
+  standing run standing as the census
+  WW-412 stands on; probe_tmpdir76.py's
+  first run standing on a seed and
+  invocation forms taken from the HOME
+  surface's probe and splitting on all
+  thirty-seven shapes against the banked
+  readings (its banks at
+  probe_tmpdir76_attempt1.out and
+  tmpdir_readings76_attempt1.json), the
+  probe standing rebuilt on
+  probe_tmpdir75.py's own construction
+  with the attack shapes extended in,
+  its second run splitting on the one
+  bytes shape alone (its banks at
+  probe_tmpdir76_attempt2.out and
+  tmpdir_readings76_attempt2.json), its
+  one_bytes form standing corrected to
+  the attack's own construction (the
+  record named in the invocation's
+  arguments and the tetlock.cli module
+  in the python arm), and its standing
+  run standing clean whole;
+  probe_xdg76.py's first run standing on
+  bare invocation forms and a wrong
+  oracle module pairing and splitting on
+  all twenty-two shapes, the rust arm
+  standing at a usage error and the
+  python arm at a missing module (its
+  banks at probe_xdg76_attempt1.out and
+  xdg_readings76_attempt1.json), the
+  probe standing rebuilt on
+  probe_tmpdir75.py's construction and
+  its standing run standing clean whole;
+  probe_clicolor76_ctl.py's first run
+  stopping on its stale probe_clicolor75
+  import at exit 1, the import standing
+  corrected to probe_clicolor76 and its
+  standing run standing clean;
+  gen_tmpdir76.py's generated driver
+  carrying a raw non-ASCII byte in its
+  bytes literal at its first generation
+  (a SyntaxError at the driver's first
+  parse, the tmpdirforms gated stage
+  standing at exit 1 at launch 2, its
+  bank at tmpdirforms76_launch2.log),
+  the generator's line standing
+  corrected to build the value from
+  bytes([0xff]), the driver standing
+  regenerated, and the stage's standing
+  run standing at launch 3 at exit 0;
+  the gated chain's launch 1 stopping on
+  its empty stage list at exit 1 before
+  any stage ran, its stages then
+  standing run at launch 2; the first
+  standalone launch dying in a service
+  restart after six drivers stood at
+  exit 0 (dateforms76, nowforms76,
+  actionforms76, confessionforms76,
+  commandforms76, and recordforms76,
+  their lines standing in
+  standalones_direct76_status.log), the
+  remaining twelve drivers standing
+  re-run under run_standalones_rest76.sh
+  appending to the same status log with
+  extraforms76 among them re-run whole;
+  stage76.py's first run staging the
+  slice whole and stopping at its
+  closure half on this item standing not
+  yet drafted, the closure half standing
+  run when the item stands; and
+  push_commit76.py's first slice
+  invocation stopping on its missing
+  file list before any API write, the
+  complete twenty-six-file list then
+  standing passed. No second codespace
+  probe was made, the gate never ran,
+  and no local gate ran in its place; no
+  README change stands in the chain and
+  no rounds ledger line stands in the
+  README at the base; no arm split
+  stands in any probe at its standing
+  run; no diverging cell stands in any
+  surface beyond WIDTHFORMS76's
+  twenty-two cells named in WW-412; no
+  review and no review comment stands at
+  the slice head; no deferral sentence
+  stands anywhere in the round's texts;
+  no placeholder or unsubstituted token
+  stands in any shipped text, the scan's
+  result standing stated in this item
+  itself; and the lane has not merged,
+  its merge comment standing ahead at
+  its gate. Item 3 of the storefront
+  census stands DIVERGED on tetlock,
+  carried by name and not repaired (the
+  repository description and the
+  Cargo.toml description byte-equal at
+  133 chars; README line 3 at 178
+  chars), verified at this round's base
+  fetch. WW-62 stands carried. This
+  item's opening claim scopes to the
+  events that stand in it: every event
+  of the round to this item's
+  composition stands in its own clause
+  above, no correction of this round
+  standing in the gate report and the
+  body's Verified alone as this form
+  stands composed, and the events
+  standing after this item's composition
+  (the closure head's polls, the
+  completion, the merge comment, the
+  queue's polls, and the post-landing
+  hand) stand recorded in this item's
+  completion form and in the gate
+  report.
