@@ -42757,3 +42757,689 @@ reviews, before the repair code).
   head's account and the post-landing
   account standing in the gate report
   alone.
+
+
+- WW-424. Round 78 read back whole, its
+  landing and its reviews discharged in
+  the standing form of WW-317. PR 154
+  stands closed and merged: its chain
+  stood at three commits, each
+  CONTRACT.md alone in content and in
+  mode, slice
+  cf7452d355dd26badbd857d524f065e30824d936
+  at tree
+  37e80024f0a252ade6c3275179037c71d1d0b314
+  carrying WW-419 to WW-422 with the
+  CONTRACT at 1,560,265 bytes, closure
+  9a432b07e21fbaa1a4ef90c86f0c9ef76b27e0f6
+  at tree
+  1561f56ae9055ab6688255c4286463959248fb69
+  carrying WW-423 in closure form with
+  the CONTRACT at 1,564,314 bytes, and
+  completion
+  55f1a83f8c41454821fb00bbe7afb0a976655b78
+  at tree
+  7987ab35c4d51c7c8ccfc3019064ed3852de6a1b
+  carrying WW-423 in full form with the
+  CONTRACT at 1,572,187 bytes, the body
+  standing at 42,637 chars at the final
+  head, its Items section carrying the
+  five items in their final landed
+  forms. The landing stands as squash
+  78e0744cb6474e7cfdcd69739b01a5cde9805b19,
+  single parent
+  d71825489dd3a7bbd07ca2e11be392fb6f21d17e,
+  its tree identical to the completion
+  head's, and the owner completion
+  record stands appended to the body at
+  49,501 chars with the owner's landing
+  comment 8123810336 standing at 603
+  chars. Step 0 stood complete at every
+  poll of PR 154 with per-form banking
+  complete including the poll scripts'
+  census output (slice s1 to s4, closure
+  c1 to c3, final f1 and f2 in the gate
+  report alone, queue q1 to q3,
+  post-landing r1): the Trunk note
+  8119401793 at 403 chars in its live
+  form at the slice, closure, and final
+  heads, 138 chars in its queued form at
+  q1 and q2, and 228 chars in its merged
+  form at q3 and r1, its merged form
+  recording the submission at 2026-12-27
+  12:10:15 UTC and the merge at
+  2026-12-27 12:17:56 UTC; the
+  CodeRabbit shell 8119404369 standing
+  first at s2 at 5,667 chars with its
+  labeled run-configuration line
+  carrying Run ID
+  cb14ac20-f0e6-4d60-b980-31168ef92baa,
+  no shell standing at s1 where the
+  Trunk note stood as the PR's one issue
+  comment, settled at 8,550 chars at s3
+  and s4 (updated 2026-12-27T11:41:11Z),
+  byte-identical across them, no Run ID
+  line standing in its settled form, its
+  autopilot block carrying checkboxId
+  2708ad07-9f24-4260-9c11-7dc76a49f2e3
+  as the settled form's own identifier,
+  at 8,128 chars at the closure head
+  byte-identical across c1 to c3
+  (updated 2026-12-27T11:53:41Z) with no
+  Run ID line standing in that form,
+  settled at 8,132 chars at the final
+  head at f1 and f2 (updated
+  2026-12-27T12:07:05Z) and standing at
+  8,132 chars at q1 and q2, and
+  re-rendered at 7,684 chars at q3
+  (updated 2026-12-27T12:18:09Z) and r1,
+  its Merge Risk standing at Low at its
+  settled forms with its risk block
+  naming the slice commit cf7452; the
+  slice head's 548-char CodeRabbit
+  release-notes summary append standing
+  on the body from s2 (27,568 + 548 =
+  28,116, banked whole at
+  pr154_append_s2.txt in the Round 78
+  scratch) and cured by the closure
+  head's re-patch, the body standing at
+  33,662 chars at the closure head; the
+  merge comment 8119973705 at 12 chars
+  posted 2026-12-27T12:10:12Z by a
+  script that censused first and
+  asserted the target PR live before its
+  POST, exactly one merge comment
+  standing on the PR, no lane merging at
+  any hand, the Trunk queue landing the
+  PR on its own act with its queue run
+  161119206621 standing queued at q1 and
+  q2 and completed success at q3 as the
+  eighth run at the final head beside
+  the seven standing runs, the runs
+  standing as each poll's census records
+  them: six check runs standing at s1
+  (gate 161106954863 completed success,
+  and gate 161107620599, Analyze
+  (actions) 161107614080, Analyze
+  (python) 161107613816, Analyze (rust)
+  161107613537, and CodeRabbit
+  161107681501 standing in progress
+  there), seven standing at s2 with
+  CodeQL 161107832629 standing completed
+  success and CodeRabbit 161107681501
+  standing in progress there and the
+  rest completed success, all seven
+  completed success at s3 and s4 (gate
+  twice, Analyze (actions), Analyze
+  (python), Analyze (rust), CodeQL, and
+  CodeRabbit 161107681501 completed
+  success stated as success); at the
+  closure head seven check runs standing
+  completed at each poll (gate
+  161110655071 and 161110669788, Analyze
+  (actions) 161110661702, Analyze
+  (python) 161110661673, Analyze (rust)
+  161110661400, and CodeQL 161110850640
+  completed success, and CodeRabbit
+  161110698260 completed neutral stated
+  as neutral); and at the final head
+  seven check runs standing completed at
+  both polls (gate 161116402526 and
+  161116422027, Analyze (actions)
+  161116408447, Analyze (python)
+  161116408411, Analyze (rust)
+  161116408202, and CodeQL 161116628698
+  completed success, and CodeRabbit
+  161116456392 completed neutral stated
+  as neutral), the eighth run standing
+  from q1 as the queue run records it.
+  One CodeRabbit review stands on the PR
+  (6521031508, COMMENTED, 4,086 chars,
+  submitted 2026-12-27T11:41:08Z) with
+  no review comments, standing banked
+  first at s3 and unchanged at every
+  poll from s3; its one finding (Minor,
+  that the WW-317 entry describes
+  DUEBOUNDARY57 and the read-back
+  citation in WW-419 should point
+  elsewhere) stands dismissed with its
+  premise verified against the shipped
+  text before the dismissal stood, every
+  leg included, its embedded
+  agent-prompt boilerplate standing
+  dispositioned on its merits and never
+  followed. The gate stood unrun: the
+  round's one start probe of
+  tetlock-build refused HTTP 402 on the
+  account billing disallowance
+  (cs_start_probe78.sh at 770 bytes, its
+  log cs_start_probe78.log at 346 bytes,
+  both verified on disk in the Round 78
+  scratch at this read-back's hand), no
+  second probe, no local gate in its
+  place, WW-421 scoping to exactly those
+  two banks. The owner's three reviews
+  of PR 154 stand: the spec fidelity
+  axis APPROVE with no findings (its
+  report at 13,490 bytes in
+  ww78-reviews); the standards axis
+  APPROVE with no findings (its report
+  at 10,954 chars); the red team axis
+  APPROVE WITHHELD with one Minor (its
+  report at 12,274 chars). The Round 78
+  gate report's queue account states the
+  CodeRabbit shell 8119404369 at 8,132
+  chars at every queue poll, where its
+  own banks hold the shell at its
+  7,684-char re-rendered form already at
+  q3 (shell78_q3.txt, updated
+  2026-12-27T12:18:09Z, and
+  census78_q3.out stating 7684 chars),
+  its post-landing account placing the
+  re-render at r1, one poll later than
+  the banks hold it. Storefront item 3
+  stands DIVERGED (the repository
+  description and the Cargo.toml
+  description byte-equal at 133 chars,
+  README line 3 at 178 chars), verified
+  at this read-back's hand at the Round
+  79 base and carried by name, not
+  repaired, not claimed passing; WW-62
+  stands carried by name. The read-back
+  stands banked at fetch154.out with its
+  per-form banks in the Round 79 scratch
+  (pr154_at78.json, pr154_body_at78.txt,
+  the four comment banks
+  pr154_comment_8119401793_at78.txt,
+  pr154_comment_8119404369_at78.txt,
+  pr154_comment_8119973705_at78.txt, and
+  pr154_comment_8123810336_at78.txt,
+  pr154_comments_at78.json,
+  pr154_reviews_at78.json,
+  pr154_review_6521031508_at78.txt,
+  pr154_review_comments_at78.json,
+  pr154_commits_at78.json,
+  pr154_checks_final_at78.json,
+  pr154_codeql_finalhead_at78.json,
+  pr154_merge_commit_at78.json,
+  main_at78.json, repo_at78.json, and
+  manifest_base79.json), every
+  identifier in this item re-read from
+  its bank at this lane's hand.
+
+- WW-425. The regression stands whole on
+  the standing binary (the base binary
+  at target-base79/debug/tetlock, sha256
+  11326b452270f3fc27024531cf12eedfb81660acc4eef6ad7bf629272eda3769
+  in full at 2,016,192 bytes, copied
+  from Round 78's standing target-base78
+  and verified at this lane's hand after
+  the copy; its source identity stands
+  on the base fetch's manifest, the
+  Round 79 base fetch (fetch_base79.py,
+  banked at fetch_base79.out)
+  recomputing every blob's identity over
+  the tree's 26 files and finding the
+  paths differing from main d7182548's
+  tree standing at CONTRACT.md alone).
+  The regression stands at 1,272 cells
+  in all. Chain B apart stands at 12, at
+  one launch run whole
+  (chainb79_status.log): the launch
+  stood at 2026-12-27T16:03:07Z, its
+  window open after 2 probes at
+  2026-12-27T16:03:13Z, pins exit 0 with
+  its ten cells true (five for
+  flighttape at 50 blobs, five for
+  onrecord at 20), the independent
+  second capture matching the bank at
+  verify_pins exit 0, and the oracle
+  re-verification exit 0 with the
+  renamed total at 8 changed lines,
+  CHAIN B DONE and CHAINB79_EXIT 0 at
+  2026-12-27T16:15:11Z; the status
+  bank's own launch and done labels
+  stand at their copied chainb62 form
+  and the pins log's done line at its
+  copied pins59 form, the instruments'
+  names, stages, and figures standing as
+  banked. The gated chain stands at
+  1,260 cells over thirty-three stages,
+  each stage exit 0 at its final run, at
+  four launches
+  (gated79_launch1_driver.log to
+  gated79_launch4_driver.log and the
+  thirty-three stage logs), the gated
+  chain run under gated79.py's
+  write-window probe gate (two
+  consecutive verified write probes
+  before the first stage, one before
+  each later stage): launch 1 (its
+  window open after 2 probes at
+  2026-12-27T16:41:30Z) ran fourteen
+  stages each exit 0 (battery 24,
+  battery2 22, sentence 38, class 18,
+  whitespace 28, outputforms 33,
+  evidenceforms 36, repeatforms 26,
+  orderforms 29, vieworder 29,
+  dueboundary 40, atforms 27, dateforms
+  86, and nowforms 36), the launch exit
+  0 at 2026-12-27T16:54:58Z; launch 2
+  (its window open after 2 probes at
+  2026-12-27T16:55:04Z) ran nine stages
+  each exit 0 (actionforms 74,
+  confessionforms 37, commandforms 57,
+  recordforms 45, extraforms 35,
+  widthforms 48, tzforms 32, localeforms
+  32, and termforms 38), the launch exit
+  0 at 2026-12-27T17:04:51Z; launch 3
+  (its window open after 2 probes at
+  2026-12-27T17:04:57Z) ran ten stages
+  each exit 0 (nocolorforms 38,
+  linesforms 38, clicolorforms 54,
+  pagerforms 47, homeforms 42,
+  tmpdirforms 37, xdgconfigforms 40,
+  colortermforms 37, xdgdataforms 22,
+  and xdgcacheforms 22), the launch exit
+  0 at 2026-12-27T17:14:53Z; and launch
+  4 (its window open after 2 probes at
+  2026-12-27T17:19:58Z) ran the
+  xdgdataforms stage alone whole at its
+  grown thirty-five cells, each exit 0,
+  the launch exit 0 at
+  2026-12-27T17:20:52Z, the stage's two
+  runs standing in order in
+  xdgdataforms79.log in the runner's
+  standing append form, the first at
+  twenty-two cells standing as the
+  launch 3 run of the driver in its
+  first generated form and the second at
+  thirty-five cells as the final run,
+  the growth standing as WW-427 records
+  it. The thirty-three stages stand:
+  battery 24, battery2 22, sentence 38,
+  class 18, whitespace 28, outputforms
+  33, evidenceforms 36, repeatforms 26,
+  orderforms 29, vieworder 29,
+  dueboundary 40, atforms 27, dateforms
+  86, nowforms 36, actionforms 74,
+  confessionforms 37, commandforms 57,
+  recordforms 45, extraforms 35,
+  widthforms 48, tzforms 32, localeforms
+  32, termforms 38, nocolorforms 38,
+  linesforms 38, clicolorforms 54,
+  pagerforms 47, homeforms 42,
+  tmpdirforms 37, xdgconfigforms 40,
+  colortermforms 37, xdgdataforms 35,
+  and xdgcacheforms 22. Chain A apart
+  stands green whole at its second
+  launch (chain79a_launch2_status.txt,
+  differential79_proof.log): its window
+  open after 2 probes, 98 cases, 591
+  steps, 0 failures, DIFFERENTIAL_EXIT
+  0, the launch exit 0 at
+  2026-12-27T16:39:07Z; its first launch
+  stands cut at the tool layer's timeout
+  after its window opened at
+  2026-12-27T16:32:08Z, no differential
+  bank standing behind the cut, its
+  partial proof log preserved at
+  differential79_proof_launch1_partial.log
+  and its driver log at zero bytes at
+  chain79a_launch1_driver.log, the
+  launch's status file standing
+  unwritten. No deferral sentence stands
+  anywhere in this round's texts.
+
+- WW-426. The gate stands unrun, its
+  account scoping to exactly the two
+  banks this item names:
+  cs_start_probe79.sh at 770 bytes and
+  cs_start_probe79.log at 346 bytes,
+  both standing in the Round 79 scratch
+  and verified on disk at this lane's
+  hand. The round's one start probe of
+  the tetlock-build codespace
+  (cs_start_probe79.sh, the standing
+  recipe at standardLinux32gb with the
+  proxy variables unset for that process
+  only) ran at 2026-12-27T15:50:42Z and
+  stands refused in its log: GitHub
+  reports that account billing stands as
+  the disallowance (HTTP 402) and no
+  codespace start stands permitted, the
+  probe exiting 1 at
+  2026-12-27T15:50:46Z. Under the
+  standing rule no second probe is made,
+  the gate never runs, and no local gate
+  runs in its place; this item's account
+  scopes to exactly those two banks, and
+  every other bank this round creates
+  stands named in its own item.
+
+- WW-427. The surfaces stand at 910
+  cells over twenty-one batteries, the
+  arms agreeing at 888, the gated output
+  standing byte-identical to the
+  standalone output for seventeen of the
+  twenty-one drivers at each driver's
+  final gated run
+  (compare_standalones79.out at 17 of 21
+  identical at this head, the four
+  differing pairs standing as the four
+  first-launch failures the next clause
+  names;
+  standalones_direct79_status.log), the
+  remaining four drivers
+  (xdgconfigforms79, colortermforms79,
+  xdgdataforms79, and xdgcacheforms79)
+  standing at exit 1 at their first
+  standalone launch under the box's
+  write fault with no measurement behind
+  any of the four failures and their
+  gated runs standing whole in the same
+  hours, their standalone re-runs
+  standing charged to this round's
+  amendment, where the comparison stands
+  completed at 21 of 21 or the four
+  stand carried by name. The five
+  carried surfaces stand unchanged:
+  ACTIONFORMS at 74, RECORDFORMS at 45,
+  CONFESSIONFORMS at 37, COMMANDFORMS at
+  57, and EXTRAFORMS at 35, each carried
+  by carry_drivers79.py with its carry
+  ledger line appended
+  (carry_drivers79.out). The standing
+  surfaces stand re-measured whole in
+  their standing forms: the grading
+  battery at 24, battery2 at 22,
+  SENTENCE at 38, CLASS at 18,
+  WHITESPACE at 28, OUTPUTFORMS at 33,
+  EVIDENCEFORMS at 36, REPEATFORM at 26,
+  ORDERFORMS at 29, VIEWORDER at 29,
+  DUEBOUNDARY at 40, ATFORMS at 27,
+  DATEFORMS at 86, NOWFORMS at 36,
+  WIDTHFORMS at 48, TZFORMS at 32,
+  LOCALEFORMS at 32, TERMFORMS at 38,
+  NOCOLORFORMS at 38, and LINESFORMS at
+  38, their laws standing as WW-362,
+  WW-367, WW-372, WW-377, WW-382, and
+  WW-387 state them; WIDTHFORMS'
+  twenty-two split cells stand as they
+  stood (the standing set WF-W3 and
+  WF-W5 to WF-W15, the attack set WF-A6,
+  WF-A7, WF-A9, WF-A10, and WF-A13 to
+  WF-A18). The generated surfaces stand
+  generated from their probes' banked
+  rust-arm readings, never hand-typed:
+  CLICOLORFORMS79 at 54
+  (probe_clicolor79.py, 54 shapes, arm
+  splits 0, mismatches 0 against
+  clicolor_readings78.json, its control
+  supplement at probe_clicolor79_ctl.out
+  with 54 shapes and bad 0),
+  PAGERFORMS79 at 47 (probe_pager79.py,
+  47 shapes, arm splits 0, mismatches 0
+  against pager_readings78.json, its
+  supplement at probe_pager79_ctl.out
+  with 47 shapes and bad 0), HOMEFORMS79
+  at 42 (probe_home79.py, 42 shapes, arm
+  splits 0, mismatches 0 against
+  home_readings78.json, its control
+  supplement at probe_home79_ctl.out
+  with 42 shapes and bad 0),
+  TMPDIRFORMS79 at 37
+  (probe_tmpdir79.py, 37 shapes, arm
+  splits 0, mismatches 0 against
+  tmpdir_readings78.json, its supplement
+  covering the thirty-six string-valued
+  shapes with bad 0 at
+  probe_tmpdir79_ctl.out and the
+  bytes-valued shape's control
+  comparison standing in the probe
+  itself), XDGCONFIGFORMS79 at 40
+  carried and re-probed whole
+  (probe_xdg79.py, 40 shapes, arm splits
+  0, mismatches 0 against
+  xdg_readings78.json and the Round 76
+  red team's attack bank's readings, its
+  supplement at probe_xdg79_ctl.out
+  covering the thirty-nine string-valued
+  shapes with bad 0 and XD-A18's control
+  comparison standing in the probe
+  itself), COLORTERMFORMS79 at 37
+  carried and re-probed whole,
+  XDGDATAFORMS79 grown to 35, and
+  XDGCACHEFORMS79 fresh at 22.
+  COLORTERMFORMS79: CT-C1 and CT-T1 to
+  CT-T21 stand carried and re-probed
+  whole, and CT-A1 to CT-A15 cell the
+  Round 77 red team's fifteen
+  COLORTERMFORMS77 attack shapes at the
+  attack bank's exact bytes, padding
+  included
+  (rt_attack_colorterm77_out.txt and
+  rt_attack_colorterm77_readings.json
+  standing in ww77-reviews/rt/), the
+  fifteen agreeing between the arms with
+  arm splits 0 and none moving a reading
+  against control, their readings
+  verified against the attack's banked
+  readings key for key, mismatches 0
+  (probe_colorterm79.py, banked at
+  probe_colorterm79_r2.out with its
+  readings at colorterm_readings79.json,
+  arm splits 0 over all thirty-seven
+  shapes, no shape moving a reading
+  against control, the fresh readings
+  verified against
+  colorterm_readings78.json key for key,
+  mismatches 0; the probe's first run
+  standing failed at
+  probe_colorterm79.out on its banked
+  attack readings path naming a file
+  that stands nowhere
+  (rt_attack_colorterm78_readings.json
+  in ww77-reviews/rt), the adaptation's
+  substitution having incremented the
+  attack bank's name past its standing
+  form, repaired at the completion
+  lane's hand in fix79b.py with the rest
+  of its six asserted replacements
+  across probe_colorterm79.py and
+  gen_colorterm79.py, each repaired
+  before the re-probe stood on the
+  scripts, as fix79b.out records); the
+  same-invocation control supplement
+  stands at probe_colorterm79_ctl.py
+  (banked at probe_colorterm79_ctl.out,
+  the thirty-six string-valued shapes,
+  bad 0, CT-A15's control comparison
+  standing in the probe itself); the
+  surface's law stands as WW-417 states
+  it: COLORTERM stands read by neither
+  implementation in any spelling the
+  thirty-seven cells name.
+  XDGDATAFORMS79 stands grown from
+  twenty-two cells to thirty-five:
+  XD2-C1 and XD2-T1 to XD2-T21 stand
+  carried and re-probed whole
+  (probe_xdgdata79.py, banked at
+  probe_xdgdata79.out with its readings
+  at xdgdata_readings79.json, arm splits
+  0, no shape moving a reading against
+  control; the same-invocation control
+  supplement at probe_xdgdata79_ctl.py,
+  banked at probe_xdgdata79_ctl.out, 22
+  shapes, bad 0), and XD2-A1 to XD2-A13
+  cell the Round 78 red team's thirteen
+  XDGDATAFORMS78 attack shapes at the
+  attack bank's exact bytes, padding
+  included (rt_attack_xdgdata78_out.txt
+  and rt_attack_xdgdata78_readings.json
+  standing in ww78-reviews/rt/), the
+  thirteen agreeing between the arms
+  with arm splits 0 and none moving a
+  reading against control, their
+  readings established at this round by
+  probe_xdgdata79_attack.py (created by
+  make_attack79.py from the attack
+  script itself, banked at
+  probe_xdgdata79_attack.out with its
+  readings at
+  xdgdata_attack_readings79.json), which
+  verified its fresh readings against
+  the attack bank's readings key for
+  key, mismatches 0: XD2-A1 the
+  lowercase name xdg_data_home holding
+  an existing directory at ledger,
+  XD2-A2 the mixed-case name
+  Xdg_Data_Home at ledger, XD2-A3 a
+  decoy record standing in the data home
+  with no record in the invocation's
+  directory at ledger, XD2-A4 the value
+  "." at ledger, XD2-A5 a symlink at
+  ledger, XD2-A6 a doubled trailing
+  slash at wall, XD2-A7 an
+  embedded-newline value at ledger,
+  XD2-A8 the fallback ground with HOME
+  standing and a decoy record at
+  .local/share at ledger, XD2-A9 a
+  malformed-line record at tally,
+  XD2-A10 a 4,096-character path at
+  tally, XD2-A11 grade naming an absent
+  confession, XD2-A12 a trailing-space
+  path at ledger, and XD2-A13
+  XDG_DATA_HOME standing in the process
+  environment as raw bytes through the
+  attack's own one_bytes construction in
+  both arms; the driver stands generated
+  by gen_xdgdata79.py at twenty-two
+  cells in its first form (standing
+  preserved at xdgdataforms79_22cell.py)
+  and grown by gen_xdgdata79b.py at the
+  completion lane's hand (fix79d.out),
+  gen_xdgdata79.py as adapted carrying
+  no attack-cell generation, its Round
+  78 source standing as the
+  fresh-surface generator at twenty-two
+  cells, the growth repaired before the
+  driver's final gated run stood on it,
+  the stage's first gated run standing
+  at twenty-two cells as WW-425 records;
+  the surface's law stands as WW-422
+  states it: XDG_DATA_HOME stands read
+  by neither implementation in any
+  spelling the thirty-five cells name.
+  XDGCACHEFORMS79 stands fresh: the
+  XDG_CACHE_HOME environment variable's
+  forms across the command layer's
+  invocations, the fourteenth measured
+  variable class, proposed in
+  progress.md before any probe ran, its
+  freshness verified by
+  census_xdgcache79.py over the base
+  CONTRACT (banked at
+  census_xdgcache79.out): the tokens
+  XDG_CACHE_HOME and cache home stand at
+  zero hits in every standing item, the
+  token .cache stands in one item alone
+  (WW-308, twice, naming the two
+  download caches ~/.cache/uv and
+  ~/.cache/pip in a gate-recovery
+  account, a ground apart from this
+  surface's), the phrase environment
+  variable stands in ten items (WW-362,
+  WW-367, WW-382, WW-387, WW-392,
+  WW-397, WW-402, WW-412, WW-417, and
+  WW-422), and the thirteen measured
+  classes stand at WW-362 (WIDTHFORMS66,
+  COLUMNS), WW-367 (TZFORMS67, TZ),
+  WW-372 (LOCALEFORMS68, the locale
+  forms), WW-377 (TERMFORMS69, TERM),
+  WW-382 (NOCOLORFORMS70, NO_COLOR),
+  WW-387 (NOCOLORFORMS71 grown and
+  LINESFORMS71, LINES), WW-392
+  (CLICOLORFORMS72, CLICOLOR with
+  CLICOLOR_FORCE and FORCE_COLOR
+  standing as its neighbor class),
+  WW-397 (PAGERFORMS73, PAGER with
+  EDITOR and VISUAL standing as its
+  neighbor class), WW-402 (HOMEFORMS74,
+  HOME), WW-407 (TMPDIRFORMS75, TMPDIR),
+  WW-412 (XDGCONFIGFORMS76,
+  XDG_CONFIG_HOME), WW-417
+  (COLORTERMFORMS77, COLORTERM), and
+  WW-422 (XDGDATAFORMS78,
+  XDG_DATA_HOME), no standing item
+  measuring XDG_CACHE_HOME or any limb
+  of the cache-home ground; the split
+  stands stated in progress.md, in the
+  driver's docstring, and here: the XDG
+  ground stands measured at WW-412 for
+  the configuration home
+  (XDG_CONFIG_HOME, its fallback
+  standing at the config directory) and
+  at WW-422 for the data home
+  (XDG_DATA_HOME, its fallback standing
+  at .local/share); XDG_CACHE_HOME
+  declares not where configuration or
+  data files live but where cached files
+  live, a distinct variable of the same
+  specification with its own fallback
+  standing at .cache, read at sites the
+  other two homes' cells do not stand
+  on, and its spellings stand celled for
+  XDG_CACHE_HOME alone; WW-308's .cache
+  mentions stand on the download caches'
+  ground, not on this variable's forms,
+  and no cell of this surface stands on
+  them. Its twenty-two cells stand
+  established by probe_xdgcache79.py
+  (banked at probe_xdgcache79.out with
+  its readings at
+  xdgcache_readings79.json, arm splits
+  0, no shape moving a reading against
+  control; the same-invocation control
+  supplement at probe_xdgcache79_ctl.py,
+  banked at probe_xdgcache79_ctl.out, 22
+  shapes, bad 0), the driver generated
+  by gen_xdgcache79.py from the probe's
+  banked rust-arm readings (its DOC
+  repaired at the completion lane's hand
+  in fix79c.out before the generation
+  stood on it, the adapted DOC having
+  carried the data home's census figures
+  and law over the cache home's ground):
+  XC-C1 XDG_CACHE_HOME unset, XC-T1 an
+  existing directory, XC-T2 a path
+  naming nothing, XC-T3 the empty
+  string, XC-T4 the root directory,
+  XC-T5 an existing directory at wall,
+  XC-T6 a path naming nothing at tally,
+  XC-T7 an existing directory over
+  top-level help, XC-T8 a literal tilde,
+  XC-T9 a tilde with a path beneath it,
+  XC-T10 a relative path, XC-T11 an
+  existing directory with a trailing
+  slash, XC-T12 a regular file, XC-T13 a
+  200-character path naming nothing,
+  XC-T14 an existing directory with
+  PAGER standing set in the environment,
+  XC-T15 an existing directory at offset
+  confess, XC-T16 a path naming nothing
+  at offset grade, XC-T17 the empty
+  string over confess help, XC-T18 an
+  existing directory at the
+  missing-record ledger invocation,
+  XC-T19 a path naming nothing at the
+  unrecognized-argument ledger
+  invocation, XC-T20 the empty string at
+  tally, and XC-T21 an existing
+  directory at tally, the neighboring
+  measured variables standing unset at
+  every cell except where a cell names
+  one itself; the surface's law stands:
+  XDG_CACHE_HOME stands read by neither
+  implementation in any spelling the
+  twenty-two cells name.
