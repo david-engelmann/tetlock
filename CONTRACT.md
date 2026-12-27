@@ -41462,44 +41462,37 @@ reviews, before the repair code).
   spelling the twenty-two cells name.
 
 
-- WW-418. - WW-418. Round 77 stands at
-  77 of 100. PR 152 stands open at the
-  slice head as this item's closure form
-  stands composed. This item's account
-  stands in full at its completion: the
-  slice head's step 0 account stands in
-  this item and in the body's Step 0
-  section; the closure head's and the
-  final head's step 0 accounts stand in
-  this item's completion form and in the
-  lane's gate report, the final head's
-  account standing in the gate report
-  alone where the body's Step 0 section
-  carries only its banking statement for
-  that head, each home stated as it
-  stands in the shipped texts. The
-  round's chain stands at two commits on
-  refine/ww-round77 from main 3d744ea7
-  as this form stands composed, every
-  commit CONTRACT.md alone: slice
-  4aee2b42 (tree
+- WW-418. - WW-418. Round 77 stands
+  closed at 77 of 100: this item stands
+  in its full form at the completion
+  commit, the round's third commit, and
+  PR 152's final head stands at that
+  commit as the merge comment stands
+  posted below. The round's chain stands
+  at three commits on refine/ww-round77
+  from main 3d744ea7, every commit
+  CONTRACT.md alone: slice 4aee2b42
+  (tree
   eaf3342ad2e6d238f4c3a2fbd0d4dd5e6f6b3333;
-  WW-414 to WW-417), and closure (this
-  item standing in its closure form). No
-  amendment commit stands charged in
-  this round's chain as this form stands
-  composed: one CodeRabbit review stands
-  at the slice head with one finding,
-  the finding standing dismissed with
-  its premise verified against the
-  shipped text as the gate report
-  records, and no repair standing
-  against the slice head as this form
-  stands composed. Step 0 at the slice
-  head (4aee2b42) stands at four polls
-  (s1 to s4), banked per form in the
-  lane's scratch (poll_step0_77.py, its
-  census output banked at
+  WW-414 to WW-417), closure 8a5685f1
+  (tree
+  4d4925afd6c3f26a5ce05790ecc56a5dd71d51cc;
+  WW-418 in closure form), and
+  completion (this item in full form;
+  its tree standing named in the body's
+  Review readiness Verified). No
+  amendment commit stands in this
+  round's chain: one CodeRabbit review
+  stands at the slice head with one
+  finding, the finding standing
+  dismissed with its premise verified
+  against the shipped text as the gate
+  report records, and no other finding
+  standing at any head. Step 0 at the
+  slice head (4aee2b42) stands at four
+  polls (s1 to s4), banked per form in
+  the lane's scratch (poll_step0_77.py,
+  its census output banked at
   census77_s1.out to census77_s4.out):
   the body standing at 22,234 chars at
   s1 and at 22,739 chars at s2, s3, and
@@ -41557,24 +41550,73 @@ reviews, before the repair code).
   (rust) 160965301917, CodeQL
   160965493239, and CodeRabbit
   160965344761 completed success stated
-  as success. The placeholder scan
+  as success. Step 0 at the closure head
+  (8a5685f1) stands at two polls (c1,
+  c2), banked per form in the lane's
+  scratch (its census output banked at
+  census77_c1.out and census77_c2.out):
+  the body standing at 34,499 chars at
+  both polls, the slice head's append
+  standing cured by this head's
+  re-patch; the Trunk note 8112125843
+  standing at its 403-char live form at
+  both polls; the CodeRabbit shell
+  8112127702 standing at 10,515 chars at
+  both polls, byte-identical across them
+  (updated 2026-12-27T04:51:26Z), no Run
+  ID line standing in its form at this
+  head, its Merge Risk standing at Low
+  at both polls (its risk block naming
+  the slice commit 4aee2 as the shell's
+  own text stands); the review
+  6519263845 and the review comment
+  5064525553 standing unchanged from the
+  slice head, byte-identical at the
+  closure polls, the one finding
+  standing dismissed as above; and seven
+  check runs standing at the head
+  (checks77_c1.json, checks77_c2.json),
+  at c1 CodeQL 160967523557 and
+  CodeRabbit 160967391396 standing
+  completed neutral each stated as
+  neutral and Analyze (rust)
+  160967354914 standing in progress
+  there with gate 160967344638 and
+  160967363395, Analyze (actions)
+  160967355183, and Analyze (python)
+  160967355094 completed success there,
+  and at c2 CodeQL 160967523557 and
+  Analyze (rust) 160967354914 completed
+  success with CodeRabbit 160967391396
+  standing completed neutral stated as
+  neutral and the rest completed
+  success. Step 0 at the final head
+  stands at two polls, banked per form
+  in the lane's scratch including the
+  polls' census output, its account
+  standing in the lane's gate report
+  alone, the body's Step 0 section
+  carrying only its banking statement
+  for that head. The placeholder scan
   stands at 0 tokens over the item texts
   as staged, the body as composed, and
   the gate report at the slice head
   (tokens_slice77.out, its final form
   standing at tokens_slice77_v3.out
   after the gate report's own text
-  changed), its planted control proven
-  in the run; and the dash codepoint
-  scan stands at 0 em dashes and 0 en
-  dashes over the item draft, the body,
-  the gate report, and progress.md
-  (dash_scan77.out, its planted control
-  holding both dashes proven). The
-  round's events stand each in its own
-  clause: the codespace start probe's
-  refusal (HTTP 402 on the account
-  billing disallowance,
+  changed), at the closure head
+  (tokens_closure77.out), and at the
+  final head (tokens_final77.out), its
+  planted control proven in the run; and
+  the dash codepoint scan stands at 0 em
+  dashes and 0 en dashes over the item
+  draft, the body, the gate report, and
+  progress.md (dash_scan77.out, its
+  planted control holding both dashes
+  proven). The round's events stand each
+  in its own clause: the codespace start
+  probe's refusal (HTTP 402 on the
+  account billing disallowance,
   cs_start_probe77.log), no second probe
   made and no local gate run; the setup
   copy's artifacts standing corrected by
@@ -41692,48 +41734,60 @@ reviews, before the repair code).
   slice whole and stopping at its
   closure half on this item standing not
   yet drafted, the closure half standing
-  run when the item stands; and
+  run when the item stood;
   poll_step0_77.py's first invocation
   stopping on its missing head argument
   before any banking (banked at
   census77_s1_argv.out), the standing
-  form then standing used at every poll.
-  No second codespace probe was made,
-  the gate never ran, and no local gate
-  ran in its place; no README change
-  stands in the chain and no rounds
-  ledger line stands in the README at
-  the base; no arm split stands in any
-  probe at its standing run; no
-  diverging cell stands in any surface
-  beyond WIDTHFORMS' twenty-two cells
-  named in WW-417; no deferral sentence
-  stands anywhere in the round's texts;
-  no placeholder or unsubstituted token
-  stands in any shipped text, the scan's
-  result standing stated in this item
-  itself; and the lane has not merged,
-  its merge comment standing ahead at
-  its gate. Item 3 of the storefront
-  census stands DIVERGED on tetlock,
-  carried by name and not repaired (the
-  repository description and the
-  Cargo.toml description byte-equal at
-  133 chars; README line 3 at 178
-  chars), verified at this round's base
-  fetch. WW-62 stands carried. This
-  item's opening claim scopes to the
-  events that stand in it: every event
-  of the round to this item's
-  composition stands in its own clause
-  above, no correction of this round
-  standing in the gate report and the
-  body's Verified alone as this form
-  stands composed, and the events
-  standing after this item's composition
-  (the closure head's polls, the
-  completion, the merge comment, the
+  form then standing used at every poll;
+  and the closure head's polls standing
+  as their clause above records, the
+  completion standing staged from the
+  closure staging with this item in full
+  form, and the merge comment, the
   queue's polls, and the post-landing
-  hand) stand recorded in this item's
-  completion form and in the gate
-  report.
+  hand standing recorded in the gate
+  report, the post-landing hand's
+  account standing in the gate report
+  alone as this item's own text cannot
+  carry it. No second codespace probe
+  was made, the gate never ran, and no
+  local gate ran in its place; no README
+  change stands in the chain and no
+  rounds ledger line stands in the
+  README at the base; no arm split
+  stands in any probe at its standing
+  run; no diverging cell stands in any
+  surface beyond WIDTHFORMS' twenty-two
+  cells named in WW-417; no deferral
+  sentence stands anywhere in the
+  round's texts; no placeholder or
+  unsubstituted token stands in any
+  shipped text, the scan's result
+  standing stated in this item itself;
+  and the lane has not merged, its merge
+  comment standing posted at its gate by
+  post_merge77.py (census-first, its
+  target PR asserted live before its
+  POST). Item 3 of the storefront census
+  stands DIVERGED on tetlock, carried by
+  name and not repaired (the repository
+  description and the Cargo.toml
+  description byte-equal at 133 chars;
+  README line 3 at 178 chars), verified
+  at this round's base fetch. WW-62
+  stands carried. This item's opening
+  claim scopes to the events that stand
+  in it: every event of the round to
+  this item's composition stands in its
+  own clause above, no correction of
+  this round standing in the gate report
+  and the body's Verified alone, and the
+  events standing after this item's
+  composition (the final head's polls,
+  the merge comment, the queue's polls,
+  and the post-landing hand) stand
+  recorded in the gate report, the final
+  head's account and the post-landing
+  account standing in the gate report
+  alone.
