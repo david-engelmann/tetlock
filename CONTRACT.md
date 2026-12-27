@@ -43089,7 +43089,7 @@ reviews, before the repair code).
   chain79a_launch1_driver.log, the
   launch's status file standing
   unwritten. No deferral sentence stands
-  anywhere in this round's texts.
+  in this item.
 
 - WW-426. The gate stands unrun, its
   account scoping to exactly the two
@@ -43121,33 +43121,70 @@ reviews, before the repair code).
   cells over twenty-one batteries, the
   arms agreeing at 888, the gated output
   standing byte-identical to the
-  standalone output for seventeen of the
-  twenty-one drivers at each driver's
-  final gated run
-  (compare_standalones79.out at 17 of 21
-  identical at this head, the four
-  differing pairs standing as the four
+  standalone output for twenty-one of
+  the twenty-one drivers at each
+  driver's final gated run: at the slice
+  head the comparison stood at 17 of 21
+  identical (compare_standalones79.out,
+  by compare_standalones79.py in its
+  adapted form), the four differing
+  pairs standing as the four
   first-launch failures the next clause
-  names;
-  standalones_direct79_status.log), the
-  remaining four drivers
+  names, and the comparison stands
+  completed at 21 of 21 identical at
+  this amendment head
+  (compare_standalones79_rerun.out, by
+  compare_standalones79b.py, adapted at
+  the second completion lane's hand from
+  compare_standalones79.py to select
+  each driver's highest standing rerun
+  bank, the first form and its bank
+  standing preserved). The four drivers
   (xdgconfigforms79, colortermforms79,
   xdgdataforms79, and xdgcacheforms79)
-  standing at exit 1 at their first
+  stood at exit 1 at their first
   standalone launch under the box's
   write fault with no measurement behind
   any of the four failures and their
   gated runs standing whole in the same
-  hours, their standalone re-runs
-  standing charged to this round's
-  amendment, where the comparison stands
-  completed at 21 of 21 or the four
-  stand carried by name. The five
-  carried surfaces stand unchanged:
-  ACTIONFORMS at 74, RECORDFORMS at 45,
-  CONFESSIONFORMS at 37, COMMANDFORMS at
-  57, and EXTRAFORMS at 35, each carried
-  by carry_drivers79.py with its carry
+  hours
+  (standalones_direct79_status.log);
+  their re-runs stood charged to this
+  round's amendment and stand run whole
+  at the second completion lane's hand,
+  each exit 0
+  (standalones_rerun_lane3_status.log):
+  xdgconfigforms79 at its rerun2 bank
+  (xdgconfigforms79_standalone_rerun2.out,
+  665 bytes, byte-identical to its gated
+  portion at 665 bytes),
+  colortermforms79 at its rerun2 bank
+  (colortermforms79_standalone_rerun2.out,
+  617 bytes, byte-identical to its gated
+  portion at 617 bytes), xdgdataforms79
+  at its rerun bank
+  (xdgdataforms79_standalone_rerun.out,
+  618 bytes, byte-identical to its gated
+  portion at 618 bytes), and
+  xdgcacheforms79 at its rerun bank
+  (xdgcacheforms79_standalone_rerun.out,
+  385 bytes, byte-identical to its gated
+  portion at 385 bytes); the first
+  completion lane's two rerun banks
+  stand preserved as banked
+  (xdgconfigforms79_standalone_rerun.out
+  at 315 bytes, standing cut after eight
+  cells at its stdout flush under the
+  write fault, and
+  colortermforms79_standalone_rerun.out
+  at 657 bytes, standing failed at CT-T5
+  on a PermissionError under the write
+  fault) The five carried surfaces stand
+  unchanged: ACTIONFORMS at 74,
+  RECORDFORMS at 45, CONFESSIONFORMS at
+  37, COMMANDFORMS at 57, and EXTRAFORMS
+  at 35, each carried by
+  carry_drivers79.py with its carry
   ledger line appended
   (carry_drivers79.out). The standing
   surfaces stand re-measured whole in
