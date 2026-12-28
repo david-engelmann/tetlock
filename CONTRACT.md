@@ -44761,52 +44761,81 @@ reviews, before the repair code).
   implementation in any spelling the
   twenty-two cells name.
 
-- WW-433. Round 80 closes on the tetlock
-  repository's CONTRACT at 80 of 100,
-  this round's items standing as WW-429
-  to WW-433. This item's account scopes
-  to the events that stand in it: the
-  chain's commits as they stand at this
-  closure head, step 0 at the slice head
-  in full, the gate posture, the
-  CodeRabbit review at the slice head
-  with its finding's disposition, the
-  placeholder scans at the heads this
-  item covers, the storefront census,
-  and the standing fix wave with the
-  probe bank events; the amendment push
-  with its repair and its step 0, this
-  closure head's step 0 in full beyond
-  its banking statement in the body, the
-  completion head's step 0, the merge
-  comment, and the post-landing hand
-  stand deferred to this item's
-  completion form, each named there. The
-  chain stands at two commits at this
-  head, each CONTRACT.md alone in
-  content and in mode: the slice
+- WW-433. Round 80 stands closed at 80
+  of 100: this item stands in its full
+  form at the completion commit, the
+  round's fourth commit, and PR 158's
+  final head stands at that commit as
+  the merge comment stands posted below.
+  The round's chain stands at four
+  commits on refine/ww-round80 from main
+  91a8812df00f0b9df4558e9305249cf4ec14bff3,
+  every commit CONTRACT.md alone in
+  content and in mode: slice
   78f2194862260ef86a3daa9f1787bb61ea798192
-  at tree
-  9432d9e2185985ffa6e6c5810a2a60140815fd32
-  carrying WW-429 to WW-432 with the
-  CONTRACT at 1,644,782 bytes, and this
-  closure carrying WW-433 in this
-  closure form, the amendment standing
-  charged after this closure with
-  WW-432's opening sentence reworded
-  there as the slice head's review
-  finding charges. Step 0 at the slice
-  head stood at two polls (s1 and s2)
-  with per-form banking complete
-  including the poll script's census
-  output at every poll (census80_s1.out
-  and census80_s2.out): the body at
-  29,464 chars at s1 and at 29,861 chars
-  at s2 with the 397-char CodeRabbit
-  release-notes append banked verbatim
-  (pr158_append_s2.txt) and cured by the
-  closure head's re-patch as the
-  completion form records; the Trunk
+  (tree
+  9432d9e2185985ffa6e6c5810a2a60140815fd32;
+  WW-429 to WW-432), closure
+  4692fe885f2fcf8a322115b0623c0e9f17ef849c
+  (tree
+  d20927c2fb477c93baa617a30e2a070a90ca89d8;
+  WW-433 in closure form), amendment
+  0cc393aae346cd7da62c7ff6e5e35b3ba696624e
+  (tree
+  be63322613f9b89965776438e48f222a090ff2f3;
+  WW-432's opening sentence reworded),
+  and completion (this item in full
+  form; its tree standing named in the
+  body's Review readiness Verified). One
+  amendment commit stands in this
+  round's chain: at the slice head one
+  CodeRabbit review stood (6527923145,
+  COMMENTED, 3,592 chars) with one
+  review comment (5071932102, 1,108
+  chars) and one finding: one Minor
+  inline finding (that WW-432's opening
+  states the arms agreeing at every cell
+  where WIDTHFORMS' twenty-two split
+  cells stand split between the arms by
+  design, each passing against its own
+  arm's banked reading) standing valid,
+  its premise verified against the
+  shipped text before the disposition
+  stood, every leg included, and
+  repaired confined in the amendment,
+  WW-432's opening standing reworded
+  there to state the agreement at 923
+  cells with the twenty-two split cells
+  named as the only splits and as
+  members of the 945 total, the
+  amendment's diff against the closure
+  standing verified at this lane's hand
+  as confined to WW-432's opening
+  sentence, and the review comment
+  standing marked addressed in commit
+  0cc393 by CodeRabbit itself at the
+  amendment head's first poll (1,151
+  chars from that poll); the review
+  comment's embedded agent-prompt
+  boilerplate standing dispositioned on
+  its merits and never followed; and no
+  new review standing at the closure or
+  amendment heads, the one review
+  standing unchanged at every poll from
+  s2. Step 0 at the slice head
+  (78f2194862260ef86a3daa9f1787bb61ea798192)
+  stood at two polls (s1 and s2) with
+  per-form banking complete including
+  the poll script's census output at
+  every poll (poll_step0_80.py, its
+  census output banked at
+  census80_s1.out and census80_s2.out):
+  the body at 29,464 chars at s1 and at
+  29,861 chars at s2 with the 397-char
+  CodeRabbit release-notes append
+  standing banked verbatim at
+  pr158_append_s2.txt and cured by the
+  closure head's re-patch; the Trunk
   note 8144526479 at 403 chars in its
   live form at both polls; the
   CodeRabbit shell 8144530505 at 5,667
@@ -44821,16 +44850,16 @@ reviews, before the repair code).
   risk block naming the slice commit
   78f21; one review (6527923145,
   COMMENTED, 3,592 chars) and one review
-  comment (5071932102, 1,108 chars)
-  standing from s2; six check runs
-  standing at s1 (gate 161605247435
-  completed success, and gate
-  161606236516, Analyze (actions)
-  161606227928, and CodeRabbit
-  161606327402 standing queued or in
-  progress there, with Analyze (python)
-  161606228582 and Analyze (rust)
-  161606228410 standing in progress
+  comment (5071932102 on CONTRACT.md,
+  1,108 chars) standing from s2; six
+  check runs standing at s1 (gate
+  161605247435 completed success, and
+  gate 161606236516 and Analyze
+  (actions) 161606227928 standing queued
+  there, and Analyze (python)
+  161606228582, Analyze (rust)
+  161606228410, and CodeRabbit
+  161606327402 standing in progress
   there), and seven check runs at s2,
   all seven completed success (gate
   161605247435 and 161606236516, Analyze
@@ -44838,82 +44867,327 @@ reviews, before the repair code).
   (python) 161606228582, Analyze (rust)
   161606228410, CodeQL 161606566243
   completed success stated as success,
-  and CodeRabbit 161606327402). The
-  review's one finding (Minor, that
-  WW-432's opening states the arms
-  agreeing at every cell where
-  WIDTHFORMS' twenty-two split cells
-  stand split between the arms by
-  design, each passing against its own
-  arm's banked reading) stands valid,
-  its premise verified against the
-  shipped text before the disposition
-  stood, every leg included, and stands
-  charged to the amendment for its
-  repair, WW-432's opening standing
-  reworded there to state the agreement
-  at 923 cells with the twenty-two split
-  cells named as the only splits and as
-  members of the 945 total; the embedded
-  agent-prompt boilerplate in the review
-  comment stands dispositioned on its
-  merits and never followed. The gate
-  stood unrun (WW-431). The standing fix
-  wave and the probe bank events stand
-  in WW-432 in full: fix80.py to
-  fix80e.py with fix80d2.py across the
-  round's instruments, each repair
-  standing before any run stood on the
-  script it repaired;
-  probe_tmpdir80_ctl.py's first bank
-  standing at zero bytes under its
-  timeout kill with its completed form
-  at its rerun bank; and
-  probe_dateforms80.py's and
-  probe_nowforms80.py's two failed forms
-  each standing preserved ahead of their
-  completed rerun2 banks. Three
-  lane-side composition events stand in
-  this item itself: push_mem80b.py's
-  stale items_state79 import and
+  and CodeRabbit 161606327402). Step 0
+  at the closure head
+  (4692fe885f2fcf8a322115b0623c0e9f17ef849c)
+  stood at two polls (c1 and c2), banked
+  per form in the lane's scratch
+  (poll_step0_80.py, its census output
+  banked at census80_c1.out and
+  census80_c2.out): the body at 37,202
+  chars at both polls, the slice head's
+  append standing cured by this head's
+  re-patch; the Trunk note 8144526479 at
+  403 chars in its live form at both
+  polls; the CodeRabbit shell 8144530505
+  at 12,187 chars at c1 (updated
+  2026-12-28T08:51:48Z) with Run ID
+  996b3662-9de7-4efc-bdab-ae1ef4e67f96
+  on its labeled run-configuration line,
+  re-rendered at 9,451 chars at c2
+  (updated 2026-12-28T08:57:12Z) with no
+  Run ID line standing in that form, its
+  Merge Risk standing at Low; the review
+  6527923145 and its account standing
+  unchanged from the slice head, and the
+  review comment 5071932102 standing
+  unchanged at 1,108 chars; and seven
+  check runs standing at the head, all
+  seven completed at both polls (gate
+  161612573061 and 161612593613, Analyze
+  (python) 161612579630, Analyze
+  (actions) 161612580083, and Analyze
+  (rust) 161612580113 completed success,
+  CodeQL 161612882731 completed success
+  stated as success, and CodeRabbit
+  161612640043 completed neutral stated
+  as neutral). Step 0 at the amendment
+  head
+  (0cc393aae346cd7da62c7ff6e5e35b3ba696624e)
+  stood at two polls (a1 and a2), banked
+  per form in the lane's scratch
+  (poll_step0_80.py, its census output
+  banked at census80_a1.out and
+  census80_a2.out): the body at 38,934
+  chars at both polls, no release-notes
+  append standing on it at either poll;
+  the Trunk note 8144526479 at 403 chars
+  in its live form at both polls; the
+  CodeRabbit shell 8144530505 at 9,455
+  chars at both polls (updated
+  2026-12-28T09:03:42Z) with no Run ID
+  line standing in that form, its Merge
+  Risk standing at Low; the review
+  6527923145 standing unchanged, and the
+  review comment 5071932102 standing at
+  1,151 chars from a1 with its addressed
+  marker standing as this item's opening
+  records; and seven check runs standing
+  at the head (gate 161617752762 and
+  161617785880, Analyze (python)
+  161617759266, Analyze (rust)
+  161617759551, and Analyze (actions)
+  161617759902 completed success, and
+  CodeQL 161618047597 and CodeRabbit
+  161617850865 completed neutral stated
+  as neutral, at a1, with Analyze (rust)
+  standing in progress at a1; at a2 all
+  seven standing completed, CodeQL
+  161618047597 standing completed
+  success there and CodeRabbit
+  161617850865 standing completed
+  neutral stated as neutral). Step 0 at
+  the final head stands at two polls,
+  banked per form in the lane's scratch
+  including the polls' census output,
+  its account standing in the lane's
+  gate report alone, the body's Step 0
+  section carrying only its banking
+  statement for that head. The gate
+  stood unrun (WW-431). The placeholder
+  scan (scan_tokens80.py, its planted
+  control proven on its brace token and
+  its marker in every run) stood run
+  over the staged CONTRACT at the slice
+  head, over the body as composed at the
+  slice head, and over the gate report,
+  no placeholder or unsubstituted token
+  standing in any text this round ships
+  at that head, the three standing brace
+  tokens in WW-308's own text on main
+  (the token standing at three lines of
+  that item) standing as the scan's only
+  hits in the staged CONTRACT
+  (scan80_slice_staged.out and
+  scan80_slice_body.out, the report's
+  scan at scan80_slice_report.out); over
+  the staged CONTRACT at the closure
+  head (scan80_closure_staged.out: the
+  same three hits alone) and over the
+  body as composed at the closure head
+  (scan80_closure_body.out: 0 tokens);
+  over the staged CONTRACT at the
+  amendment head
+  (scan80_amendment_staged.out: the same
+  three hits alone) and over the body as
+  composed at the amendment head
+  (scan80_amendment_body.out: 0 tokens);
+  and over the staged CONTRACT and the
+  body as composed at the final head
+  (scan80_completion_staged.out and
+  scan80_completion_body.out: the same
+  three hits alone in the staged
+  CONTRACT and 0 tokens in the body),
+  the scan over the gate report's final
+  form standing in the gate report; and
+  the dash codepoint scan
+  (dash_scan80.py, its planted control
+  holding both dashes proven in every
+  run) stood at 0 em dashes and 0 en
+  dashes over the staged CONTRACT and
+  the closure item text at the closure
+  head (dash80_closure_staged.out), over
+  the body as composed at the closure
+  head (dash80_closure_body.out), over
+  the staged CONTRACT at the amendment
+  head (dash80_amendment_staged.out),
+  and over the body as composed at the
+  amendment head
+  (dash80_amendment_body.out), its
+  final-head runs standing in the gate
+  report. Storefront item 3 stands
+  DIVERGED, verified at the base and
+  carried by name (WW-429); WW-62 stands
+  carried by name. No README change
+  stands in the chain. The round's
+  events stand each in its own clause:
+  the codespace start probe's refusal
+  (HTTP 402 on the account billing
+  disallowance, cs_start_probe80.log),
+  no second probe made and no local gate
+  run; fetch_base80.py's first launch
+  standing cut by a service restart
+  mid-extraction with its out bank at
+  zero bytes, its second launch
+  completing the extraction whole
+  (fetch_base80_run2.out); setup80.py's
+  copying of the standing instrument set
+  from the Round 79 scratch,
+  adapt80.py's adaptation of the probe,
+  supplement, and generator files with
+  its attack-bank restores, and
+  carry_drivers80.py's carrying of the
+  five unchanged drivers; the normalized
+  audit of the adapted and copied set
+  standing at zero differing lines
+  across seventy-nine files beyond the
+  passes, the restores, and the critical
+  insertions (audit80.out);
+  run_standalones_direct80.sh's and the
+  two compare scripts' hand corrections
+  (fix80.py, fix80b.py, and fix80c.py at
+  fix80.out: fix80.py's second step
+  corrupting compare_standalones80.py by
+  a docstring span-search fault, the
+  write fault doubling the inserted
+  docstring in the standing file,
+  fix80b.py's repair unable to close
+  that shape, and fix80c.py regenerating
+  both compare scripts from the Round 79
+  source and applying the corrections
+  whole, no run standing on any of the
+  three scripts before the corrections
+  closed); fix80d.py's generic pass
+  across the adapted probe and generator
+  set (the bare module imports, the
+  workroot paths, the DONE prints, and
+  the own-round bank references the pair
+  tables never reach), its run stopping
+  at the attack probe's DONE print after
+  every file stood written and compiled,
+  and fix80d2.py's completion of the two
+  file-specific sections
+  (probe_xdgdata80_attack.py's
+  verification bank standing repaired to
+  the Round 79 re-probe bank,
+  xdgdata_attack_readings79.json in
+  ww79-scratch, itself verified key for
+  key against the Round 78 attack bank
+  at Round 79, with the probe's
+  docstring attack attribution rewritten
+  to the true chain, and
+  gen_xdgdata80b.py's driver DOC
+  rewritten whole to the carried form);
+  fix80e.py's repairs to
+  gen_xdgdata80b.py (its attack
+  prelude's ATKROOT advanced to this
+  round's attack workroot and its
+  account tail advanced) and its writing
+  of gen_xdgcache80b.py by the token
+  port; gen_xdgdata80b.py's account bank
+  standing renamed to fix80g.out at this
+  lane's hand before its run, fix80e.out
+  already standing as fix80e.py's own
+  bank; push_mem80b.py's stale
+  items_state79 import and
   compose_body80.py's stale
-  append_items79 import stood repaired
-  at this lane's hand before the slice
-  push stood on them;
-  make_xdgstate80.py's first run stopped
-  at the generator's form-reference line
-  after the fresh surface's probe and
-  supplement stood built, its completion
-  standing at its second run; and
+  append_items79 import standing
+  repaired at this lane's hand before
+  the slice push stood on them;
+  probe_tmpdir80_ctl.py's first launch
+  standing killed at the tool layer's
+  timeout with its bank standing at zero
+  bytes (probe_tmpdir80_ctl.out), no
+  measurement behind the failure, and
+  its completed form standing at
+  probe_tmpdir80_ctl_rerun.out (36
+  shapes, bad 0); probe_dateforms80.py's
+  and probe_nowforms80.py's first banks
+  standing failed on the WW_PY_SRC
+  variable standing unset in the launch
+  environment, their first rerun banks
+  standing with the python arm on the
+  wrong source path, and their completed
+  forms standing at their rerun2 banks
+  with the standing source path
+  exported, no measurement standing
+  behind either failed form;
+  make_xdgstate80.py's building of the
+  fresh surface's trio from the xdgcache
+  trio, its first run stopping at the
+  generator's form-reference line after
+  the probe and supplement stood built,
+  and its completion at its second run;
   make_xdgcache_attack80.py's first
-  writing stood corrected against the
+  writing standing corrected against the
   attack script's banked form before it
   ran, its assumed banking lines
-  standing nowhere in the attack script.
-  The placeholder scan
-  (scan_tokens80.py, its planted control
-  proven) stood run over the staged
-  CONTRACT at the slice head, over the
-  composed body at the slice head, and
-  over the gate report: no placeholder
-  or unsubstituted token stands in any
-  text this round ships at the heads
-  this item covers, the three standing
-  brace tokens in WW-308's own text on
-  main standing as the scan's only hits
-  in the staged CONTRACT
-  (scan80_slice_staged.out and
-  scan80_slice_body.out), and the dash
-  scan (dash_scan80.py, its planted
-  control holding both dashes proven)
-  standing at 0 em dashes and 0 en
-  dashes over the same texts
-  (dash80_slice_staged.out and
-  dash80_slice_body.out). Storefront
-  item 3 stands DIVERGED, verified at
-  the base and carried by name (WW-429).
-  No README change stands in the chain.
-  The events of the round stand in the
-  gate report, each in its own clause,
-  and in this item's completion form in
-  full.
+  standing nowhere in the attack script;
+  chain B's status bank standing at its
+  copied chainb62 launch and done labels
+  and the pins log at its copied pins59
+  done line, the instruments' names,
+  stages, and figures standing as
+  banked; the closure push's invocation
+  (push_mem80b.py closure) completing
+  its ref update before its final
+  read-back verification stood cut by a
+  credential-surrogate timeout, the push
+  standing verified landed by the branch
+  ref read at
+  4692fe885f2fcf8a322115b0623c0e9f17ef849c
+  and the read-back standing completed
+  whole at this lane's hand
+  (verify_closure_push.out, 26 files
+  byte-identical); the closure head's
+  first body patch standing made with
+  the slice head's body form (29,464
+  chars) after compose_body80.py stopped
+  on the closure item standing outside
+  its draft source, the composer
+  standing repaired at this lane's hand
+  to read the closure item from its own
+  bank, and the closure head's body
+  standing re-patched whole at its
+  closure form (37,202 chars) at the
+  same hand; the slice push standing at
+  its first invocation (push_mem80b.py
+  slice, exit 0, 26 files read back
+  byte-identical) with its survival
+  assertion passed, and the amendment
+  push standing at its first invocation
+  (push_mem80b.py amendment, exit 0, 26
+  files read back byte-identical) with
+  its survival assertion passed; and the
+  polls at the slice, closure, and
+  amendment heads standing as their
+  clauses above record, the completion
+  standing staged from the amendment
+  staging with this item in full form,
+  and the merge comment, the queue's
+  polls, and the post-landing hand
+  standing recorded in the gate report,
+  the post-landing hand's account
+  standing in the gate report alone as
+  this item's own text cannot carry it.
+  No second codespace probe was made,
+  the gate never ran, and no local gate
+  ran in its place; no README change
+  stands in the chain and no rounds
+  ledger line stands in the README at
+  the base; no arm split stands in any
+  probe at its standing run; no
+  diverging cell stands in any surface
+  beyond WIDTHFORMS' twenty-two split
+  cells named in WW-432; no deferral
+  sentence stands anywhere in the
+  round's texts; no placeholder or
+  unsubstituted token stands in any
+  shipped text, the scan's result
+  standing stated in this item itself;
+  and the lane has not merged, its merge
+  comment standing posted at its gate by
+  post_merge80.py (census-first, its
+  target PR asserted live before its
+  POST). Item 3 of the storefront census
+  stands DIVERGED on tetlock, carried by
+  name and not repaired (the repository
+  description and the Cargo.toml
+  description byte-equal at 133 chars;
+  README line 3 at 178 chars), verified
+  at this round's base fetch. WW-62
+  stands carried. This item's opening
+  claim scopes to the events that stand
+  in it: every event of the round to
+  this item's composition stands in its
+  own clause above, no correction of
+  this round standing in the gate report
+  and the body's Verified alone, and the
+  events standing after this item's
+  composition (the final head's polls,
+  the merge comment, the queue's polls,
+  and the post-landing hand) stand
+  recorded in the gate report, the final
+  head's account and the post-landing
+  account standing in the gate report
+  alone.
