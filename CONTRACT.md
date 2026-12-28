@@ -44364,8 +44364,13 @@ reviews, before the repair code).
 
 - WW-432. The surfaces stand at 945
   cells over twenty-two batteries, the
-  arms agreeing at every cell, the gated
-  output standing byte-identical to the
+  arms agreeing at 923 cells,
+  WIDTHFORMS' twenty-two split cells
+  standing as the only splits and as
+  members of the 945 total, each split
+  cell passing against its own arm's
+  banked reading, the gated output
+  standing byte-identical to the
   standalone output for all twenty-two
   drivers (compare_standalones80.out at
   22 of 22 identical,
